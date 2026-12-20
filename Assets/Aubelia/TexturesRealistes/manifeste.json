@@ -1,0 +1,212 @@
+{
+ "maison_colombages": {
+  "taille_px": [
+   516,
+   452
+  ],
+  "ratio_l_h": 1.142
+ },
+ "auberge": {
+  "taille_px": [
+   579,
+   525
+  ],
+  "ratio_l_h": 1.103
+ },
+ "taverne": {
+  "taille_px": [
+   590,
+   514
+  ],
+  "ratio_l_h": 1.148
+ },
+ "mairie": {
+  "taille_px": [
+   520,
+   569
+  ],
+  "ratio_l_h": 0.914
+ },
+ "marche": {
+  "taille_px": [
+   621,
+   467
+  ],
+  "ratio_l_h": 1.33
+ },
+ "fontaine": {
+  "taille_px": [
+   598,
+   500
+  ],
+  "ratio_l_h": 1.196
+ },
+ "arbre_chene": {
+  "taille_px": [
+   654,
+   650
+  ],
+  "ratio_l_h": 1.006
+ },
+ "arbre_parasol": {
+  "taille_px": [
+   539,
+   489
+  ],
+  "ratio_l_h": 1.102
+ },
+ "arbre_peuplier": {
+  "taille_px": [
+   174,
+   598
+  ],
+  "ratio_l_h": 0.291
+ },
+ "banc": {
+  "taille_px": [
+   418,
+   196
+  ],
+  "ratio_l_h": 2.133
+ },
+ "lampadaire": {
+  "taille_px": [
+   91,
+   407
+  ],
+  "ratio_l_h": 0.224
+ },
+ "tonneaux_caisses": {
+  "taille_px": [
+   590,
+   228
+  ],
+  "ratio_l_h": 2.588
+ },
+ "cloture": {
+  "taille_px": [
+   502,
+   203
+  ],
+  "ratio_l_h": 2.473
+ },
+ "buisson_fleurs": {
+  "taille_px": [
+   434,
+   311
+  ],
+  "ratio_l_h": 1.395
+ },
+ "charrette": {
+  "taille_px": [
+   561,
+   328
+  ],
+  "ratio_l_h": 1.71
+ },
+ "slime": {
+  "taille_px": [
+   536,
+   390
+  ],
+  "ratio_l_h": 1.374
+ },
+ "gobelin": {
+  "taille_px": [
+   347,
+   426
+  ],
+  "ratio_l_h": 0.815
+ },
+ "lapin_cornu": {
+  "taille_px": [
+   377,
+   453
+  ],
+  "ratio_l_h": 0.832
+ },
+ "loup_sylvestre": {
+  "taille_px": [
+   409,
+   449
+  ],
+  "ratio_l_h": 0.911
+ },
+ "araignee_mousse": {
+  "taille_px": [
+   604,
+   334
+  ],
+  "ratio_l_h": 1.808
+ },
+ "golem_pierre": {
+  "taille_px": [
+   451,
+   420
+  ],
+  "ratio_l_h": 1.074
+ },
+ "paves_place": {
+  "taille_px": [
+   1024,
+   1024
+  ],
+  "tuile_pbr": true
+ },
+ "herbe_prairie": {
+  "taille_px": [
+   1024,
+   1024
+  ],
+  "tuile_pbr": true
+ },
+ "chemin_terre": {
+  "taille_px": [
+   1024,
+   1024
+  ],
+  "tuile_pbr": true
+ },
+ "mur_pierre": {
+  "taille_px": [
+   1024,
+   1024
+  ],
+  "tuile_pbr": true
+ },
+ "colombage_platre": {
+  "taille_px": [
+   1024,
+   1024
+  ],
+  "tuile_pbr": true
+ },
+ "ardoise_bleue": {
+  "taille_px": [
+   1024,
+   1024
+  ],
+  "tuile_pbr": true
+ },
+ "planches_chene": {
+  "taille_px": [
+   1024,
+   1024
+  ],
+  "tuile_pbr": true
+ },
+ "tuiles_terrecuite": {
+  "taille_px": [
+   1024,
+   1024
+  ],
+  "tuile_pbr": true
+ },
+ "roche_mousse": {
+  "taille_px": [
+   1024,
+   1024
+  ],
+  "tuile_pbr": true
+ }
+}

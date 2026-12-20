@@ -1,0 +1,464 @@
+// Journal des Mines T3 (livre de quêtes complet) — structure WoW (liste par zones/chapitres
+// à gauche, détail parchemin à droite, récompenses en icônes, suivi /
+// abandon) aux couleurs Aubelia noir/or, contours allégés, contraste doux
+// (règle Dave : jamais noir dur sur blanc dur ; parchemin crème doux,
+// texte brun chaud). Icônes = images existantes (AubeliaItems), aucun
+// design par code. Remplace le livre T2 : arcs T1/T2 en résumé, descente des Mines
+// 20-35 en détail (tranches, boss-gates, contrats). Touche L.
+using System.Collections.Generic;
+using Aubelia.PortComplet.Gameplay.T1Quetes;
+using Aubelia.PortComplet.Gameplay.T3Quetes;
+using Aubelia.PortComplet.Gameplay.T5Quetes;
+using UnityEngine;
+using UnityEngine.InputSystem;
+using UnityEngine.UI;
+
+namespace Aubelia.UI.T3
+{
+    public class JournalMinesT3 : MonoBehaviour
+    {
+        CoordinateurT3 _coord;
+        GameObject _root;
+        RectTransform _liste;
+        Text _detail, _titreDetail;
+        Transform _recompenses;
+        string _selectionId = "";
+        Text _compteur;
+        Button _boutonSuivre, _boutonAbandon, _boutonPartager;
+        string _abandonArmeId = "";
+        float _partageJusqua;
+        string _filtre = "Toutes";
+        readonly List<GameObject> _lignes = new List<GameObject>();
+        readonly List<Button> _boutonsFiltres = new List<Button>();
+        readonly List<string> _nomsFiltres = new List<string>();
+        static readonly Color Parchemin = AubeliaPalette.Hex("E8DCC0");
+        static readonly Color TexteParchemin = AubeliaPalette.Hex("4A3A2A");
+        static readonly Color TexteParcheminDim = AubeliaPalette.Hex("6B5844");
+
+        public bool EstOuvert => _root != null && _root.activeSelf;
+
+        public void Brancher(CoordinateurT3 coord)
+        {
+            _coord = coord;
+            if (_root == null) Construire();
+            _coord.EtatChange += () => { if (EstOuvert) Rafraichir(); };
+            Rafraichir();
+        }
+        public void Ouvrir() { _root.SetActive(true); Rafraichir(); }
+        public void Fermer() { if (_root != null) _root.SetActive(false); }
+
+        // Remplacee/desactivee par une autre tranche : jamais
+        // affichee figee (audit interface 2026-12-16).
+        void OnDisable() { if (_root != null) _root.SetActive(false); }
+        public void Basculer() { if (EstOuvert) Fermer(); else Ouvrir(); }
+
+        void Update()
+        {
+            if (_root == null) return;
+            if (AccessibiliteT5.Appuyee("journal")) Basculer();
+            if (EstOuvert && UiFactory.EscapeFerme()) Fermer();
+        }
+
+        void Construire()
+        {
+            UiFactory.EnsureEventSystem();
+            var canvasGo = new GameObject("AubeliaJournalT3Canvas", typeof(Canvas),
+                typeof(CanvasScaler), typeof(GraphicRaycaster));
+            canvasGo.transform.SetParent(transform, false);
+            var canvas = canvasGo.GetComponent<Canvas>();
+            canvas.renderMode = RenderMode.ScreenSpaceOverlay;
+            canvas.sortingOrder = 42;
+            var scaler = canvasGo.GetComponent<CanvasScaler>();
+            scaler.uiScaleMode = CanvasScaler.ScaleMode.ScaleWithScreenSize;
+            scaler.referenceResolution = new Vector2(1920, 1080);
+            scaler.matchWidthOrHeight = 0.5f;
+
+            var win = UiFactory.FramedPanel(canvasGo.transform, "JournalMinesT3",
+                AubeliaPalette.PanelDeep, new Vector2(0.5f, 0.5f),
+                new Vector2(0.5f, 0.5f), new Vector2(-620, -480),
+                new Vector2(620, 480), AubeliaPalette.Gold);
+            UiFactory.ContenirFenetre(win.gameObject, 1240f, 960f);
+            _root = win.gameObject;
+            UiFactory.BarreTitreFenetre(win.transform);
+            UiFactory.CentrerTitreFenetre(UiFactory.Label(win.transform, "Journal des Mines — Aubelia (20-35)",
+                27, AubeliaPalette.GoldBright, new Vector2(0, 1),
+                new Vector2(1, 1), new Vector2(56, -62), new Vector2(-80, -18),
+                TextAnchor.MiddleLeft, FontStyle.Bold), 80f, 16);
+            var fermer = UiFactory.Button(win.transform, "X", 18,
+                new Vector2(1, 1), new Vector2(1, 1), new Vector2(-92, -60),
+                new Vector2(-56, -24));
+            fermer.onClick.AddListener(Fermer);
+
+            // Filtres famille.
+            string[] filtres = { "Toutes", "Histoire", "Habitants",
+                                 "Contrats", "Terminées" };
+            for (int i = 0; i < filtres.Length; i++)
+            {
+                string f = filtres[i];
+                var b = UiFactory.Button(win.transform, f, 15,
+                    new Vector2(0, 1), new Vector2(0, 1),
+                    new Vector2(36 + i * 118, -102),
+                    new Vector2(148 + i * 118, -66));
+                b.onClick.AddListener(() => { _filtre = f; Rafraichir(); });
+                _boutonsFiltres.Add(b); _nomsFiltres.Add(f);
+            }
+
+            // Compteur WoW (suivies/terminees), absent avant.
+            _compteur = UiFactory.Label(win.transform, "", 15,
+                AubeliaPalette.CreamDim, new Vector2(1, 1), new Vector2(1, 1),
+                new Vector2(-460, -102), new Vector2(-36, -66),
+                TextAnchor.MiddleRight, FontStyle.Bold);
+            var fondListe = UiFactory.FramedPanel(win.transform, "Liste",
+                AubeliaPalette.Panel, new Vector2(0, 0), new Vector2(0, 1),
+                new Vector2(36, 36), new Vector2(472, -112));
+            var scrollGo = UiFactory.Rect(fondListe.transform, "Scroll",
+                Vector2.zero, Vector2.one, new Vector2(6, 6), new Vector2(-6, -6));
+            var scroll = scrollGo.gameObject.AddComponent<ScrollRect>();
+            var viewport = UiFactory.Rect(scrollGo, "Viewport",
+                Vector2.zero, Vector2.one, Vector2.zero, Vector2.zero);
+            viewport.gameObject.AddComponent<RectMask2D>();
+            _liste = UiFactory.Rect(viewport, "Lignes",
+                new Vector2(0, 1), new Vector2(1, 1), new Vector2(0, -600),
+                Vector2.zero);
+            scroll.viewport = viewport; scroll.content = _liste;
+            scroll.horizontal = false; scroll.vertical = true;
+            scroll.movementType = ScrollRect.MovementType.Clamped;
+            UiFactory.BarreDefilement(scroll, fondListe.transform);
+
+            // Détail parchemin allégé.
+            var fondDetail = UiFactory.FramedPanel(win.transform, "Parchemin",
+                Parchemin, new Vector2(0, 0), new Vector2(1, 1),
+                new Vector2(488, 84), new Vector2(-36, -112),
+                AubeliaPalette.Border);
+            _titreDetail = UiFactory.Label(fondDetail.transform, "", 24,
+                TexteParchemin, new Vector2(0, 1), new Vector2(1, 1),
+                new Vector2(36, -64), new Vector2(-36, -14),
+                TextAnchor.MiddleLeft, FontStyle.Bold);
+            _detail = UiFactory.Label(fondDetail.transform, "", 17,
+                TexteParchemin, Vector2.zero, Vector2.one,
+                new Vector2(36, 96), new Vector2(-36, -70),
+                TextAnchor.UpperLeft);
+            _detail.supportRichText = true;
+            // Detail long : tronque proprement au lieu de deborder
+            // sur recompenses/boutons (audit P1-5 ; vrai ScrollRect
+            // detail = lot suivant, nomme dans le rapport).
+            _detail.verticalOverflow = VerticalWrapMode.Truncate;
+            _recompenses = UiFactory.Rect(fondDetail.transform, "Recompenses",
+                new Vector2(0, 0), new Vector2(1, 0),
+                new Vector2(36, 12), new Vector2(-36, 90));
+
+            // Partage honnete en solo : copie le resume (pas de faux
+            // multijoueur). Suivi/abandon : etats reels + confirmation.
+            _boutonPartager = UiFactory.Button(win.transform, "Partager",
+                15, new Vector2(1, 0), new Vector2(1, 0),
+                new Vector2(-590, 28), new Vector2(-440, 70));
+            _boutonPartager.onClick.AddListener(PartagerSelection);
+            _boutonSuivre = UiFactory.Button(win.transform, "Suivre",
+                16, new Vector2(1, 0), new Vector2(1, 0),
+                new Vector2(-428, 28), new Vector2(-228, 70));
+            _boutonSuivre.onClick.AddListener(BasculerSuiviSelection);
+            _boutonAbandon = UiFactory.Button(win.transform, "Abandonner", 16,
+                new Vector2(1, 0), new Vector2(1, 0),
+                new Vector2(-216, 28), new Vector2(-36, 70));
+            _boutonAbandon.onClick.AddListener(AbandonnerSelection);
+            _root.SetActive(false);
+        }
+
+        bool Visible(QueteT3 q)
+        {
+            var etat = _coord.Chaine.Etat(q);
+            return _filtre switch
+            {
+                "Histoire" => q.Famille == FamilleQueteT3.Histoire
+                              || q.Famille == FamilleQueteT3.Deblocage,
+                "Habitants" => q.Famille == FamilleQueteT3.Habitants,
+                "Contrats" => q.Famille == FamilleQueteT3.Contrats,
+                "Terminées" => etat == EtatQueteT3.Terminee,
+                _ => true,
+            };
+        }
+
+        string EtatTexte(QueteT3 q, out Color couleur)
+        {
+            switch (_coord.Chaine.Etat(q))
+            {
+                case EtatQueteT3.Terminee:
+                    couleur = AubeliaPalette.Done; return "terminée";
+                case EtatQueteT3.EnCours:
+                    couleur = AubeliaPalette.GoldBright;
+                    return _coord.Chaine.PreteARendre(q)
+                        ? "prête à rendre" : "en cours";
+                case EtatQueteT3.Disponible:
+                    couleur = AubeliaPalette.Gold; return "à prendre";
+                default:
+                    couleur = AubeliaPalette.CreamDim;
+                    return _coord.Joueur.Niveau < q.NiveauRequis
+                        ? "niveau " + q.NiveauRequis : "verrouillée";
+            }
+        }
+
+        public void Rafraichir()
+        {
+            if (_coord == null || _root == null) return;
+            for (int i = 0; i < _boutonsFiltres.Count; i++)
+            {
+                bool actif = _nomsFiltres[i] == _filtre;
+                _boutonsFiltres[i].GetComponent<Image>().color = actif
+                    ? AubeliaPalette.Hex("5A4832") : AubeliaPalette.PanelLight;
+                _boutonsFiltres[i].GetComponentInChildren<Text>().color =
+                    actif ? AubeliaPalette.GoldBright : AubeliaPalette.Cream;
+            }
+            foreach (var l in _lignes) Destroy(l);
+            _lignes.Clear();
+            if (string.IsNullOrEmpty(_selectionId)
+                && _coord.Chaine.HistoireCourante != null)
+                _selectionId = _coord.Chaine.HistoireCourante.Id;
+
+            float y = -6f;
+            string chapitre = "";
+            // Résumés arcs T1/T2 (détail aux journaux précédents).
+            y = LigneChapitre("Arcs précédents — Ville, Forêt, Falaises, Crypte (1-20)", y);
+            y = LigneSimple(_coord.T2.Chaine.Terminees.Contains("epilogue_aubelia")
+                ? "Arcs terminés : évolution, Éprouvé, niveau 20. Les Mines s'ouvrent."
+                : "Termine l'épilogue T2 (niveau 20) pour ouvrir les Mines.", y);
+            y = LigneSimple($"Descente : étage max atteint {_coord.EtageMaxAtteint}/50 · " +
+                            $"boss-gates vaincus : {string.Join(", ", _coord.Chaine.BossGatesVaincus())}", y);
+
+            foreach (var q in _coord.Chaine.Toutes)
+            {
+                if (!Visible(q)) continue;
+                if (q.Chapitre != chapitre)
+                { chapitre = q.Chapitre; y = LigneChapitre(chapitre, y); }
+                string etat = EtatTexte(q, out var couleur);
+                bool suivie = _coord.Chaine.Suivies.Contains(q.Id);
+                string texteLigne =
+                    $"{(suivie ? "◆ " : "")}Niv. {q.NiveauRequis} — {q.Titre}\n" +
+                    $"{q.LieuDepart} → {q.LieuFin} · {etat}";
+                float hLigne = UiFactory.HauteurLigne(
+                    texteLigne, 50, 20f, 56f);
+                var fond = UiFactory.FramedPanel(_liste, "Quete_" + q.Id,
+                    q.Id == _selectionId ? AubeliaPalette.Hex("5A4832")
+                                          : AubeliaPalette.Slot,
+                    new Vector2(0, 1), new Vector2(1, 1),
+                    new Vector2(4, y - hLigne), new Vector2(-4, y),
+                    suivie ? AubeliaPalette.Gold : AubeliaPalette.Border);
+                _lignes.Add(fond.gameObject);
+                UiFactory.Label(fond.transform, texteLigne,
+                    15, couleur, Vector2.zero, Vector2.one,
+                    new Vector2(18, 3), new Vector2(-18, -3),
+                    TextAnchor.MiddleLeft);
+                var btn = fond.gameObject.AddComponent<Button>();
+                UiFactory.EtatsBouton(btn);
+                string capture = q.Id;
+                btn.onClick.AddListener(
+                    () => Selectionner(capture));
+                y -= hLigne + 6f;
+            }
+            _liste.offsetMin = new Vector2(0, y - 8);
+            _liste.offsetMax = Vector2.zero;
+            MajCompteurEtBoutons();
+            AfficherDetail();
+        }
+
+        float LigneChapitre(string texte, float y)
+        {
+            float hChap = UiFactory.HauteurLigne(texte, 46, 21f, 32f);
+            var fond = UiFactory.Panel(_liste, "Chapitre",
+                AubeliaPalette.PanelDeep, new Vector2(0, 1), new Vector2(1, 1),
+                new Vector2(4, y - hChap), new Vector2(-4, y));
+            _lignes.Add(fond.gameObject);
+            UiFactory.Label(fond.transform, texte, 16,
+                AubeliaPalette.GoldBright, Vector2.zero, Vector2.one,
+                new Vector2(18, 2), new Vector2(-18, -2),
+                TextAnchor.MiddleLeft, FontStyle.Bold);
+            return y - hChap - 6f;
+        }
+
+        float LigneSimple(string texte, float y)
+        {
+            float hRes = UiFactory.HauteurLigne(texte, 50, 20f, 40f);
+            var fond = UiFactory.Panel(_liste, "Resume",
+                AubeliaPalette.Slot, new Vector2(0, 1), new Vector2(1, 1),
+                new Vector2(4, y - hRes), new Vector2(-4, y));
+            _lignes.Add(fond.gameObject);
+            UiFactory.Label(fond.transform, texte, 15,
+                AubeliaPalette.CreamDim, Vector2.zero, Vector2.one,
+                new Vector2(18, 3), new Vector2(-18, -3),
+                TextAnchor.MiddleLeft);
+            return y - hRes - 6f;
+        }
+
+        // Compteur + etats reels des boutons (audit livre P1-4/P2-1 :
+        // ni compteur ni partage, abandon en un clic sans retour,
+        // suivi plein muet, boutons toujours actifs).
+        void MajCompteurEtBoutons()
+        {
+            if (_coord == null) return;
+            int total = 0, terminees = 0;
+            foreach (var q in _coord.Chaine.Toutes)
+            {
+                total++;
+                if (_coord.Chaine.Terminees.Contains(q.Id)) terminees++;
+            }
+            if (_compteur != null)
+                _compteur.text =
+                    $"{_coord.Chaine.Suivies.Count}/5 suivies · " +
+                    $"{terminees}/{total} terminées";
+            var sel = DefinitionsQuetesT3.ParId(_selectionId);
+            bool suivie = sel != null
+                          && _coord.Chaine.Suivies.Contains(sel.Id);
+            bool plein = _coord.Chaine.Suivies.Count >= 5;
+            if (_boutonSuivre != null)
+            {
+                _boutonSuivre.interactable = sel != null && (suivie || !plein);
+                _boutonSuivre.GetComponentInChildren<Text>().text =
+                    suivie ? "Ne plus suivre"
+                    : plein ? "Suivre (5/5 max)" : "Suivre";
+            }
+            if (_boutonAbandon != null)
+            {
+                bool possible = sel != null && sel.Abandonnable
+                                && _coord.Chaine.Actives.Contains(sel.Id);
+                if (!possible) _abandonArmeId = "";
+                _boutonAbandon.interactable = possible;
+                _boutonAbandon.GetComponentInChildren<Text>().text =
+                    possible && _abandonArmeId == sel.Id
+                        ? "Confirmer ?" : "Abandonner";
+            }
+            if (_boutonPartager != null)
+            {
+                _boutonPartager.interactable = sel != null;
+                _boutonPartager.GetComponentInChildren<Text>().text =
+                    Time.unscaledTime < _partageJusqua
+                        ? "Résumé copié ✓" : "Partager";
+            }
+        }
+
+        // Sélectionner au livre = suivre (Dave, 2026-12-19) :
+        // la quête cliquée entre au tracker (si place) et le
+        // guidage la montre en priorité. Le bouton Suivre
+        // reste pour retirer du suivi.
+        void Selectionner(string id)
+        {
+            _selectionId = id;
+            if (_coord != null && _coord.Chaine != null)
+            {
+                if (!_coord.Chaine.Suivies.Contains(id))
+                    _coord.Chaine.BasculerSuivi(id);
+                ReglagesAubelia.DefinirQueteSelectionneeGuidage(id);
+                TrackerQuetesAubelia.Rafraichir();
+            }
+            Rafraichir();
+        }
+
+        void BasculerSuiviSelection()
+        {
+            _abandonArmeId = "";
+            _coord.Chaine.BasculerSuivi(_selectionId);
+            Rafraichir();
+        }
+
+        void AbandonnerSelection()
+        {
+            // Deux clics : armer, puis confirmer sur la meme quete.
+            if (_abandonArmeId != _selectionId)
+            {
+                _abandonArmeId = _selectionId;
+                Rafraichir();
+                return;
+            }
+            _abandonArmeId = "";
+            _coord.Chaine.Abandonner(_selectionId);
+            Rafraichir();
+        }
+
+        void PartagerSelection()
+        {
+            GUIUtility.systemCopyBuffer =
+                _titreDetail.text + "\n" + _detail.text;
+            _partageJusqua = Time.unscaledTime + 2.5f;
+            MajCompteurEtBoutons();
+        }
+
+        void AfficherDetail()
+        {
+            foreach (Transform enfant in _recompenses) Destroy(enfant.gameObject);
+            var q = DefinitionsQuetesT3.ParId(_selectionId);
+            if (q == null)
+            { _titreDetail.text = ""; _detail.text = "Sélectionne une quête."; return; }
+            string etat = EtatTexte(q, out _);
+            _titreDetail.text = q.Titre;
+            var lignes = new List<string>
+            {
+                $"<color=#6B5844>{q.Chapitre} · niveau {q.NiveauRequis} · étages {q.EtageMin}-{q.EtageMax}" +
+                (q.BossGate > 0 ? $" · BOSS-GATE {q.BossGate}" : "") + $" · {etat}</color>",
+                "",
+                $"Donneur : {q.DonneurNom} — {q.LieuDepart}",
+                $"Objectifs : {q.LieuFin} — puis retour chez {q.DonneurNom}",
+                "",
+                "<b>Objectifs</b>",
+            };
+            for (int i = 0; i < q.Objectifs.Length; i++)
+            {
+                int fait = _coord.Chaine.ProgressionDe(q, i);
+                string coche = fait >= q.Objectifs[i].Quantite ? "[x]" : "[ ]";
+                lignes.Add($"  {coche} {q.Objectifs[i].Libelle} " +
+                           $"({fait}/{q.Objectifs[i].Quantite})");
+            }
+            if (_coord.Chaine.PreteARendre(q))
+                lignes.Add($"  [ ] Retourner voir {q.DonneurNom}");
+            lignes.Add("");
+            lignes.Add("<b>Dialogue</b>");
+            foreach (var l in q.DialogueIntro) lignes.Add("  " + l);
+            foreach (var l in q.DialogueFin) lignes.Add("  " + l);
+            if (q.Repetables && _coord.Chaine.Repetitions.TryGetValue(q.Id, out var n))
+            { lignes.Add(""); lignes.Add($"Répétée {n} fois."); }
+            lignes.Add("");
+            lignes.Add(_coord.Chaine.Suivies.Contains(q.Id)
+                ? "Suivie dans le HUD."
+                : "Non suivie (bouton ci-dessous, 5 suivis max).");
+            if (!q.Abandonnable)
+                lignes.Add("Quête d'histoire/déblocage : abandon impossible.");
+            _detail.text = string.Join("\n", lignes);
+
+            // Récompenses : exp/or en texte, items en icônes existantes.
+            UiFactory.Label(_recompenses,
+                $"Récompenses : {q.Xp} exp · {q.Or} or" +
+                (string.IsNullOrEmpty(q.DeblocageId) ? ""
+                    : " · Déblocage : " + _coord.T1.NomDeblocage(q.DeblocageId)),
+                16, TexteParchemin, new Vector2(0, 1), new Vector2(1, 1),
+                new Vector2(0, -30), new Vector2(0, 0),
+                TextAnchor.MiddleLeft, FontStyle.Bold);
+            float x = 0f;
+            foreach (var item in q.Items)
+            {
+                if (x > 600f) break; // contenu dans le parchemin
+                var tex = Resources.Load<Texture2D>("AubeliaItems/" + item.ItemId);
+                if (tex != null)
+                {
+                    var img = UiFactory.Panel(_recompenses, "Icone_" + item.ItemId,
+                        Color.white, new Vector2(0, 0), new Vector2(0, 0),
+                        new Vector2(x, 0), new Vector2(x + 44, 44));
+                    img.sprite = Sprite.Create(tex,
+                        new Rect(0, 0, tex.width, tex.height),
+                        new Vector2(0.5f, 0.5f));
+                    img.preserveAspect = true;
+                    img.raycastTarget = false;
+                    UiFactory.Label(img.transform, "x" + item.Quantite, 14,
+                        TexteParchemin, new Vector2(1, 0), new Vector2(1, 0),
+                        new Vector2(-30, -4), new Vector2(2, 18),
+                        TextAnchor.MiddleRight, FontStyle.Bold);
+                    x += 54f;
+                }
+                else
+                {
+                    UiFactory.Label(_recompenses,
+                        $"{MateriauxT3.NomAffiche(item.ItemId)} x{item.Quantite}", 15, TexteParcheminDim,
+                        new Vector2(0, 0), new Vector2(0, 0),
+                        new Vector2(x, 8), new Vector2(x + 180, 36));
+                    x += 186f;
+                }
+            }
+        }
+    }
+}
