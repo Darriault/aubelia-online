@@ -1,0 +1,885 @@
+{
+ "genereLe": "2026-12-15",
+ "source": "mmorpg-3d-godot/assets/fx-sorts/pixel (strips evolutions valides Dave 14 dec. 2026)",
+ "destination": "Assets/Aubelia/Personnage/Resources/AubeliaPerso/fx",
+ "format": "frame 128x128 collee au centre d'un canvas 256x256, aucun pixel retouche",
+ "crees": 546,
+ "dejaPresents": 6,
+ "strips": [
+  {
+   "slug": "mur_de_brume",
+   "classe": "garde_brume",
+   "couches": [
+    "mur_de_brume",
+    "mur_de_brume_back",
+    "mur_de_brume_front"
+   ],
+   "sources": {
+    "mur_de_brume": {
+     "fichierGodot": "assets/fx-sorts/pixel/mur_de_brume.png",
+     "md5": "9a51f41551852c8fc1d12205bae28c13",
+     "octets": 49502
+    },
+    "mur_de_brume_back": {
+     "fichierGodot": "assets/fx-sorts/pixel/mur_de_brume_back.png",
+     "md5": "933ac4d1848a341e1dbc7e1a6d11c394",
+     "octets": 28083
+    },
+    "mur_de_brume_front": {
+     "fichierGodot": "assets/fx-sorts/pixel/mur_de_brume_front.png",
+     "md5": "cc79fec9412e56f1df85cc2fde35b320",
+     "octets": 28436
+    }
+   }
+  },
+  {
+   "slug": "bouclier_d_aube_pale",
+   "classe": "garde_brume",
+   "couches": [
+    "bouclier_d_aube_pale"
+   ],
+   "sources": {
+    "bouclier_d_aube_pale": {
+     "fichierGodot": "assets/fx-sorts/pixel/bouclier_d_aube_pale.png",
+     "md5": "07ae0f937183417fd95b2500d0f85087",
+     "octets": 53103
+    }
+   }
+  },
+  {
+   "slug": "ancre_de_garde",
+   "classe": "garde_brume",
+   "couches": [
+    "ancre_de_garde",
+    "ancre_de_garde_back",
+    "ancre_de_garde_front"
+   ],
+   "sources": {
+    "ancre_de_garde": {
+     "fichierGodot": "assets/fx-sorts/pixel/ancre_de_garde.png",
+     "md5": "6e42cd74a8c9c77f4c8c44780d4ba7d4",
+     "octets": 56855
+    },
+    "ancre_de_garde_back": {
+     "fichierGodot": "assets/fx-sorts/pixel/ancre_de_garde_back.png",
+     "md5": "85e93cc310c8b25b7a070c8368637773",
+     "octets": 32823
+    },
+    "ancre_de_garde_front": {
+     "fichierGodot": "assets/fx-sorts/pixel/ancre_de_garde_front.png",
+     "md5": "4fe22fafae9f613490f99437287cf37c",
+     "octets": 32944
+    }
+   }
+  },
+  {
+   "slug": "riposte_blanche",
+   "classe": "garde_brume",
+   "couches": [
+    "riposte_blanche"
+   ],
+   "sources": {
+    "riposte_blanche": {
+     "fichierGodot": "assets/fx-sorts/pixel/riposte_blanche.png",
+     "md5": "47829ba2a1bb4ceafd092844a217e5c3",
+     "octets": 47921
+    }
+   }
+  },
+  {
+   "slug": "forteresse_blanche",
+   "classe": "garde_brume",
+   "couches": [
+    "forteresse_blanche",
+    "forteresse_blanche_back",
+    "forteresse_blanche_front"
+   ],
+   "sources": {
+    "forteresse_blanche": {
+     "fichierGodot": "assets/fx-sorts/pixel/forteresse_blanche.png",
+     "md5": "c0a12c5da302aa984e9f24a18fec5b90",
+     "octets": 38290
+    },
+    "forteresse_blanche_back": {
+     "fichierGodot": "assets/fx-sorts/pixel/forteresse_blanche_back.png",
+     "md5": "132522e81a918433a943860f299d5426",
+     "octets": 21715
+    },
+    "forteresse_blanche_front": {
+     "fichierGodot": "assets/fx-sorts/pixel/forteresse_blanche_front.png",
+     "md5": "8c90d7e76ef9121fc87415c5a2aa6e2b",
+     "octets": 22824
+    }
+   }
+  },
+  {
+   "slug": "pas_de_cendre",
+   "classe": "lame_cendres",
+   "couches": [
+    "pas_de_cendre",
+    "pas_de_cendre_back",
+    "pas_de_cendre_front"
+   ],
+   "sources": {
+    "pas_de_cendre": {
+     "fichierGodot": "assets/fx-sorts/pixel/pas_de_cendre.png",
+     "md5": "05ff594f8e7304f3c971484746f73585",
+     "octets": 63620
+    },
+    "pas_de_cendre_back": {
+     "fichierGodot": "assets/fx-sorts/pixel/pas_de_cendre_back.png",
+     "md5": "2d1b577d3e1f9bca58d012270c34110f",
+     "octets": 34759
+    },
+    "pas_de_cendre_front": {
+     "fichierGodot": "assets/fx-sorts/pixel/pas_de_cendre_front.png",
+     "md5": "42fc7cedeebc7f482c76e545475b0c90",
+     "octets": 45577
+    }
+   }
+  },
+  {
+   "slug": "laceration_vive",
+   "classe": "lame_cendres",
+   "couches": [
+    "laceration_vive"
+   ],
+   "sources": {
+    "laceration_vive": {
+     "fichierGodot": "assets/fx-sorts/pixel/laceration_vive.png",
+     "md5": "3a114153d4b942df881f24fbf81a08e2",
+     "octets": 50506
+    }
+   }
+  },
+  {
+   "slug": "enduction_de_braise",
+   "classe": "lame_cendres",
+   "couches": [
+    "enduction_de_braise"
+   ],
+   "sources": {
+    "enduction_de_braise": {
+     "fichierGodot": "assets/fx-sorts/pixel/enduction_de_braise.png",
+     "md5": "3ddca09e6c275235d57b3a0215b07f87",
+     "octets": 52442
+    }
+   }
+  },
+  {
+   "slug": "danse_d_esquive",
+   "classe": "lame_cendres",
+   "couches": [
+    "danse_d_esquive"
+   ],
+   "sources": {
+    "danse_d_esquive": {
+     "fichierGodot": "assets/fx-sorts/pixel/danse_d_esquive.png",
+     "md5": "32b4c1e4ce2032db26d92e25947a458a",
+     "octets": 68578
+    }
+   }
+  },
+  {
+   "slug": "danse_des_braises",
+   "classe": "lame_cendres",
+   "couches": [
+    "danse_des_braises",
+    "danse_des_braises_back",
+    "danse_des_braises_front"
+   ],
+   "sources": {
+    "danse_des_braises": {
+     "fichierGodot": "assets/fx-sorts/pixel/danse_des_braises.png",
+     "md5": "95506c6c6f98370258bfd556f3bce29e",
+     "octets": 68393
+    },
+    "danse_des_braises_back": {
+     "fichierGodot": "assets/fx-sorts/pixel/danse_des_braises_back.png",
+     "md5": "7f0276440b1b1b690480f426cee0d60a",
+     "octets": 36347
+    },
+    "danse_des_braises_front": {
+     "fichierGodot": "assets/fx-sorts/pixel/danse_des_braises_front.png",
+     "md5": "fd558a2d8a5908ba5df4a582d0523dcd",
+     "octets": 40633
+    }
+   }
+  },
+  {
+   "slug": "collet_de_seve",
+   "classe": "pisteur_sylvestre",
+   "couches": [
+    "collet_de_seve",
+    "collet_de_seve_back",
+    "collet_de_seve_front"
+   ],
+   "sources": {
+    "collet_de_seve": {
+     "fichierGodot": "assets/fx-sorts/pixel/collet_de_seve.png",
+     "md5": "d9ac42eea4b3fff9eb26d01580807072",
+     "octets": 67408
+    },
+    "collet_de_seve_back": {
+     "fichierGodot": "assets/fx-sorts/pixel/collet_de_seve_back.png",
+     "md5": "0f8a23da69aa5fe20bfa5fe0261f688a",
+     "octets": 37290
+    },
+    "collet_de_seve_front": {
+     "fichierGodot": "assets/fx-sorts/pixel/collet_de_seve_front.png",
+     "md5": "0687cc70d179114974f50974726dd134",
+     "octets": 38910
+    }
+   }
+  },
+  {
+   "slug": "spores_endormantes",
+   "classe": "pisteur_sylvestre",
+   "couches": [
+    "spores_endormantes",
+    "spores_endormantes_back",
+    "spores_endormantes_front"
+   ],
+   "sources": {
+    "spores_endormantes": {
+     "fichierGodot": "assets/fx-sorts/pixel/spores_endormantes.png",
+     "md5": "2a8074067a1f009b855c0248c3f0de24",
+     "octets": 58225
+    },
+    "spores_endormantes_back": {
+     "fichierGodot": "assets/fx-sorts/pixel/spores_endormantes_back.png",
+     "md5": "3bae7975da3b49ce84f85361b8d4d79f",
+     "octets": 32088
+    },
+    "spores_endormantes_front": {
+     "fichierGodot": "assets/fx-sorts/pixel/spores_endormantes_front.png",
+     "md5": "08d4fa5be218db0a2471fcc11cee05e6",
+     "octets": 34339
+    }
+   }
+  },
+  {
+   "slug": "appel_du_sous_bois",
+   "classe": "pisteur_sylvestre",
+   "couches": [
+    "appel_du_sous_bois",
+    "appel_du_sous_bois_back",
+    "appel_du_sous_bois_front"
+   ],
+   "sources": {
+    "appel_du_sous_bois": {
+     "fichierGodot": "assets/fx-sorts/pixel/appel_du_sous_bois.png",
+     "md5": "d6369c8fc69ea167714a1c04054fbf42",
+     "octets": 57579
+    },
+    "appel_du_sous_bois_back": {
+     "fichierGodot": "assets/fx-sorts/pixel/appel_du_sous_bois_back.png",
+     "md5": "23db0a8138eed20058d24d3c545f03e4",
+     "octets": 30585
+    },
+    "appel_du_sous_bois_front": {
+     "fichierGodot": "assets/fx-sorts/pixel/appel_du_sous_bois_front.png",
+     "md5": "f54750d90e420ec66ad12aa3ace13290",
+     "octets": 47148
+    }
+   }
+  },
+  {
+   "slug": "camouflage_de_feuilles",
+   "classe": "pisteur_sylvestre",
+   "couches": [
+    "camouflage_de_feuilles"
+   ],
+   "sources": {
+    "camouflage_de_feuilles": {
+     "fichierGodot": "assets/fx-sorts/pixel/camouflage_de_feuilles.png",
+     "md5": "c1af89be8a5717e288eec79219aad787",
+     "octets": 76013
+    }
+   }
+  },
+  {
+   "slug": "foret_qui_se_referme",
+   "classe": "pisteur_sylvestre",
+   "couches": [
+    "foret_qui_se_referme",
+    "foret_qui_se_referme_back",
+    "foret_qui_se_referme_front"
+   ],
+   "sources": {
+    "foret_qui_se_referme": {
+     "fichierGodot": "assets/fx-sorts/pixel/foret_qui_se_referme.png",
+     "md5": "c4997dd254a89a74f04438ab52ab5606",
+     "octets": 99112
+    },
+    "foret_qui_se_referme_back": {
+     "fichierGodot": "assets/fx-sorts/pixel/foret_qui_se_referme_back.png",
+     "md5": "500012573c430acec5ccb738400046da",
+     "octets": 53891
+    },
+    "foret_qui_se_referme_front": {
+     "fichierGodot": "assets/fx-sorts/pixel/foret_qui_se_referme_front.png",
+     "md5": "40f0503900ebfaf95da31c0aa7d72c52",
+     "octets": 57968
+    }
+   }
+  },
+  {
+   "slug": "plongeon_du_faucon",
+   "classe": "fauconnier_falaises",
+   "couches": [
+    "plongeon_du_faucon"
+   ],
+   "sources": {
+    "plongeon_du_faucon": {
+     "fichierGodot": "assets/fx-sorts/pixel/plongeon_du_faucon.png",
+     "md5": "0a9e7a135902fc3c13b1502942713c87",
+     "octets": 94642
+    }
+   }
+  },
+  {
+   "slug": "tir_de_corniche",
+   "classe": "fauconnier_falaises",
+   "couches": [
+    "tir_de_corniche"
+   ],
+   "sources": {
+    "tir_de_corniche": {
+     "fichierGodot": "assets/fx-sorts/pixel/tir_de_corniche.png",
+     "md5": "0224cd7f42f70c26a6b3b48678f7278e",
+     "octets": 70215
+    }
+   }
+  },
+  {
+   "slug": "bourrasque",
+   "classe": "fauconnier_falaises",
+   "couches": [
+    "bourrasque"
+   ],
+   "sources": {
+    "bourrasque": {
+     "fichierGodot": "assets/fx-sorts/pixel/bourrasque.png",
+     "md5": "3686719bb4d61548808624ab16190513",
+     "octets": 48762
+    }
+   }
+  },
+  {
+   "slug": "oeil_du_rapace",
+   "classe": "fauconnier_falaises",
+   "couches": [
+    "oeil_du_rapace"
+   ],
+   "sources": {
+    "oeil_du_rapace": {
+     "fichierGodot": "assets/fx-sorts/pixel/oeil_du_rapace.png",
+     "md5": "c9bd574fc69aac13db5d4f32fff7c0e5",
+     "octets": 88524
+    }
+   }
+  },
+  {
+   "slug": "chute_du_ciel",
+   "classe": "fauconnier_falaises",
+   "couches": [
+    "chute_du_ciel",
+    "chute_du_ciel_back",
+    "chute_du_ciel_front"
+   ],
+   "sources": {
+    "chute_du_ciel": {
+     "fichierGodot": "assets/fx-sorts/pixel/chute_du_ciel.png",
+     "md5": "f16086e9bb86d536c258beabab46a251",
+     "octets": 78804
+    },
+    "chute_du_ciel_back": {
+     "fichierGodot": "assets/fx-sorts/pixel/chute_du_ciel_back.png",
+     "md5": "f14412619cce77fc8f89dfb8c9b7cb09",
+     "octets": 63469
+    },
+    "chute_du_ciel_front": {
+     "fichierGodot": "assets/fx-sorts/pixel/chute_du_ciel_front.png",
+     "md5": "57166f66897a4c346f8086da3a87da32",
+     "octets": 26897
+    }
+   }
+  },
+  {
+   "slug": "piliers_de_pierre",
+   "classe": "geomancien_profondeurs",
+   "couches": [
+    "piliers_de_pierre",
+    "piliers_de_pierre_back",
+    "piliers_de_pierre_front"
+   ],
+   "sources": {
+    "piliers_de_pierre": {
+     "fichierGodot": "assets/fx-sorts/pixel/piliers_de_pierre.png",
+     "md5": "39b238463b0628d60b4a27d5165a0a5c",
+     "octets": 113963
+    },
+    "piliers_de_pierre_back": {
+     "fichierGodot": "assets/fx-sorts/pixel/piliers_de_pierre_back.png",
+     "md5": "91367c3e001a05f77804a4109337f540",
+     "octets": 100880
+    },
+    "piliers_de_pierre_front": {
+     "fichierGodot": "assets/fx-sorts/pixel/piliers_de_pierre_front.png",
+     "md5": "3785c41d6fef0946cbb727654d13d670",
+     "octets": 25781
+    }
+   }
+  },
+  {
+   "slug": "pluie_de_rocs",
+   "classe": "geomancien_profondeurs",
+   "couches": [
+    "pluie_de_rocs",
+    "pluie_de_rocs_back",
+    "pluie_de_rocs_front"
+   ],
+   "sources": {
+    "pluie_de_rocs": {
+     "fichierGodot": "assets/fx-sorts/pixel/pluie_de_rocs.png",
+     "md5": "361076b9061678a0197bfee56899ec58",
+     "octets": 127556
+    },
+    "pluie_de_rocs_back": {
+     "fichierGodot": "assets/fx-sorts/pixel/pluie_de_rocs_back.png",
+     "md5": "83e45893feee6ef16039e2792b5843d6",
+     "octets": 112252
+    },
+    "pluie_de_rocs_front": {
+     "fichierGodot": "assets/fx-sorts/pixel/pluie_de_rocs_front.png",
+     "md5": "8a2875ff70f67246cad4dba5db37ed96",
+     "octets": 33172
+    }
+   }
+  },
+  {
+   "slug": "faille_lente",
+   "classe": "geomancien_profondeurs",
+   "couches": [
+    "faille_lente",
+    "faille_lente_back",
+    "faille_lente_front"
+   ],
+   "sources": {
+    "faille_lente": {
+     "fichierGodot": "assets/fx-sorts/pixel/faille_lente.png",
+     "md5": "26cfa4fa02a5d3b1fd5f286ca59e0d48",
+     "octets": 39718
+    },
+    "faille_lente_back": {
+     "fichierGodot": "assets/fx-sorts/pixel/faille_lente_back.png",
+     "md5": "443a8f4a31ccec0c784efac43f9529e5",
+     "octets": 25459
+    },
+    "faille_lente_front": {
+     "fichierGodot": "assets/fx-sorts/pixel/faille_lente_front.png",
+     "md5": "65b3060f36765e13300a4791edbecb8f",
+     "octets": 28061
+    }
+   }
+  },
+  {
+   "slug": "peau_de_cristal",
+   "classe": "geomancien_profondeurs",
+   "couches": [
+    "peau_de_cristal",
+    "peau_de_cristal_back",
+    "peau_de_cristal_front"
+   ],
+   "sources": {
+    "peau_de_cristal": {
+     "fichierGodot": "assets/fx-sorts/pixel/peau_de_cristal.png",
+     "md5": "a07a83d9ff2c553a519428e93422b368",
+     "octets": 95863
+    },
+    "peau_de_cristal_back": {
+     "fichierGodot": "assets/fx-sorts/pixel/peau_de_cristal_back.png",
+     "md5": "3956bd0df3fd71d853b8ae04f21a4333",
+     "octets": 65195
+    },
+    "peau_de_cristal_front": {
+     "fichierGodot": "assets/fx-sorts/pixel/peau_de_cristal_front.png",
+     "md5": "31afd3c0dae66ec40a03731c1f8dbed6",
+     "octets": 38237
+    }
+   }
+  },
+  {
+   "slug": "eveil_de_la_montagne",
+   "classe": "geomancien_profondeurs",
+   "couches": [
+    "eveil_de_la_montagne",
+    "eveil_de_la_montagne_back",
+    "eveil_de_la_montagne_front"
+   ],
+   "sources": {
+    "eveil_de_la_montagne": {
+     "fichierGodot": "assets/fx-sorts/pixel/eveil_de_la_montagne.png",
+     "md5": "6c9f471c9189e8a9cba2e2a80e88f568",
+     "octets": 160343
+    },
+    "eveil_de_la_montagne_back": {
+     "fichierGodot": "assets/fx-sorts/pixel/eveil_de_la_montagne_back.png",
+     "md5": "f503bda265869c89dfc0800cfa001cf5",
+     "octets": 151559
+    },
+    "eveil_de_la_montagne_front": {
+     "fichierGodot": "assets/fx-sorts/pixel/eveil_de_la_montagne_front.png",
+     "md5": "bfc3806c7bef49287c33e07a6511ef31",
+     "octets": 24607
+    }
+   }
+  },
+  {
+   "slug": "vortex_de_rosee",
+   "classe": "tisseur_echos",
+   "couches": [
+    "vortex_de_rosee",
+    "vortex_de_rosee_back",
+    "vortex_de_rosee_front"
+   ],
+   "sources": {
+    "vortex_de_rosee": {
+     "fichierGodot": "assets/fx-sorts/pixel/vortex_de_rosee.png",
+     "md5": "52f559573d90ad9b3b15a19d3a3fb88f",
+     "octets": 106799
+    },
+    "vortex_de_rosee_back": {
+     "fichierGodot": "assets/fx-sorts/pixel/vortex_de_rosee_back.png",
+     "md5": "1ec9237e5d9be5d01cdafc969385f69e",
+     "octets": 87246
+    },
+    "vortex_de_rosee_front": {
+     "fichierGodot": "assets/fx-sorts/pixel/vortex_de_rosee_front.png",
+     "md5": "43b5ccefb792cb6612c0694efeda12ca",
+     "octets": 38182
+    }
+   }
+  },
+  {
+   "slug": "tonnerre_en_retour",
+   "classe": "tisseur_echos",
+   "couches": [
+    "tonnerre_en_retour"
+   ],
+   "sources": {
+    "tonnerre_en_retour": {
+     "fichierGodot": "assets/fx-sorts/pixel/tonnerre_en_retour.png",
+     "md5": "1672e66727506c8d9401c64ba7990e33",
+     "octets": 89948
+    }
+   }
+  },
+  {
+   "slug": "double_inscription",
+   "classe": "tisseur_echos",
+   "couches": [
+    "double_inscription",
+    "double_inscription_back",
+    "double_inscription_front"
+   ],
+   "sources": {
+    "double_inscription": {
+     "fichierGodot": "assets/fx-sorts/pixel/double_inscription.png",
+     "md5": "e86893830b57c8696d218fb083cb9463",
+     "octets": 88243
+    },
+    "double_inscription_back": {
+     "fichierGodot": "assets/fx-sorts/pixel/double_inscription_back.png",
+     "md5": "458d8ad7f19d755793c0a36ec4c313c8",
+     "octets": 64491
+    },
+    "double_inscription_front": {
+     "fichierGodot": "assets/fx-sorts/pixel/double_inscription_front.png",
+     "md5": "fb4355e4024d1f7f52bc9fb0bfda10a6",
+     "octets": 43700
+    }
+   }
+  },
+  {
+   "slug": "silence_tisse",
+   "classe": "tisseur_echos",
+   "couches": [
+    "silence_tisse",
+    "silence_tisse_back",
+    "silence_tisse_front"
+   ],
+   "sources": {
+    "silence_tisse": {
+     "fichierGodot": "assets/fx-sorts/pixel/silence_tisse.png",
+     "md5": "cb7424957735843e9af5b235a4dc5813",
+     "octets": 122165
+    },
+    "silence_tisse_back": {
+     "fichierGodot": "assets/fx-sorts/pixel/silence_tisse_back.png",
+     "md5": "8ed0a30900524435f1609d6d6d83b5cd",
+     "octets": 77365
+    },
+    "silence_tisse_front": {
+     "fichierGodot": "assets/fx-sorts/pixel/silence_tisse_front.png",
+     "md5": "57bcfe5ddba97f6a612e02dce16613c3",
+     "octets": 67210
+    }
+   }
+  },
+  {
+   "slug": "choeur_des_echos",
+   "classe": "tisseur_echos",
+   "couches": [
+    "choeur_des_echos",
+    "choeur_des_echos_back",
+    "choeur_des_echos_front"
+   ],
+   "sources": {
+    "choeur_des_echos": {
+     "fichierGodot": "assets/fx-sorts/pixel/choeur_des_echos.png",
+     "md5": "f30773c3add422c2f226ec699c3306b3",
+     "octets": 135243
+    },
+    "choeur_des_echos_back": {
+     "fichierGodot": "assets/fx-sorts/pixel/choeur_des_echos_back.png",
+     "md5": "612c9ac40d3d86e2d5444c4dc0ed897d",
+     "octets": 114793
+    },
+    "choeur_des_echos_front": {
+     "fichierGodot": "assets/fx-sorts/pixel/choeur_des_echos_front.png",
+     "md5": "1c2ac4dd505223acc25ed41666f2e912",
+     "octets": 42305
+    }
+   }
+  },
+  {
+   "slug": "rayon_d_aube",
+   "classe": "veilleur_aube",
+   "couches": [
+    "rayon_d_aube"
+   ],
+   "sources": {
+    "rayon_d_aube": {
+     "fichierGodot": "assets/fx-sorts/pixel/rayon_d_aube.png",
+     "md5": "4933f634fb331ca4b9cae5df1c8ee8a1",
+     "octets": 47571
+    }
+   }
+  },
+  {
+   "slug": "egide_solaire",
+   "classe": "veilleur_aube",
+   "couches": [
+    "egide_solaire",
+    "egide_solaire_back",
+    "egide_solaire_front"
+   ],
+   "sources": {
+    "egide_solaire": {
+     "fichierGodot": "assets/fx-sorts/pixel/egide_solaire.png",
+     "md5": "b0f257522790aee8708c0605dce04642",
+     "octets": 79199
+    },
+    "egide_solaire_back": {
+     "fichierGodot": "assets/fx-sorts/pixel/egide_solaire_back.png",
+     "md5": "3a7f4e6e1d907c0e4d3c4778a53551c3",
+     "octets": 64896
+    },
+    "egide_solaire_front": {
+     "fichierGodot": "assets/fx-sorts/pixel/egide_solaire_front.png",
+     "md5": "78474b8aa52e3a76627e3a36137f15aa",
+     "octets": 25618
+    }
+   }
+  },
+  {
+   "slug": "croix_de_lumiere",
+   "classe": "veilleur_aube",
+   "couches": [
+    "croix_de_lumiere",
+    "croix_de_lumiere_back",
+    "croix_de_lumiere_front"
+   ],
+   "sources": {
+    "croix_de_lumiere": {
+     "fichierGodot": "assets/fx-sorts/pixel/croix_de_lumiere.png",
+     "md5": "f6c0cebfa5731743897b44324dbe0b0d",
+     "octets": 97192
+    },
+    "croix_de_lumiere_back": {
+     "fichierGodot": "assets/fx-sorts/pixel/croix_de_lumiere_back.png",
+     "md5": "e8757c3754b2f22830df675cc28966b0",
+     "octets": 80262
+    },
+    "croix_de_lumiere_front": {
+     "fichierGodot": "assets/fx-sorts/pixel/croix_de_lumiere_front.png",
+     "md5": "7ca28bef39c7ab9dd91b65d3691aabc8",
+     "octets": 31077
+    }
+   }
+  },
+  {
+   "slug": "reveil",
+   "classe": "veilleur_aube",
+   "couches": [
+    "reveil",
+    "reveil_back",
+    "reveil_front"
+   ],
+   "sources": {
+    "reveil": {
+     "fichierGodot": "assets/fx-sorts/pixel/reveil.png",
+     "md5": "dafa686d7145be172eae1ea3f12a5eaa",
+     "octets": 88454
+    },
+    "reveil_back": {
+     "fichierGodot": "assets/fx-sorts/pixel/reveil_back.png",
+     "md5": "b3bab6297ed7ae45bdc2f16e6e39a1fe",
+     "octets": 75563
+    },
+    "reveil_front": {
+     "fichierGodot": "assets/fx-sorts/pixel/reveil_front.png",
+     "md5": "d3b8a9d5a0d772f3c47c4ef880876700",
+     "octets": 21654
+    }
+   }
+  },
+  {
+   "slug": "lever_du_jour",
+   "classe": "veilleur_aube",
+   "couches": [
+    "lever_du_jour",
+    "lever_du_jour_back",
+    "lever_du_jour_front"
+   ],
+   "sources": {
+    "lever_du_jour": {
+     "fichierGodot": "assets/fx-sorts/pixel/lever_du_jour.png",
+     "md5": "03a9262a398370c5a3ecb2fc7375e3ca",
+     "octets": 106833
+    },
+    "lever_du_jour_back": {
+     "fichierGodot": "assets/fx-sorts/pixel/lever_du_jour_back.png",
+     "md5": "f81fe6901c707133dd426339b106bbf5",
+     "octets": 91997
+    },
+    "lever_du_jour_front": {
+     "fichierGodot": "assets/fx-sorts/pixel/lever_du_jour_front.png",
+     "md5": "d30bf9ccea233a8c279038c3b2219b2a",
+     "octets": 26065
+    }
+   }
+  },
+  {
+   "slug": "lame_de_brume",
+   "classe": "passeur_ombres",
+   "couches": [
+    "lame_de_brume"
+   ],
+   "sources": {
+    "lame_de_brume": {
+     "fichierGodot": "assets/fx-sorts/pixel/lame_de_brume.png",
+     "md5": "e703401be678fb9f939b754d8c3b54e9",
+     "octets": 74874
+    }
+   }
+  },
+  {
+   "slug": "pas_d_ombre",
+   "classe": "passeur_ombres",
+   "couches": [
+    "pas_d_ombre",
+    "pas_d_ombre_back",
+    "pas_d_ombre_front"
+   ],
+   "sources": {
+    "pas_d_ombre": {
+     "fichierGodot": "assets/fx-sorts/pixel/pas_d_ombre.png",
+     "md5": "00af2d655058ae9120bfa50dedc468c4",
+     "octets": 31966
+    },
+    "pas_d_ombre_back": {
+     "fichierGodot": "assets/fx-sorts/pixel/pas_d_ombre_back.png",
+     "md5": "1b1bec9c9f507a9e679f57d4bd307c7e",
+     "octets": 23190
+    },
+    "pas_d_ombre_front": {
+     "fichierGodot": "assets/fx-sorts/pixel/pas_d_ombre_front.png",
+     "md5": "b70c1db414b489c38cbda0d8bf7aa0ad",
+     "octets": 24354
+    }
+   }
+  },
+  {
+   "slug": "voile_de_silence",
+   "classe": "passeur_ombres",
+   "couches": [
+    "voile_de_silence",
+    "voile_de_silence_back",
+    "voile_de_silence_front"
+   ],
+   "sources": {
+    "voile_de_silence": {
+     "fichierGodot": "assets/fx-sorts/pixel/voile_de_silence.png",
+     "md5": "8335e6833ad4babfabb8150bee7edb42",
+     "octets": 58451
+    },
+    "voile_de_silence_back": {
+     "fichierGodot": "assets/fx-sorts/pixel/voile_de_silence_back.png",
+     "md5": "4b2a9eb864ba67a23535a3f6079ac8dd",
+     "octets": 46218
+    },
+    "voile_de_silence_front": {
+     "fichierGodot": "assets/fx-sorts/pixel/voile_de_silence_front.png",
+     "md5": "3eeff69d1f70e9f606f346d8eb404b14",
+     "octets": 20234
+    }
+   }
+  },
+  {
+   "slug": "marque_du_passeur",
+   "classe": "passeur_ombres",
+   "couches": [
+    "marque_du_passeur",
+    "marque_du_passeur_back",
+    "marque_du_passeur_front"
+   ],
+   "sources": {
+    "marque_du_passeur": {
+     "fichierGodot": "assets/fx-sorts/pixel/marque_du_passeur.png",
+     "md5": "d418ee649617c66806d1b758538a0848",
+     "octets": 62076
+    },
+    "marque_du_passeur_back": {
+     "fichierGodot": "assets/fx-sorts/pixel/marque_du_passeur_back.png",
+     "md5": "2b0b0ffaa4e50d70fed9795701112454",
+     "octets": 53975
+    },
+    "marque_du_passeur_front": {
+     "fichierGodot": "assets/fx-sorts/pixel/marque_du_passeur_front.png",
+     "md5": "0d776dd8e68c7c36205e8d407c05047c",
+     "octets": 20236
+    }
+   }
+  },
+  {
+   "slug": "traversee_des_ombres",
+   "classe": "passeur_ombres",
+   "couches": [
+    "traversee_des_ombres"
+   ],
+   "sources": {
+    "traversee_des_ombres": {
+     "fichierGodot": "assets/fx-sorts/pixel/traversee_des_ombres.png",
+     "md5": "9a9150fac0606c5de26257e9eb523f11",
+     "octets": 147875
+    }
+   }
+  }
+ ],
+ "totalStrips": 40,
+ "totalAvecCouches": 26,
+ "totalFrames": 552
+}

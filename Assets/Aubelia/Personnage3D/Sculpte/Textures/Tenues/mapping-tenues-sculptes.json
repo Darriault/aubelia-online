@@ -1,0 +1,1208 @@
+{
+ "pnj": {
+  "boulangere": {
+   "modele": "Female_Peasant",
+   "texture": "Tenues/T_Pnj_boulangere_Peasant.png",
+   "base": [
+    0.42,
+    0.3,
+    0.2
+   ],
+   "fonce": [
+    0.36,
+    0.28,
+    0.21
+   ],
+   "accent": [
+    0.56,
+    0.4,
+    0.24
+   ],
+   "tablier_peplum": true
+  },
+  "bram_forgeron": {
+   "modele": "Male_Peasant",
+   "texture": "Tenues/T_Pnj_bram_forgeron_Peasant.png",
+   "base": [
+    0.24,
+    0.2,
+    0.18
+   ],
+   "fonce": [
+    0.32,
+    0.27,
+    0.23
+   ],
+   "accent": [
+    0.5,
+    0.25,
+    0.13
+   ],
+   "tablier_peplum": true
+  },
+  "marchand": {
+   "modele": "Male_Peasant",
+   "texture": "Tenues/T_Pnj_marchand_Peasant.png",
+   "base": [
+    0.3,
+    0.28,
+    0.18
+   ],
+   "fonce": [
+    0.34,
+    0.3,
+    0.22
+   ],
+   "accent": [
+    0.52,
+    0.42,
+    0.22
+   ],
+   "tablier_peplum": false
+  },
+  "conservateur": {
+   "modele": "Male_Peasant",
+   "texture": "Tenues/T_Pnj_conservateur_Peasant.png",
+   "base": [
+    0.36,
+    0.18,
+    0.18
+   ],
+   "fonce": [
+    0.3,
+    0.24,
+    0.24
+   ],
+   "accent": [
+    0.56,
+    0.44,
+    0.24
+   ],
+   "tablier_peplum": false
+  },
+  "herboriste": {
+   "modele": "Female_Ranger",
+   "texture": "Tenues/T_Pnj_herboriste_Ranger.png",
+   "base": [
+    0.24,
+    0.36,
+    0.2
+   ],
+   "fonce": [
+    0.28,
+    0.38,
+    0.22
+   ],
+   "accent": [
+    0.54,
+    0.44,
+    0.28
+   ],
+   "tablier_peplum": false
+  },
+  "maitre_evolution_ecuyer": {
+   "modele": "Female_Ranger",
+   "texture": "Tenues/T_Pnj_maitre_evolution_ecuyer_Ranger.png",
+   "base": [
+    0.24,
+    0.32,
+    0.42
+   ],
+   "fonce": [
+    0.3,
+    0.36,
+    0.46
+   ],
+   "accent": [
+    0.56,
+    0.6,
+    0.62
+   ],
+   "tablier_peplum": false
+  },
+  "tavernier": {
+   "modele": "Male_Peasant",
+   "texture": "Tenues/T_Pnj_tavernier_Peasant.png",
+   "base": [
+    0.35,
+    0.19,
+    0.16
+   ],
+   "fonce": [
+    0.36,
+    0.27,
+    0.21
+   ],
+   "accent": [
+    0.54,
+    0.42,
+    0.26
+   ],
+   "tablier_peplum": true
+  },
+  "voyageur": {
+   "modele": "Male_Ranger",
+   "texture": "Tenues/T_Pnj_voyageur_Ranger.png",
+   "base": [
+    0.24,
+    0.34,
+    0.2
+   ],
+   "fonce": [
+    0.32,
+    0.34,
+    0.24
+   ],
+   "accent": [
+    0.5,
+    0.38,
+    0.22
+   ],
+   "tablier_peplum": false
+  },
+  "clerc_archives": {
+   "modele": "Female_Peasant",
+   "texture": "Tenues/T_Pnj_clerc_archives_Peasant.png",
+   "base": [
+    0.34,
+    0.24,
+    0.42
+   ],
+   "fonce": [
+    0.32,
+    0.26,
+    0.4
+   ],
+   "accent": [
+    0.58,
+    0.5,
+    0.34
+   ],
+   "tablier_peplum": false
+  },
+  "habitante": {
+   "modele": "Female_Peasant",
+   "texture": "Tenues/T_Pnj_habitante_Peasant.png",
+   "base": [
+    0.28,
+    0.42,
+    0.24
+   ],
+   "fonce": [
+    0.3,
+    0.38,
+    0.24
+   ],
+   "accent": [
+    0.56,
+    0.48,
+    0.34
+   ],
+   "tablier_peplum": true
+  },
+  "maitre_ecuyer": {
+   "modele": "Male_Ranger",
+   "texture": "Tenues/T_Pnj_maitre_ecuyer_Ranger.png",
+   "base": [
+    0.27,
+    0.34,
+    0.41
+   ],
+   "fonce": [
+    0.34,
+    0.4,
+    0.47
+   ],
+   "accent": [
+    0.54,
+    0.44,
+    0.24
+   ],
+   "tablier_peplum": false
+  },
+  "maitre_chasseur": {
+   "modele": "Female_Ranger",
+   "texture": "Tenues/T_Pnj_maitre_chasseur_Ranger.png",
+   "base": [
+    0.24,
+    0.38,
+    0.2
+   ],
+   "fonce": [
+    0.28,
+    0.38,
+    0.22
+   ],
+   "accent": [
+    0.54,
+    0.44,
+    0.28
+   ],
+   "tablier_peplum": false
+  },
+  "maitre_runiste": {
+   "modele": "Male_Peasant",
+   "texture": "Tenues/T_Pnj_maitre_runiste_Peasant.png",
+   "base": [
+    0.24,
+    0.3,
+    0.48
+   ],
+   "fonce": [
+    0.28,
+    0.3,
+    0.46
+   ],
+   "accent": [
+    0.42,
+    0.54,
+    0.56
+   ],
+   "tablier_peplum": false
+  },
+  "maitre_pelerin": {
+   "modele": "Female_Peasant",
+   "texture": "Tenues/T_Pnj_maitre_pelerin_Peasant.png",
+   "base": [
+    0.5,
+    0.4,
+    0.26
+   ],
+   "fonce": [
+    0.46,
+    0.38,
+    0.28
+   ],
+   "accent": [
+    0.6,
+    0.46,
+    0.24
+   ],
+   "tablier_peplum": false
+  },
+  "noe_apprenti": {
+   "modele": "Male_Peasant",
+   "texture": "Tenues/T_Pnj_noe_apprenti_Peasant.png",
+   "base": [
+    0.44,
+    0.34,
+    0.22
+   ],
+   "fonce": [
+    0.38,
+    0.3,
+    0.22
+   ],
+   "accent": [
+    0.52,
+    0.42,
+    0.26
+   ],
+   "tablier_peplum": true
+  },
+  "cartographe": {
+   "modele": "Male_Ranger",
+   "texture": "Tenues/T_Pnj_cartographe_Ranger.png",
+   "base": [
+    0.3,
+    0.38,
+    0.24
+   ],
+   "fonce": [
+    0.36,
+    0.36,
+    0.26
+   ],
+   "accent": [
+    0.58,
+    0.48,
+    0.3
+   ],
+   "tablier_peplum": false
+  },
+  "bibliothecaire": {
+   "modele": "Female_Peasant",
+   "texture": "Tenues/T_Pnj_bibliothecaire_Peasant.png",
+   "base": [
+    0.36,
+    0.24,
+    0.44
+   ],
+   "fonce": [
+    0.34,
+    0.26,
+    0.42
+   ],
+   "accent": [
+    0.58,
+    0.5,
+    0.34
+   ],
+   "tablier_peplum": false
+  },
+  "charpentier": {
+   "modele": "Male_Peasant",
+   "texture": "Tenues/T_Pnj_charpentier_Peasant.png",
+   "base": [
+    0.42,
+    0.24,
+    0.18
+   ],
+   "fonce": [
+    0.36,
+    0.28,
+    0.21
+   ],
+   "accent": [
+    0.56,
+    0.42,
+    0.24
+   ],
+   "tablier_peplum": true
+  },
+  "collecteur": {
+   "modele": "Male_Peasant",
+   "texture": "Tenues/T_Pnj_collecteur_Peasant.png",
+   "base": [
+    0.16,
+    0.15,
+    0.18
+   ],
+   "fonce": [
+    0.22,
+    0.19,
+    0.22
+   ],
+   "accent": [
+    0.48,
+    0.2,
+    0.18
+   ],
+   "tablier_peplum": false
+  },
+  "contremaitre_mines": {
+   "modele": "Female_Peasant",
+   "texture": "Tenues/T_Pnj_contremaitre_mines_Peasant.png",
+   "base": [
+    0.3,
+    0.36,
+    0.28
+   ],
+   "fonce": [
+    0.34,
+    0.32,
+    0.26
+   ],
+   "accent": [
+    0.54,
+    0.42,
+    0.24
+   ],
+   "tablier_peplum": true
+  },
+  "eclaireuse_mines": {
+   "modele": "Female_Ranger",
+   "texture": "Tenues/T_Pnj_eclaireuse_mines_Ranger.png",
+   "base": [
+    0.24,
+    0.36,
+    0.28
+   ],
+   "fonce": [
+    0.3,
+    0.36,
+    0.28
+   ],
+   "accent": [
+    0.54,
+    0.46,
+    0.28
+   ],
+   "tablier_peplum": false
+  },
+  "marchand_mines": {
+   "modele": "Male_Peasant",
+   "texture": "Tenues/T_Pnj_marchand_mines_Peasant.png",
+   "base": [
+    0.34,
+    0.28,
+    0.2
+   ],
+   "fonce": [
+    0.36,
+    0.3,
+    0.24
+   ],
+   "accent": [
+    0.56,
+    0.44,
+    0.24
+   ],
+   "tablier_peplum": false
+  },
+  "forgeron_mines": {
+   "modele": "Male_Peasant",
+   "texture": "Tenues/T_Pnj_forgeron_mines_Peasant.png",
+   "base": [
+    0.24,
+    0.28,
+    0.34
+   ],
+   "fonce": [
+    0.3,
+    0.28,
+    0.26
+   ],
+   "accent": [
+    0.52,
+    0.34,
+    0.2
+   ],
+   "tablier_peplum": true
+  },
+  "mineur_blesse": {
+   "modele": "Male_Peasant",
+   "texture": "Tenues/T_Pnj_mineur_blesse_Peasant.png",
+   "base": [
+    0.38,
+    0.3,
+    0.22
+   ],
+   "fonce": [
+    0.36,
+    0.3,
+    0.24
+   ],
+   "accent": [
+    0.54,
+    0.42,
+    0.26
+   ],
+   "tablier_peplum": true
+  },
+  "jardiniere_aurore": {
+   "modele": "Female_Ranger",
+   "texture": "Tenues/T_Pnj_jardiniere_aurore_Ranger.png",
+   "base": [
+    0.3,
+    0.42,
+    0.24
+   ],
+   "fonce": [
+    0.32,
+    0.38,
+    0.24
+   ],
+   "accent": [
+    0.6,
+    0.5,
+    0.3
+   ],
+   "tablier_peplum": false
+  }
+ },
+ "archetypes": {
+  "armurier": {
+   "modele": "Male_Peasant",
+   "texture": "Tenues/T_Archetype_armurier_Peasant.png",
+   "base": [
+    0.24,
+    0.3,
+    0.38
+   ],
+   "fonce": [
+    0.32,
+    0.28,
+    0.24
+   ],
+   "accent": [
+    0.54,
+    0.42,
+    0.24
+   ],
+   "tablier_peplum": true
+  },
+  "bibliothecaire": {
+   "modele": "Female_Peasant",
+   "texture": "Tenues/T_Archetype_bibliothecaire_Peasant.png",
+   "base": [
+    0.36,
+    0.24,
+    0.44
+   ],
+   "fonce": [
+    0.34,
+    0.26,
+    0.42
+   ],
+   "accent": [
+    0.58,
+    0.5,
+    0.34
+   ],
+   "tablier_peplum": false
+  },
+  "boulangere": {
+   "modele": "Female_Peasant",
+   "texture": "Tenues/T_Archetype_boulangere_Peasant.png",
+   "base": [
+    0.42,
+    0.3,
+    0.2
+   ],
+   "fonce": [
+    0.36,
+    0.28,
+    0.21
+   ],
+   "accent": [
+    0.56,
+    0.4,
+    0.24
+   ],
+   "tablier_peplum": true
+  },
+  "cartographe": {
+   "modele": "Male_Ranger",
+   "texture": "Tenues/T_Archetype_cartographe_Ranger.png",
+   "base": [
+    0.3,
+    0.38,
+    0.24
+   ],
+   "fonce": [
+    0.36,
+    0.36,
+    0.26
+   ],
+   "accent": [
+    0.58,
+    0.48,
+    0.3
+   ],
+   "tablier_peplum": false
+  },
+  "charpentier": {
+   "modele": "Male_Peasant",
+   "texture": "Tenues/T_Archetype_charpentier_Peasant.png",
+   "base": [
+    0.42,
+    0.24,
+    0.18
+   ],
+   "fonce": [
+    0.36,
+    0.28,
+    0.21
+   ],
+   "accent": [
+    0.56,
+    0.42,
+    0.24
+   ],
+   "tablier_peplum": true
+  },
+  "collecteur": {
+   "modele": "Male_Peasant",
+   "texture": "Tenues/T_Archetype_collecteur_Peasant.png",
+   "base": [
+    0.16,
+    0.15,
+    0.18
+   ],
+   "fonce": [
+    0.22,
+    0.19,
+    0.22
+   ],
+   "accent": [
+    0.48,
+    0.2,
+    0.18
+   ],
+   "tablier_peplum": false
+  },
+  "conservateur": {
+   "modele": "Male_Peasant",
+   "texture": "Tenues/T_Archetype_conservateur_Peasant.png",
+   "base": [
+    0.36,
+    0.18,
+    0.18
+   ],
+   "fonce": [
+    0.3,
+    0.24,
+    0.24
+   ],
+   "accent": [
+    0.56,
+    0.44,
+    0.24
+   ],
+   "tablier_peplum": false
+  },
+  "forgeron": {
+   "modele": "Male_Peasant",
+   "texture": "Tenues/T_Archetype_forgeron_Peasant.png",
+   "base": [
+    0.24,
+    0.2,
+    0.18
+   ],
+   "fonce": [
+    0.32,
+    0.27,
+    0.23
+   ],
+   "accent": [
+    0.5,
+    0.25,
+    0.13
+   ],
+   "tablier_peplum": true
+  },
+  "habitante": {
+   "modele": "Female_Peasant",
+   "texture": "Tenues/T_Archetype_habitante_Peasant.png",
+   "base": [
+    0.28,
+    0.42,
+    0.24
+   ],
+   "fonce": [
+    0.3,
+    0.38,
+    0.24
+   ],
+   "accent": [
+    0.56,
+    0.48,
+    0.34
+   ],
+   "tablier_peplum": true
+  },
+  "herboriste": {
+   "modele": "Female_Ranger",
+   "texture": "Tenues/T_Archetype_herboriste_Ranger.png",
+   "base": [
+    0.24,
+    0.36,
+    0.2
+   ],
+   "fonce": [
+    0.28,
+    0.38,
+    0.22
+   ],
+   "accent": [
+    0.54,
+    0.44,
+    0.28
+   ],
+   "tablier_peplum": false
+  },
+  "jardinier": {
+   "modele": "Male_Peasant",
+   "texture": "Tenues/T_Archetype_jardinier_Peasant.png",
+   "base": [
+    0.34,
+    0.42,
+    0.26
+   ],
+   "fonce": [
+    0.38,
+    0.32,
+    0.22
+   ],
+   "accent": [
+    0.56,
+    0.48,
+    0.3
+   ],
+   "tablier_peplum": false
+  },
+  "maitre_brume": {
+   "modele": "Female_Ranger",
+   "texture": "Tenues/T_Archetype_maitre_brume_Ranger.png",
+   "base": [
+    0.24,
+    0.32,
+    0.42
+   ],
+   "fonce": [
+    0.3,
+    0.36,
+    0.46
+   ],
+   "accent": [
+    0.56,
+    0.6,
+    0.62
+   ],
+   "tablier_peplum": false
+  },
+  "maitre_chasseur": {
+   "modele": "Female_Ranger",
+   "texture": "Tenues/T_Archetype_maitre_chasseur_Ranger.png",
+   "base": [
+    0.24,
+    0.38,
+    0.2
+   ],
+   "fonce": [
+    0.28,
+    0.38,
+    0.22
+   ],
+   "accent": [
+    0.54,
+    0.44,
+    0.28
+   ],
+   "tablier_peplum": false
+  },
+  "maitre_ecuyer": {
+   "modele": "Male_Ranger",
+   "texture": "Tenues/T_Archetype_maitre_ecuyer_Ranger.png",
+   "base": [
+    0.27,
+    0.34,
+    0.41
+   ],
+   "fonce": [
+    0.34,
+    0.4,
+    0.47
+   ],
+   "accent": [
+    0.54,
+    0.44,
+    0.24
+   ],
+   "tablier_peplum": false
+  },
+  "maitre_pelerin": {
+   "modele": "Female_Peasant",
+   "texture": "Tenues/T_Archetype_maitre_pelerin_Peasant.png",
+   "base": [
+    0.5,
+    0.4,
+    0.26
+   ],
+   "fonce": [
+    0.46,
+    0.38,
+    0.28
+   ],
+   "accent": [
+    0.6,
+    0.46,
+    0.24
+   ],
+   "tablier_peplum": false
+  },
+  "maitre_runiste": {
+   "modele": "Male_Peasant",
+   "texture": "Tenues/T_Archetype_maitre_runiste_Peasant.png",
+   "base": [
+    0.24,
+    0.3,
+    0.48
+   ],
+   "fonce": [
+    0.28,
+    0.3,
+    0.46
+   ],
+   "accent": [
+    0.42,
+    0.54,
+    0.56
+   ],
+   "tablier_peplum": false
+  },
+  "marchand": {
+   "modele": "Male_Peasant",
+   "texture": "Tenues/T_Archetype_marchand_Peasant.png",
+   "base": [
+    0.3,
+    0.28,
+    0.18
+   ],
+   "fonce": [
+    0.34,
+    0.3,
+    0.22
+   ],
+   "accent": [
+    0.52,
+    0.42,
+    0.22
+   ],
+   "tablier_peplum": false
+  },
+  "noe": {
+   "modele": "Male_Peasant",
+   "texture": "Tenues/T_Archetype_noe_Peasant.png",
+   "base": [
+    0.44,
+    0.34,
+    0.22
+   ],
+   "fonce": [
+    0.38,
+    0.3,
+    0.22
+   ],
+   "accent": [
+    0.52,
+    0.42,
+    0.26
+   ],
+   "tablier_peplum": true
+  },
+  "tavernier": {
+   "modele": "Male_Peasant",
+   "texture": "Tenues/T_Archetype_tavernier_Peasant.png",
+   "base": [
+    0.35,
+    0.19,
+    0.16
+   ],
+   "fonce": [
+    0.36,
+    0.27,
+    0.21
+   ],
+   "accent": [
+    0.54,
+    0.42,
+    0.26
+   ],
+   "tablier_peplum": true
+  },
+  "voyageur": {
+   "modele": "Male_Ranger",
+   "texture": "Tenues/T_Archetype_voyageur_Ranger.png",
+   "base": [
+    0.24,
+    0.34,
+    0.2
+   ],
+   "fonce": [
+    0.32,
+    0.34,
+    0.24
+   ],
+   "accent": [
+    0.5,
+    0.38,
+    0.22
+   ],
+   "tablier_peplum": false
+  },
+  "ombre_joueur": {
+   "modele": "Male_Peasant",
+   "texture": "Tenues/T_Archetype_ombre_joueur_Peasant.png",
+   "base": [
+    0.13,
+    0.13,
+    0.17
+   ],
+   "fonce": [
+    0.16,
+    0.15,
+    0.2
+   ],
+   "accent": [
+    0.3,
+    0.24,
+    0.36
+   ],
+   "tablier_peplum": false
+  },
+  "ombre_joueuse": {
+   "modele": "Female_Ranger",
+   "texture": "Tenues/T_Archetype_ombre_joueuse_Ranger.png",
+   "base": [
+    0.13,
+    0.13,
+    0.17
+   ],
+   "fonce": [
+    0.16,
+    0.15,
+    0.2
+   ],
+   "accent": [
+    0.3,
+    0.24,
+    0.36
+   ],
+   "tablier_peplum": false
+  }
+ },
+ "classes": {
+  "sans_classe": {
+   "tenue_recommandee": "Peasant",
+   "texture_peasant": "Tenues/T_Classe_sans_classe_Peasant.png",
+   "texture_ranger": "Tenues/T_Classe_sans_classe_Ranger.png",
+   "base": [
+    0.37,
+    0.28,
+    0.19
+   ],
+   "fonce": [
+    0.4,
+    0.34,
+    0.26
+   ],
+   "accent": [
+    0.54,
+    0.44,
+    0.28
+   ]
+  },
+  "ecuyer": {
+   "tenue_recommandee": "Ranger",
+   "texture_peasant": "Tenues/T_Classe_ecuyer_Peasant.png",
+   "texture_ranger": "Tenues/T_Classe_ecuyer_Ranger.png",
+   "base": [
+    0.3,
+    0.36,
+    0.43
+   ],
+   "fonce": [
+    0.34,
+    0.39,
+    0.47
+   ],
+   "accent": [
+    0.54,
+    0.44,
+    0.24
+   ]
+  },
+  "chasseur": {
+   "tenue_recommandee": "Ranger",
+   "texture_peasant": "Tenues/T_Classe_chasseur_Peasant.png",
+   "texture_ranger": "Tenues/T_Classe_chasseur_Ranger.png",
+   "base": [
+    0.27,
+    0.34,
+    0.21
+   ],
+   "fonce": [
+    0.32,
+    0.38,
+    0.24
+   ],
+   "accent": [
+    0.54,
+    0.44,
+    0.28
+   ]
+  },
+  "runiste": {
+   "tenue_recommandee": "Peasant",
+   "texture_peasant": "Tenues/T_Classe_runiste_Peasant.png",
+   "texture_ranger": "Tenues/T_Classe_runiste_Ranger.png",
+   "base": [
+    0.29,
+    0.26,
+    0.38
+   ],
+   "fonce": [
+    0.33,
+    0.29,
+    0.45
+   ],
+   "accent": [
+    0.32,
+    0.5,
+    0.52
+   ]
+  },
+  "pelerin": {
+   "tenue_recommandee": "Peasant",
+   "texture_peasant": "Tenues/T_Classe_pelerin_Peasant.png",
+   "texture_ranger": "Tenues/T_Classe_pelerin_Ranger.png",
+   "base": [
+    0.46,
+    0.36,
+    0.22
+   ],
+   "fonce": [
+    0.44,
+    0.37,
+    0.27
+   ],
+   "accent": [
+    0.58,
+    0.44,
+    0.24
+   ]
+  },
+  "garde_brume": {
+   "tenue_recommandee": "Ranger",
+   "texture_peasant": "Tenues/T_Classe_garde_brume_Peasant.png",
+   "texture_ranger": "Tenues/T_Classe_garde_brume_Ranger.png",
+   "base": [
+    0.3,
+    0.38,
+    0.44
+   ],
+   "fonce": [
+    0.37,
+    0.43,
+    0.48
+   ],
+   "accent": [
+    0.56,
+    0.6,
+    0.62
+   ]
+  },
+  "lame_cendres": {
+   "tenue_recommandee": "Ranger",
+   "texture_peasant": "Tenues/T_Classe_lame_cendres_Peasant.png",
+   "texture_ranger": "Tenues/T_Classe_lame_cendres_Ranger.png",
+   "base": [
+    0.22,
+    0.19,
+    0.18
+   ],
+   "fonce": [
+    0.31,
+    0.27,
+    0.25
+   ],
+   "accent": [
+    0.5,
+    0.28,
+    0.17
+   ]
+  },
+  "pisteur_sylvestre": {
+   "tenue_recommandee": "Ranger",
+   "texture_peasant": "Tenues/T_Classe_pisteur_sylvestre_Peasant.png",
+   "texture_ranger": "Tenues/T_Classe_pisteur_sylvestre_Ranger.png",
+   "base": [
+    0.2,
+    0.3,
+    0.2
+   ],
+   "fonce": [
+    0.27,
+    0.35,
+    0.23
+   ],
+   "accent": [
+    0.5,
+    0.44,
+    0.28
+   ]
+  },
+  "fauconnier_falaises": {
+   "tenue_recommandee": "Ranger",
+   "texture_peasant": "Tenues/T_Classe_fauconnier_falaises_Peasant.png",
+   "texture_ranger": "Tenues/T_Classe_fauconnier_falaises_Ranger.png",
+   "base": [
+    0.2,
+    0.34,
+    0.36
+   ],
+   "fonce": [
+    0.31,
+    0.39,
+    0.39
+   ],
+   "accent": [
+    0.56,
+    0.47,
+    0.3
+   ]
+  },
+  "geomancien_profondeurs": {
+   "tenue_recommandee": "Peasant",
+   "texture_peasant": "Tenues/T_Classe_geomancien_profondeurs_Peasant.png",
+   "texture_ranger": "Tenues/T_Classe_geomancien_profondeurs_Ranger.png",
+   "base": [
+    0.33,
+    0.27,
+    0.21
+   ],
+   "fonce": [
+    0.4,
+    0.34,
+    0.28
+   ],
+   "accent": [
+    0.58,
+    0.41,
+    0.21
+   ]
+  },
+  "tisseur_echos": {
+   "tenue_recommandee": "Peasant",
+   "texture_peasant": "Tenues/T_Classe_tisseur_echos_Peasant.png",
+   "texture_ranger": "Tenues/T_Classe_tisseur_echos_Ranger.png",
+   "base": [
+    0.35,
+    0.3,
+    0.41
+   ],
+   "fonce": [
+    0.4,
+    0.33,
+    0.47
+   ],
+   "accent": [
+    0.35,
+    0.53,
+    0.55
+   ]
+  },
+  "veilleur_aube": {
+   "tenue_recommandee": "Peasant",
+   "texture_peasant": "Tenues/T_Classe_veilleur_aube_Peasant.png",
+   "texture_ranger": "Tenues/T_Classe_veilleur_aube_Ranger.png",
+   "base": [
+    0.48,
+    0.38,
+    0.24
+   ],
+   "fonce": [
+    0.45,
+    0.39,
+    0.29
+   ],
+   "accent": [
+    0.57,
+    0.35,
+    0.25
+   ]
+  },
+  "passeur_ombres": {
+   "tenue_recommandee": "Ranger",
+   "texture_peasant": "Tenues/T_Classe_passeur_ombres_Peasant.png",
+   "texture_ranger": "Tenues/T_Classe_passeur_ombres_Ranger.png",
+   "base": [
+    0.18,
+    0.16,
+    0.25
+   ],
+   "fonce": [
+    0.27,
+    0.25,
+    0.33
+   ],
+   "accent": [
+    0.43,
+    0.33,
+    0.53
+   ]
+  }
+ }
+}

@@ -1,0 +1,441 @@
+{
+ "version": "port-complet-20261215",
+ "note": "Parite Godot art-adulte. statut: fait=mesh+prefab builder, variante=parties derivees, a-faire=tranche ulterieure (sculpture/image->3D).",
+ "proportions_cibles": {
+  "hauteurs_tete": "5.5-6.2 (adulte, pas chibi; sprites Godot ~4.7-5.0, ecart assume Corepunk)",
+  "epaules_sur_hauteur": "0.26-0.30 (sprites 0.36-0.45; mesh actuel 0.22-0.28, a elargir a la sculpture)"
+ },
+ "modeles_joueur": [
+  {
+   "id": "homme-1",
+   "sprite_godot": "modeles/homme-1/homme-1-face.png",
+   "mesh_unity": "heros",
+   "statut": "fait",
+   "echelle": 1.0
+  },
+  {
+   "id": "homme-2",
+   "sprite_godot": "modeles/homme-2/homme-2-face.png",
+   "mesh_unity": null,
+   "statut": "a-faire: variante cheveux/peau sur base fixe (regle Dave), tranche 2",
+   "echelle": 1.0
+  },
+  {
+   "id": "homme-3",
+   "sprite_godot": "modeles/homme-3/homme-3-face.png",
+   "mesh_unity": null,
+   "statut": "a-faire: variante cheveux/peau sur base fixe (regle Dave), tranche 2",
+   "echelle": 1.0
+  },
+  {
+   "id": "homme-4",
+   "sprite_godot": "modeles/homme-4/homme-4-face.png",
+   "mesh_unity": null,
+   "statut": "a-faire: variante cheveux/peau sur base fixe (regle Dave), tranche 2",
+   "echelle": 1.0
+  },
+  {
+   "id": "homme-5",
+   "sprite_godot": "modeles/homme-5/homme-5-face.png",
+   "mesh_unity": null,
+   "statut": "a-faire: variante cheveux/peau sur base fixe (regle Dave), tranche 2",
+   "echelle": 1.0
+  },
+  {
+   "id": "homme-6",
+   "sprite_godot": "modeles/homme-6/homme-6-face.png",
+   "mesh_unity": null,
+   "statut": "a-faire: variante cheveux/peau sur base fixe (regle Dave), tranche 2",
+   "echelle": 1.0
+  },
+  {
+   "id": "femme-1",
+   "sprite_godot": "modeles/femme-1/femme-1-face.png",
+   "mesh_unity": "heroine",
+   "statut": "fait",
+   "echelle": 0.933
+  },
+  {
+   "id": "femme-2",
+   "sprite_godot": "modeles/femme-2/femme-2-face.png",
+   "mesh_unity": null,
+   "statut": "a-faire: variante cheveux/peau sur base fixe (regle Dave), tranche 2",
+   "echelle": 0.933
+  },
+  {
+   "id": "femme-3",
+   "sprite_godot": "modeles/femme-3/femme-3-face.png",
+   "mesh_unity": null,
+   "statut": "a-faire: variante cheveux/peau sur base fixe (regle Dave), tranche 2",
+   "echelle": 0.933
+  },
+  {
+   "id": "femme-4",
+   "sprite_godot": "modeles/femme-4/femme-4-face.png",
+   "mesh_unity": null,
+   "statut": "a-faire: variante cheveux/peau sur base fixe (regle Dave), tranche 2",
+   "echelle": 0.933
+  },
+  {
+   "id": "femme-5",
+   "sprite_godot": "modeles/femme-5/femme-5-face.png",
+   "mesh_unity": null,
+   "statut": "a-faire: variante cheveux/peau sur base fixe (regle Dave), tranche 2",
+   "echelle": 0.933
+  },
+  {
+   "id": "femme-6",
+   "sprite_godot": "modeles/femme-6/femme-6-face.png",
+   "mesh_unity": null,
+   "statut": "a-faire: variante cheveux/peau sur base fixe (regle Dave), tranche 2",
+   "echelle": 0.933
+  }
+ ],
+ "pnj": [
+  {
+   "id": "armurier",
+   "sprite_godot": "pnj/armurier-face.png",
+   "mesh_unity": null,
+   "statut": "a-faire: variante tenue/accessoire sur base heros/heroine, tranche 2-3",
+   "ancre_style": false
+  },
+  {
+   "id": "aubergiste",
+   "sprite_godot": "pnj/aubergiste-face.png",
+   "mesh_unity": "aubergiste",
+   "statut": "fait (corrections textures PortComplet)",
+   "ancre_style": true
+  },
+  {
+   "id": "bibliothecaire",
+   "sprite_godot": "pnj/bibliothecaire-face.png",
+   "mesh_unity": null,
+   "statut": "a-faire: variante tenue/accessoire sur base heros/heroine, tranche 2-3",
+   "ancre_style": false
+  },
+  {
+   "id": "boulangere",
+   "sprite_godot": "pnj/boulangere-face.png",
+   "mesh_unity": null,
+   "statut": "a-faire: variante tenue/accessoire sur base heros/heroine, tranche 2-3",
+   "ancre_style": false
+  },
+  {
+   "id": "cartographe",
+   "sprite_godot": "pnj/cartographe-face.png",
+   "mesh_unity": null,
+   "statut": "a-faire: variante tenue/accessoire sur base heros/heroine, tranche 2-3",
+   "ancre_style": false
+  },
+  {
+   "id": "charpentier",
+   "sprite_godot": "pnj/charpentier-face.png",
+   "mesh_unity": null,
+   "statut": "a-faire: variante tenue/accessoire sur base heros/heroine, tranche 2-3",
+   "ancre_style": false
+  },
+  {
+   "id": "conservateur",
+   "sprite_godot": "pnj/conservateur-face.png",
+   "mesh_unity": null,
+   "statut": "a-faire: variante tenue/accessoire sur base heros/heroine, tranche 2-3",
+   "ancre_style": false
+  },
+  {
+   "id": "forgeron",
+   "sprite_godot": "pnj/forgeron-face.png",
+   "mesh_unity": null,
+   "statut": "a-faire: variante tenue/accessoire sur base heros/heroine, tranche 2-3",
+   "ancre_style": false
+  },
+  {
+   "id": "habitante",
+   "sprite_godot": "pnj/habitante-face.png",
+   "mesh_unity": null,
+   "statut": "a-faire: variante tenue/accessoire sur base heros/heroine, tranche 2-3",
+   "ancre_style": false
+  },
+  {
+   "id": "herboriste",
+   "sprite_godot": "pnj/herboriste-face.png",
+   "mesh_unity": null,
+   "statut": "a-faire: variante tenue/accessoire sur base heros/heroine, tranche 2-3",
+   "ancre_style": false
+  },
+  {
+   "id": "jardinier",
+   "sprite_godot": "pnj/jardinier-face.png",
+   "mesh_unity": null,
+   "statut": "a-faire: variante tenue/accessoire sur base heros/heroine, tranche 2-3",
+   "ancre_style": false
+  },
+  {
+   "id": "marchand",
+   "sprite_godot": "pnj/marchand-face.png",
+   "mesh_unity": null,
+   "statut": "a-faire: variante tenue/accessoire sur base heros/heroine, tranche 2-3",
+   "ancre_style": false
+  },
+  {
+   "id": "tavernier",
+   "sprite_godot": "pnj/tavernier-face.png",
+   "mesh_unity": null,
+   "statut": "a-faire: variante tenue/accessoire sur base heros/heroine, tranche 2-3",
+   "ancre_style": false
+  },
+  {
+   "id": "voyageur",
+   "sprite_godot": "pnj/voyageur-face.png",
+   "mesh_unity": null,
+   "statut": "a-faire: variante tenue/accessoire sur base heros/heroine, tranche 2-3",
+   "ancre_style": false
+  }
+ ],
+ "maitres": [
+  {
+   "id": "maitre-chasseur",
+   "sprite_godot": "maitres/maitre-chasseur-face.png",
+   "mesh_unity": null,
+   "statut": "a-faire tranche 3"
+  },
+  {
+   "id": "maitre-ecuyer",
+   "sprite_godot": "maitres/maitre-ecuyer-face.png",
+   "mesh_unity": "Variantes/maitre-ecuyer",
+   "statut": "variante faite"
+  },
+  {
+   "id": "maitre-pelerin",
+   "sprite_godot": "maitres/maitre-pelerin-face.png",
+   "mesh_unity": null,
+   "statut": "a-faire tranche 3"
+  },
+  {
+   "id": "maitre-runiste",
+   "sprite_godot": "maitres/maitre-runiste-face.png",
+   "mesh_unity": null,
+   "statut": "a-faire tranche 3"
+  }
+ ],
+ "monstres": [
+  {
+   "id": "araignee-canopees",
+   "sprite_godot": "monstres/araignee-canopees-face.png",
+   "mesh_unity": null,
+   "statut": "a-faire tranche 3-4 (quadrupedes/volants: nouveau squelette)",
+   "echelle": 1.0
+  },
+  {
+   "id": "chauve-souris",
+   "sprite_godot": "monstres/chauve-souris-face.png",
+   "mesh_unity": null,
+   "statut": "a-faire tranche 3-4 (quadrupedes/volants: nouveau squelette)",
+   "echelle": 1.0
+  },
+  {
+   "id": "dryade-corrompue",
+   "sprite_godot": "monstres/dryade-corrompue-face.png",
+   "mesh_unity": null,
+   "statut": "a-faire tranche 3-4 (quadrupedes/volants: nouveau squelette)",
+   "echelle": 1.0
+  },
+  {
+   "id": "gardien-profondeurs",
+   "sprite_godot": "monstres/gardien-profondeurs-face.png",
+   "mesh_unity": null,
+   "statut": "a-faire tranche 3-4 (quadrupedes/volants: nouveau squelette)",
+   "echelle": 1.0
+  },
+  {
+   "id": "geant-broyeur",
+   "sprite_godot": "monstres/geant-broyeur-face.png",
+   "mesh_unity": null,
+   "statut": "a-faire tranche 3-4 (quadrupedes/volants: nouveau squelette)",
+   "echelle": 2.2
+  },
+  {
+   "id": "gobelin-ramasseur",
+   "sprite_godot": "monstres/gobelin-ramasseur-face.png",
+   "mesh_unity": "Variantes/gobelin",
+   "statut": "variante faite",
+   "echelle": 0.55
+  },
+  {
+   "id": "lapin-des-pres",
+   "sprite_godot": "monstres/lapin-des-pres-face.png",
+   "mesh_unity": null,
+   "statut": "a-faire tranche 3-4 (quadrupedes/volants: nouveau squelette)",
+   "echelle": 1.0
+  },
+  {
+   "id": "loup-berges",
+   "sprite_godot": "monstres/loup-berges-face.png",
+   "mesh_unity": null,
+   "statut": "a-faire tranche 3-4 (quadrupedes/volants: nouveau squelette)",
+   "echelle": 1.0
+  },
+  {
+   "id": "loutre-vase",
+   "sprite_godot": "monstres/loutre-vase-face.png",
+   "mesh_unity": null,
+   "statut": "a-faire tranche 3-4 (quadrupedes/volants: nouveau squelette)",
+   "echelle": 1.0
+  },
+  {
+   "id": "rat-galeries",
+   "sprite_godot": "monstres/rat-galeries-face.png",
+   "mesh_unity": null,
+   "statut": "a-faire tranche 3-4 (quadrupedes/volants: nouveau squelette)",
+   "echelle": 1.0
+  },
+  {
+   "id": "scarabee-champs",
+   "sprite_godot": "monstres/scarabee-champs-face.png",
+   "mesh_unity": null,
+   "statut": "a-faire tranche 3-4 (quadrupedes/volants: nouveau squelette)",
+   "echelle": 1.0
+  },
+  {
+   "id": "slime-cristal",
+   "sprite_godot": "monstres/slime-cristal-face.png",
+   "mesh_unity": null,
+   "statut": "a-faire tranche 3-4 (quadrupedes/volants: nouveau squelette)",
+   "echelle": 1.0
+  },
+  {
+   "id": "slime-poussiere",
+   "sprite_godot": "monstres/slime-poussiere-face.png",
+   "mesh_unity": null,
+   "statut": "a-faire tranche 3-4 (quadrupedes/volants: nouveau squelette)",
+   "echelle": 1.0
+  },
+  {
+   "id": "slime-seve",
+   "sprite_godot": "monstres/slime-seve-face.png",
+   "mesh_unity": "Variantes/slime-seve",
+   "statut": "variante faite",
+   "echelle": 1.0
+  }
+ ],
+ "kits_equipement": [
+  {
+   "id": "aube",
+   "slots": [
+    "arme",
+    "bouclier",
+    "coiffe",
+    "masque",
+    "armure",
+    "cape",
+    "ceinture",
+    "gants",
+    "bottes",
+    "anneau",
+    "collier"
+   ],
+   "statut": "a-faire: meme generateur, tranche 2",
+   "regle": "une couleur de base verrouillee par kit, accent meme famille (Dave 2026-12-15)"
+  },
+  {
+   "id": "braise",
+   "slots": [
+    "arme",
+    "bouclier",
+    "coiffe",
+    "masque",
+    "armure",
+    "cape",
+    "ceinture",
+    "gants",
+    "bottes",
+    "anneau",
+    "collier"
+   ],
+   "statut": "fait (19 pieces OBJ, 11 slots)",
+   "regle": "une couleur de base verrouillee par kit, accent meme famille (Dave 2026-12-15)"
+  },
+  {
+   "id": "brume",
+   "slots": [
+    "arme",
+    "bouclier",
+    "coiffe",
+    "masque",
+    "armure",
+    "cape",
+    "ceinture",
+    "gants",
+    "bottes",
+    "anneau",
+    "collier"
+   ],
+   "statut": "a-faire: meme generateur, tranche 2",
+   "regle": "une couleur de base verrouillee par kit, accent meme famille (Dave 2026-12-15)"
+  },
+  {
+   "id": "chasseur",
+   "slots": [
+    "arme",
+    "bouclier",
+    "coiffe",
+    "masque",
+    "armure",
+    "cape",
+    "ceinture",
+    "gants",
+    "bottes",
+    "anneau",
+    "collier"
+   ],
+   "statut": "a-faire: meme generateur, tranche 2",
+   "regle": "une couleur de base verrouillee par kit, accent meme famille (Dave 2026-12-15)"
+  },
+  {
+   "id": "soldat",
+   "slots": [
+    "arme",
+    "bouclier",
+    "coiffe",
+    "masque",
+    "armure",
+    "cape",
+    "ceinture",
+    "gants",
+    "bottes",
+    "anneau",
+    "collier"
+   ],
+   "statut": "a-faire: meme generateur, tranche 2",
+   "regle": "une couleur de base verrouillee par kit, accent meme famille (Dave 2026-12-15)"
+  },
+  {
+   "id": "voyageur",
+   "slots": [
+    "arme",
+    "bouclier",
+    "coiffe",
+    "masque",
+    "armure",
+    "cape",
+    "ceinture",
+    "gants",
+    "bottes",
+    "anneau",
+    "collier"
+   ],
+   "statut": "fait (19 pieces OBJ, 11 slots)",
+   "regle": "une couleur de base verrouillee par kit, accent meme famille (Dave 2026-12-15)"
+  }
+ ],
+ "animations": [
+  "Idle",
+  "Marche",
+  "Attaque",
+  "Course",
+  "Saut",
+  "Nage",
+  "Incantation",
+  "Touche",
+  "Mort"
+ ]
+}

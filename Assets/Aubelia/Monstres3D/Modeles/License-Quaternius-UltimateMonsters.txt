@@ -1,0 +1,29 @@
+------------------------------------------------------
+Ultimate Monsters by Quaternius
+Modeles utilises : Orc, Bunny, Yeti, Demon, Frog, Fish (Big),
+Mushnub, Mushnub_Evolved, GreenBlob (Blob)
+Page du pack : https://quaternius.com/packs/ultimatemonsters.html
+Dossier Google Drive public du pack :
+https://drive.google.com/drive/folders/18m4KpzpEzhC9wl7jzr6dUc0N8Jozr79C
+-------------------------------------------------------
+
+License:
+CC0 1.0 Universal (CC0 1.0)
+Public Domain Dedication
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Note Aubelia (2026-12-16) : le telechargement Drive repondait
+"Quota exceeded" depuis la VM. Les memes modeles ont ete pris sur
+les uploads officiels Quaternius de Poly Pizza (licence CC0 1.0
+affichee sur chaque page modele, bundle Ultimate Monsters
+5oyGWAmOB6), en GLB, puis convertis en FBX avec Blender 4.2.8
+(conversion de format seulement, aucun design modifie ; mesh
+parasite "Icosphere" sans materiau du GLB retire). Aucune texture
+atlas : couleurs par materiaux nommes dans le FBX. A remplacer par
+les FBX Drive d'origine quand le quota le permettra si Dave le
+souhaite (meme licence, memes clips).
+
+-------------------------------------------------------
+If you want to credit me just say:
+Ultimate Monsters by Quaternius
+https://quaternius.com

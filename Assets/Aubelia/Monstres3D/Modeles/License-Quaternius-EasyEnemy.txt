@@ -1,0 +1,23 @@
+------------------------------------------------------
+Easy Enemy Pack by Quaternius
+Modeles utilises : Spider, Rat
+Page du pack : https://quaternius.com/packs/easyenemy.html
+Dossier Google Drive public du pack :
+https://drive.google.com/drive/folders/1VbJIslXPWK-1KybQN6yezZrfJcw608qe
+-------------------------------------------------------
+
+License:
+CC0 1.0 Universal (CC0 1.0)
+Public Domain Dedication
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Note Aubelia (2026-12-16) : Drive en "Quota exceeded" depuis la
+VM ; modeles pris sur les uploads officiels Quaternius Poly Pizza
+(bundle Animated Enemies a53OJwHrhh, Spider yRYJiAJyiM,
+Rat iltq5bVNaV, CC0 1.0), GLB convertis en FBX avec Blender
+4.2.8, format seulement.
+
+-------------------------------------------------------
+If you want to credit me just say:
+Easy Enemy Pack by Quaternius
+https://quaternius.com

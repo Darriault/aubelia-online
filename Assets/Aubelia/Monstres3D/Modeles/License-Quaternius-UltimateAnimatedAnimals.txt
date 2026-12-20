@@ -1,0 +1,22 @@
+------------------------------------------------------
+Ultimate Animated Animal Pack by Quaternius
+Modele utilise : Wolf
+Page du pack : https://quaternius.com/packs/ultimateanimatedanimals.html
+Dossier Google Drive public du pack :
+https://drive.google.com/drive/folders/1uJ3N5HfB7jKTseJUNQr3N4YaN0UuEtHk
+-------------------------------------------------------
+
+License:
+CC0 1.0 Universal (CC0 1.0)
+Public Domain Dedication
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Note Aubelia (2026-12-16) : Drive en "Quota exceeded" depuis la
+VM ; modele pris sur l'upload officiel Quaternius Poly Pizza
+(bundle Animated Animal Pack ILAPXeUYiS, Wolf P1gU3Qkr9r, CC0 1.0),
+GLB converti en FBX avec Blender 4.2.8, format seulement.
+
+-------------------------------------------------------
+If you want to credit me just say:
+Ultimate Animated Animals by Quaternius
+https://quaternius.com

@@ -1,0 +1,508 @@
+{
+ "genereLe": "2026-12-15",
+ "source": "mmorpg-3d-godot/assets/fx-sorts/pixel (strips valides Dave 14 dec. 2026)",
+ "destination": "Assets/Aubelia/Personnage/Resources/AubeliaPerso/fx",
+ "format": "frame 128x128 collee au centre d'un canvas 256x256, aucun pixel retouche",
+ "crees": 282,
+ "dejaPresents": 18,
+ "strips": [
+  {
+   "slug": "petit_soin",
+   "couches": [
+    "petit_soin",
+    "petit_soin_back",
+    "petit_soin_front"
+   ],
+   "sources": {
+    "petit_soin": {
+     "fichierGodot": "assets/fx-sorts/pixel/petit_soin.png",
+     "md5": "678f4f868e7e82a117553493cc40611d",
+     "octets": 27843
+    },
+    "petit_soin_back": {
+     "fichierGodot": "assets/fx-sorts/pixel/petit_soin_back.png",
+     "md5": "de4f67511604801c57d3585297492785",
+     "octets": 26109
+    },
+    "petit_soin_front": {
+     "fichierGodot": "assets/fx-sorts/pixel/petit_soin_front.png",
+     "md5": "bc6f9c55ca07346a700749d6e930ec28",
+     "octets": 8445
+    }
+   }
+  },
+  {
+   "slug": "frappe_maladroite",
+   "couches": [
+    "frappe_maladroite"
+   ],
+   "sources": {
+    "frappe_maladroite": {
+     "fichierGodot": "assets/fx-sorts/pixel/frappe_maladroite.png",
+     "md5": "8a23c2571aee9c03e47ffe2856c7d877",
+     "octets": 27129
+    }
+   }
+  },
+  {
+   "slug": "frappe_franche",
+   "couches": [
+    "frappe_franche"
+   ],
+   "sources": {
+    "frappe_franche": {
+     "fichierGodot": "assets/fx-sorts/pixel/frappe_franche.png",
+     "md5": "e125fe047046ff684023e920b16a7f7e",
+     "octets": 21730
+    }
+   }
+  },
+  {
+   "slug": "provocation_du_chemin",
+   "couches": [
+    "provocation_du_chemin",
+    "provocation_du_chemin_back",
+    "provocation_du_chemin_front"
+   ],
+   "sources": {
+    "provocation_du_chemin": {
+     "fichierGodot": "assets/fx-sorts/pixel/provocation_du_chemin.png",
+     "md5": "f019a98d79ca262620bd36ff6351af80",
+     "octets": 27467
+    },
+    "provocation_du_chemin_back": {
+     "fichierGodot": "assets/fx-sorts/pixel/provocation_du_chemin_back.png",
+     "md5": "1737e1bfbaf407e4442f03f069769fc5",
+     "octets": 17165
+    },
+    "provocation_du_chemin_front": {
+     "fichierGodot": "assets/fx-sorts/pixel/provocation_du_chemin_front.png",
+     "md5": "a21f2868fade82ef69e2848225d60a49",
+     "octets": 16049
+    }
+   }
+  },
+  {
+   "slug": "pas_d_arme",
+   "couches": [
+    "pas_d_arme"
+   ],
+   "sources": {
+    "pas_d_arme": {
+     "fichierGodot": "assets/fx-sorts/pixel/pas_d_arme.png",
+     "md5": "1add66c658376206267019654f06ff92",
+     "octets": 16987
+    }
+   }
+  },
+  {
+   "slug": "garde_levee",
+   "couches": [
+    "garde_levee"
+   ],
+   "sources": {
+    "garde_levee": {
+     "fichierGodot": "assets/fx-sorts/pixel/garde_levee.png",
+     "md5": "09e2b8fc70bb3ef848cebef6302bc0ef",
+     "octets": 47111
+    }
+   }
+  },
+  {
+   "slug": "serment_du_premier_pas",
+   "couches": [
+    "serment_du_premier_pas",
+    "serment_du_premier_pas_back",
+    "serment_du_premier_pas_front"
+   ],
+   "sources": {
+    "serment_du_premier_pas": {
+     "fichierGodot": "assets/fx-sorts/pixel/serment_du_premier_pas.png",
+     "md5": "05688773341f5c28ce619eae20f03adf",
+     "octets": 15344
+    },
+    "serment_du_premier_pas_back": {
+     "fichierGodot": "assets/fx-sorts/pixel/serment_du_premier_pas_back.png",
+     "md5": "bba850a4c75d1f1c3d95b01a3f38c681",
+     "octets": 14269
+    },
+    "serment_du_premier_pas_front": {
+     "fichierGodot": "assets/fx-sorts/pixel/serment_du_premier_pas_front.png",
+     "md5": "5fcb10b692843d4e9d0ac52619fd6c45",
+     "octets": 6837
+    }
+   }
+  },
+  {
+   "slug": "tir_double",
+   "couches": [
+    "tir_double"
+   ],
+   "sources": {
+    "tir_double": {
+     "fichierGodot": "assets/fx-sorts/pixel/tir_double.png",
+     "md5": "4f93066401a231a8f7a13138c16d53b2",
+     "octets": 53796
+    }
+   }
+  },
+  {
+   "slug": "piege_de_ronce",
+   "couches": [
+    "piege_de_ronce",
+    "piege_de_ronce_back",
+    "piege_de_ronce_front"
+   ],
+   "sources": {
+    "piege_de_ronce": {
+     "fichierGodot": "assets/fx-sorts/pixel/piege_de_ronce.png",
+     "md5": "c19def4a96b53e470a4a48e433c4fdfb",
+     "octets": 62871
+    },
+    "piege_de_ronce_back": {
+     "fichierGodot": "assets/fx-sorts/pixel/piege_de_ronce_back.png",
+     "md5": "931f26c9de251e82105c9d6251407483",
+     "octets": 36664
+    },
+    "piege_de_ronce_front": {
+     "fichierGodot": "assets/fx-sorts/pixel/piege_de_ronce_front.png",
+     "md5": "e809dde987878b5d05a684461bf4feee",
+     "octets": 37388
+    }
+   }
+  },
+  {
+   "slug": "recul_vif",
+   "couches": [
+    "recul_vif"
+   ],
+   "sources": {
+    "recul_vif": {
+     "fichierGodot": "assets/fx-sorts/pixel/recul_vif.png",
+     "md5": "7b032f3feccd3cd08abb08fac1ed5092",
+     "octets": 32118
+    }
+   }
+  },
+  {
+   "slug": "marque_de_proie",
+   "couches": [
+    "marque_de_proie"
+   ],
+   "sources": {
+    "marque_de_proie": {
+     "fichierGodot": "assets/fx-sorts/pixel/marque_de_proie.png",
+     "md5": "db917c96edf0b18f985625d26e84bcae",
+     "octets": 44920
+    }
+   }
+  },
+  {
+   "slug": "pluie_de_fleches_des_champs",
+   "couches": [
+    "pluie_de_fleches_des_champs",
+    "pluie_de_fleches_des_champs_back",
+    "pluie_de_fleches_des_champs_front"
+   ],
+   "sources": {
+    "pluie_de_fleches_des_champs": {
+     "fichierGodot": "assets/fx-sorts/pixel/pluie_de_fleches_des_champs.png",
+     "md5": "2cf76a760743a6c753b9f0a9dd03c185",
+     "octets": 68419
+    },
+    "pluie_de_fleches_des_champs_back": {
+     "fichierGodot": "assets/fx-sorts/pixel/pluie_de_fleches_des_champs_back.png",
+     "md5": "cb3b16a16f5329b78468321008ee825d",
+     "octets": 37701
+    },
+    "pluie_de_fleches_des_champs_front": {
+     "fichierGodot": "assets/fx-sorts/pixel/pluie_de_fleches_des_champs_front.png",
+     "md5": "62b8c545f0edc95b137149269aeba5d2",
+     "octets": 40406
+    }
+   }
+  },
+  {
+   "slug": "eclat_runique",
+   "couches": [
+    "eclat_runique"
+   ],
+   "sources": {
+    "eclat_runique": {
+     "fichierGodot": "assets/fx-sorts/pixel/eclat_runique.png",
+     "md5": "9a5c21147f56b0e861fcd6aa64b88867",
+     "octets": 61499
+    }
+   }
+  },
+  {
+   "slug": "cercle_de_garde",
+   "couches": [
+    "cercle_de_garde",
+    "cercle_de_garde_back",
+    "cercle_de_garde_front"
+   ],
+   "sources": {
+    "cercle_de_garde": {
+     "fichierGodot": "assets/fx-sorts/pixel/cercle_de_garde.png",
+     "md5": "8ae117babd0415b93c58d6cdcc8a773e",
+     "octets": 50858
+    },
+    "cercle_de_garde_back": {
+     "fichierGodot": "assets/fx-sorts/pixel/cercle_de_garde_back.png",
+     "md5": "bbb88cdf1cc9f3184ee98f699cc11b54",
+     "octets": 28880
+    },
+    "cercle_de_garde_front": {
+     "fichierGodot": "assets/fx-sorts/pixel/cercle_de_garde_front.png",
+     "md5": "5212d69eb2f37195f1577aed69e2bc10",
+     "octets": 29462
+    }
+   }
+  },
+  {
+   "slug": "mur_elementaire",
+   "couches": [
+    "mur_elementaire"
+   ],
+   "sources": {
+    "mur_elementaire": {
+     "fichierGodot": "assets/fx-sorts/pixel/mur_elementaire.png",
+     "md5": "a68b74b410e11bb58f4bbdcfa7fda872",
+     "octets": 111061
+    }
+   }
+  },
+  {
+   "slug": "detonation_de_rune",
+   "couches": [
+    "detonation_de_rune"
+   ],
+   "sources": {
+    "detonation_de_rune": {
+     "fichierGodot": "assets/fx-sorts/pixel/detonation_de_rune.png",
+     "md5": "bfb152f7aedaadde917f235c3dc04e8d",
+     "octets": 89078
+    }
+   }
+  },
+  {
+   "slug": "grande_inscription",
+   "couches": [
+    "grande_inscription",
+    "grande_inscription_back",
+    "grande_inscription_front"
+   ],
+   "sources": {
+    "grande_inscription": {
+     "fichierGodot": "assets/fx-sorts/pixel/grande_inscription.png",
+     "md5": "edfd0948b83ab71393feabb416ff09c8",
+     "octets": 40490
+    },
+    "grande_inscription_back": {
+     "fichierGodot": "assets/fx-sorts/pixel/grande_inscription_back.png",
+     "md5": "20fc173c78fa1f48f3247506ac09a92e",
+     "octets": 28505
+    },
+    "grande_inscription_front": {
+     "fichierGodot": "assets/fx-sorts/pixel/grande_inscription_front.png",
+     "md5": "8597d946f1f44d8e943ac4e214f44003",
+     "octets": 18618
+    }
+   }
+  },
+  {
+   "slug": "lumiere_douce",
+   "couches": [
+    "lumiere_douce"
+   ],
+   "sources": {
+    "lumiere_douce": {
+     "fichierGodot": "assets/fx-sorts/pixel/lumiere_douce.png",
+     "md5": "b448036202382e04a73ca858a495ee99",
+     "octets": 90619
+    }
+   }
+  },
+  {
+   "slug": "benediction_du_chemin",
+   "couches": [
+    "benediction_du_chemin",
+    "benediction_du_chemin_back",
+    "benediction_du_chemin_front"
+   ],
+   "sources": {
+    "benediction_du_chemin": {
+     "fichierGodot": "assets/fx-sorts/pixel/benediction_du_chemin.png",
+     "md5": "00b674e15a852e8b712514996798ca85",
+     "octets": 86547
+    },
+    "benediction_du_chemin_back": {
+     "fichierGodot": "assets/fx-sorts/pixel/benediction_du_chemin_back.png",
+     "md5": "ffb3775a89601e7f71950fdbbffbf8b5",
+     "octets": 70252
+    },
+    "benediction_du_chemin_front": {
+     "fichierGodot": "assets/fx-sorts/pixel/benediction_du_chemin_front.png",
+     "md5": "d244f70701cb6e0ca8499f30b74f9ae8",
+     "octets": 34574
+    }
+   }
+  },
+  {
+   "slug": "cercle_de_repos",
+   "couches": [
+    "cercle_de_repos",
+    "cercle_de_repos_back",
+    "cercle_de_repos_front"
+   ],
+   "sources": {
+    "cercle_de_repos": {
+     "fichierGodot": "assets/fx-sorts/pixel/cercle_de_repos.png",
+     "md5": "c9c33d2f0e5cd116a293e6dad1ce4be0",
+     "octets": 92916
+    },
+    "cercle_de_repos_back": {
+     "fichierGodot": "assets/fx-sorts/pixel/cercle_de_repos_back.png",
+     "md5": "91e5fedb7b243dd55675c73785a2da29",
+     "octets": 71517
+    },
+    "cercle_de_repos_front": {
+     "fichierGodot": "assets/fx-sorts/pixel/cercle_de_repos_front.png",
+     "md5": "74b679e80fe44257ba97bf7f21f7a685",
+     "octets": 37741
+    }
+   }
+  },
+  {
+   "slug": "renvoi_des_maux",
+   "couches": [
+    "renvoi_des_maux",
+    "renvoi_des_maux_back",
+    "renvoi_des_maux_front"
+   ],
+   "sources": {
+    "renvoi_des_maux": {
+     "fichierGodot": "assets/fx-sorts/pixel/renvoi_des_maux.png",
+     "md5": "6b577cf8da7d5c7f7e1b39a223205340",
+     "octets": 106226
+    },
+    "renvoi_des_maux_back": {
+     "fichierGodot": "assets/fx-sorts/pixel/renvoi_des_maux_back.png",
+     "md5": "67f1a0aa26a89439afceda287a64c6d3",
+     "octets": 96083
+    },
+    "renvoi_des_maux_front": {
+     "fichierGodot": "assets/fx-sorts/pixel/renvoi_des_maux_front.png",
+     "md5": "a5f502272aeef5a11168d0713a4a443a",
+     "octets": 24561
+    }
+   }
+  },
+  {
+   "slug": "aube_partagee",
+   "couches": [
+    "aube_partagee",
+    "aube_partagee_back",
+    "aube_partagee_front"
+   ],
+   "sources": {
+    "aube_partagee": {
+     "fichierGodot": "assets/fx-sorts/pixel/aube_partagee.png",
+     "md5": "8073b3bf9ea435e36a21506da90c4789",
+     "octets": 72585
+    },
+    "aube_partagee_back": {
+     "fichierGodot": "assets/fx-sorts/pixel/aube_partagee_back.png",
+     "md5": "17b750947803ca2295761c1f98378789",
+     "octets": 56582
+    },
+    "aube_partagee_front": {
+     "fichierGodot": "assets/fx-sorts/pixel/aube_partagee_front.png",
+     "md5": "7726c76b2aadb461a754681199e2bcca",
+     "octets": 24752
+    }
+   }
+  },
+  {
+   "slug": "attaque_combo_1",
+   "couches": [
+    "attaque_combo_1"
+   ],
+   "sources": {
+    "attaque_combo_1": {
+     "fichierGodot": "assets/fx-sorts/pixel/attaque_combo_1.png",
+     "md5": "5732bf078fa9f64db488f0a81ba3e3b4",
+     "octets": 18560
+    }
+   }
+  },
+  {
+   "slug": "attaque_combo_2",
+   "couches": [
+    "attaque_combo_2"
+   ],
+   "sources": {
+    "attaque_combo_2": {
+     "fichierGodot": "assets/fx-sorts/pixel/attaque_combo_2.png",
+     "md5": "887e940b9c1f07da8dc7487b7c0c6b71",
+     "octets": 26582
+    }
+   }
+  },
+  {
+   "slug": "attaque_combo_3",
+   "couches": [
+    "attaque_combo_3"
+   ],
+   "sources": {
+    "attaque_combo_3": {
+     "fichierGodot": "assets/fx-sorts/pixel/attaque_combo_3.png",
+     "md5": "c752bf98b4e2a0253a9ea94b4bbb1f84",
+     "octets": 48915
+    }
+   }
+  },
+  {
+   "slug": "impact_novice",
+   "couches": [
+    "impact_novice"
+   ],
+   "sources": {
+    "impact_novice": {
+     "fichierGodot": "assets/fx-sorts/pixel/impact_novice.png",
+     "md5": "9b4033d5d9af9baa4cd49fb357043798",
+     "octets": 63968
+    }
+   }
+  },
+  {
+   "slug": "impact_ecuyer",
+   "couches": [
+    "impact_ecuyer"
+   ],
+   "sources": {
+    "impact_ecuyer": {
+     "fichierGodot": "assets/fx-sorts/pixel/impact_ecuyer.png",
+     "md5": "cc208e54caa2d31d0d1f8bb84328b64c",
+     "octets": 69316
+    }
+   }
+  },
+  {
+   "slug": "provocation_marque",
+   "couches": [
+    "provocation_marque"
+   ],
+   "sources": {
+    "provocation_marque": {
+     "fichierGodot": "assets/fx-sorts/pixel/provocation_marque.png",
+     "md5": "1c3a1dc2caec47bb67f5bb1b1fff692a",
+     "octets": 52574
+    }
+   }
+  }
+ ],
+ "totalStrips": 28,
+ "totalFrames": 300
+}

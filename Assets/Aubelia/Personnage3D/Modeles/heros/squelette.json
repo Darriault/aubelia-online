@@ -1,0 +1,257 @@
+{
+ "personnage": "heros",
+ "os": {
+  "Hips": {
+   "parent": null,
+   "position": [
+    0,
+    0.93,
+    0
+   ]
+  },
+  "Spine": {
+   "parent": "Hips",
+   "position": [
+    0,
+    0.1,
+    0
+   ]
+  },
+  "Chest": {
+   "parent": "Spine",
+   "position": [
+    0,
+    0.24,
+    0
+   ]
+  },
+  "Neck": {
+   "parent": "Chest",
+   "position": [
+    0,
+    0.2,
+    0
+   ]
+  },
+  "Head": {
+   "parent": "Neck",
+   "position": [
+    0,
+    0.09,
+    0
+   ]
+  },
+  "Shoulder_L": {
+   "parent": "Chest",
+   "position": [
+    0.205,
+    0.155,
+    0
+   ]
+  },
+  "Elbow_L": {
+   "parent": "Shoulder_L",
+   "position": [
+    0.035,
+    -0.27,
+    0
+   ]
+  },
+  "Hand_L": {
+   "parent": "Elbow_L",
+   "position": [
+    0.02,
+    -0.25,
+    0
+   ]
+  },
+  "Shoulder_R": {
+   "parent": "Chest",
+   "position": [
+    -0.205,
+    0.155,
+    0
+   ]
+  },
+  "Elbow_R": {
+   "parent": "Shoulder_R",
+   "position": [
+    -0.035,
+    -0.27,
+    0
+   ]
+  },
+  "Hand_R": {
+   "parent": "Elbow_R",
+   "position": [
+    -0.02,
+    -0.25,
+    0
+   ]
+  },
+  "Hip_L": {
+   "parent": "Hips",
+   "position": [
+    0.095,
+    -0.03,
+    0
+   ]
+  },
+  "Knee_L": {
+   "parent": "Hip_L",
+   "position": [
+    0,
+    -0.44,
+    0
+   ]
+  },
+  "Foot_L": {
+   "parent": "Knee_L",
+   "position": [
+    0,
+    -0.42,
+    0
+   ]
+  },
+  "Hip_R": {
+   "parent": "Hips",
+   "position": [
+    -0.095,
+    -0.03,
+    0
+   ]
+  },
+  "Knee_R": {
+   "parent": "Hip_R",
+   "position": [
+    0,
+    -0.44,
+    0
+   ]
+  },
+  "Foot_R": {
+   "parent": "Knee_R",
+   "position": [
+    0,
+    -0.42,
+    0
+   ]
+  }
+ },
+ "parties": {
+  "Torse": {
+   "os": "Hips",
+   "texture": "cuir_brun",
+   "triangles": 448,
+   "sommets": 233
+  },
+  "Ceinture": {
+   "os": "Hips",
+   "texture": "cuir_brun",
+   "triangles": 128,
+   "sommets": 68
+  },
+  "Cou": {
+   "os": "Neck",
+   "texture": "peau_heros",
+   "triangles": 80,
+   "sommets": 44
+  },
+  "Tete": {
+   "os": "Head",
+   "texture": "peau_heros",
+   "triangles": 1408,
+   "sommets": 786
+  },
+  "Cheveux": {
+   "os": "Head",
+   "texture": "cheveux_brun",
+   "triangles": 1152,
+   "sommets": 627
+  },
+  "Barbe": {
+   "os": "Head",
+   "texture": "cheveux_brun",
+   "triangles": 672,
+   "sommets": 375
+  },
+  "Bras_L": {
+   "os": "Shoulder_L",
+   "texture": "lin_creme",
+   "triangles": 288,
+   "sommets": 152
+  },
+  "AvantBras_L": {
+   "os": "Elbow_L",
+   "texture": "cuir_brun",
+   "triangles": 288,
+   "sommets": 152
+  },
+  "Main_L": {
+   "os": "Hand_L",
+   "texture": "peau_heros",
+   "triangles": 560,
+   "sommets": 315
+  },
+  "Cuisse_L": {
+   "os": "Hip_L",
+   "texture": "pantalon",
+   "triangles": 288,
+   "sommets": 152
+  },
+  "Jambe_L": {
+   "os": "Knee_L",
+   "texture": "botte",
+   "triangles": 288,
+   "sommets": 152
+  },
+  "Pied_L": {
+   "os": "Foot_L",
+   "texture": "botte",
+   "triangles": 560,
+   "sommets": 315
+  },
+  "Bras_R": {
+   "os": "Shoulder_R",
+   "texture": "lin_creme",
+   "triangles": 288,
+   "sommets": 152
+  },
+  "AvantBras_R": {
+   "os": "Elbow_R",
+   "texture": "cuir_brun",
+   "triangles": 288,
+   "sommets": 152
+  },
+  "Main_R": {
+   "os": "Hand_R",
+   "texture": "peau_heros",
+   "triangles": 560,
+   "sommets": 315
+  },
+  "Cuisse_R": {
+   "os": "Hip_R",
+   "texture": "pantalon",
+   "triangles": 288,
+   "sommets": 152
+  },
+  "Jambe_R": {
+   "os": "Knee_R",
+   "texture": "botte",
+   "triangles": 288,
+   "sommets": 152
+  },
+  "Pied_R": {
+   "os": "Foot_R",
+   "texture": "botte",
+   "triangles": 560,
+   "sommets": 315
+  },
+  "Epee": {
+   "os": "Hand_R",
+   "texture": "metal",
+   "triangles": 968,
+   "sommets": 554
+  }
+ }
+}
