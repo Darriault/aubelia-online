@@ -1,0 +1,2295 @@
+{
+ "genereLe": "2026-12-15",
+ "source": "mmorpg-3d-godot/data/quests.json (intégral, champs Godot conservés)",
+ "quetesGodot": [
+  {
+   "id": "arrivee",
+   "title": "Arrivée à Aubelia",
+   "family": "histoire",
+   "chapter": 1,
+   "giver": "conservateur",
+   "turn_in": "conservateur",
+   "requires": "",
+   "level_min": 1,
+   "zone": "Ville d'Aubelia",
+   "description": "Présente-toi au conservateur du musée et au forgeron. La brume monte sur les champs depuis quelques jours, et la ville cherche des bras.",
+   "accept_text": "Bienvenue à Aubelia ! Tu arrives au bon moment — ou au mauvais, ça dépend comment on voit ça. La brume monte sur les champs depuis trois jours, et les slimes sont rendus bizarres. Commence par saluer le forgeron, puis reviens me voir : on va te mettre au travail.",
+   "complete_text": "Parfait, tu connais les deux piliers du village : le musée et la forge. Le forgeron a un problème de slimes dans les champs — commence par là. Les maîtres de classe sur la place, eux, t'enseigneront une voie au niveau 5, quand tu auras fait tes preuves.",
+   "objectives": [
+    {
+     "type": "talk",
+     "target": "conservateur",
+     "count": 1,
+     "label": "Parler au conservateur du musée",
+     "drop_from": "",
+     "poi": "",
+     "consume": false
+    },
+    {
+     "type": "talk",
+     "target": "forgeron",
+     "count": 1,
+     "label": "Parler au forgeron",
+     "drop_from": "",
+     "poi": "",
+     "consume": false
+    }
+   ],
+   "rewards": {
+    "xp": 40,
+    "gold": 10,
+    "unlock": "",
+    "items": [
+     {
+      "item": "potion_sante",
+      "quantite": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "choix_voie",
+   "title": "Choisir sa voie",
+   "family": "histoire",
+   "chapter": 1,
+   "giver": "conservateur",
+   "turn_in": "conservateur",
+   "requires": "bois_gobelins",
+   "level_min": 5,
+   "zone": "Ville — place des maîtres",
+   "description": "Niveau 5 atteint : les quatre maîtres de classe t'attendent sur la place : Écuyer, Chasseur, Runiste ou Pèlerin. Essaie leurs épreuves aux mannequins, puis choisis ta voie pour de bon. Débloque : les classes (jobs).",
+   "accept_text": "Niveau 5, te voilà prêt. Écuyer, Chasseur, Runiste, Pèlerin — quatre voies, quatre maîtres sur la place. Va les voir, essaie leurs épreuves aux mannequins du sud, et choisis. Prends ton temps : une voie, ça se choisit avec le cœur, pas avec la tête. Enfin, un peu avec la tête aussi.",
+   "complete_text": "Te voilà classé ! Ça te va bien. Ouvre ton arbre de compétences (K), apprends tes premiers sorts, et retourne voir le forgeron : il a une technique de lueur à t'apprendre, niveau 6.",
+   "objectives": [
+    {
+     "type": "talk",
+     "target": "conservateur",
+     "count": 1,
+     "label": "Écouter le conservateur",
+     "drop_from": "",
+     "poi": "",
+     "consume": false
+    },
+    {
+     "type": "class",
+     "target": "base",
+     "count": 1,
+     "label": "Choisir une classe chez un maître de la place",
+     "drop_from": "",
+     "poi": "",
+     "consume": false
+    }
+   ],
+   "rewards": {
+    "xp": 60,
+    "gold": 20,
+    "unlock": "classe",
+    "items": [
+     {
+      "item": "potion_sante",
+      "quantite": 2
+     },
+     {
+      "item": "anneau_fer",
+      "quantite": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "premiers_slimes",
+   "title": "Premiers slimes",
+   "family": "chasse",
+   "chapter": 2,
+   "giver": "forgeron",
+   "turn_in": "forgeron",
+   "requires": "arrivee",
+   "level_min": 1,
+   "zone": "Abords — champs",
+   "description": "Tuer 5 slimes de sève dans les champs des Abords (porte sud de la ville). Leur sève servira à la forge.",
+   "accept_text": "Les slimes de sève envahissent mes champs, pis ils sont rendus agressifs avec cette brume-là. Tue-m'en 5, et garde leur sève — c'est avec ça qu'on fera ta première amélioration d'épée.",
+   "complete_text": "Beau travail ! La sève est à toi, viens à la forge quand tu veux améliorer ton épée. Le conservateur, lui, veut savoir ce que ces slimes cachent...",
+   "objectives": [
+    {
+     "type": "kill",
+     "target": "slime",
+     "count": 5,
+     "label": "Tuer des slimes de sève",
+     "drop_from": "",
+     "poi": "",
+     "consume": false
+    }
+   ],
+   "rewards": {
+    "xp": 50,
+    "gold": 15,
+    "unlock": "",
+    "items": [
+     {
+      "item": "gants_cuir",
+      "quantite": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "slimes_cachent",
+   "title": "Ce que les slimes cachent",
+   "family": "collecte",
+   "chapter": 2,
+   "giver": "conservateur",
+   "turn_in": "conservateur",
+   "requires": "premiers_slimes",
+   "level_min": 2,
+   "zone": "Abords — champs",
+   "description": "Ramasser 3 curiosités dans les champs et les rapporter au musée. Les créatures de la brume avalent de drôles de choses.",
+   "accept_text": "Pendant que tu es dans les champs, ramasse-moi 3 curiosités. Des petits objets bizarres, des fragments... Depuis que la brume monte, les slimes avalent n'importe quoi. Chaque pièce déposée ici fait grandir le musée — et m'aide à comprendre ce qui se passe.",
+   "complete_text": "Regarde ça — la première vitrine est ouverte ! Et ces marques sur les fragments... on dirait de l'écriture, mais pas la nôtre. Garde l'œil ouvert, veux-tu ?",
+   "objectives": [
+    {
+     "type": "collect",
+     "target": "curiosite",
+     "count": 3,
+     "label": "Ramasser des curiosités",
+     "consume": false,
+     "drop_from": "",
+     "poi": ""
+    }
+   ],
+   "rewards": {
+    "xp": 50,
+    "gold": 10,
+    "unlock": "",
+    "items": []
+   }
+  },
+  {
+   "id": "scarabees",
+   "title": "Les scarabées qui chargent",
+   "family": "chasse",
+   "chapter": 2,
+   "giver": "forgeron",
+   "turn_in": "forgeron",
+   "requires": "slimes_cachent",
+   "level_min": 3,
+   "zone": "Abords — champs",
+   "description": "Tuer 8 scarabées des champs. Ils chargent en ligne droite : esquive sur le côté, puis frappe.",
+   "accept_text": "Les scarabées des champs chargent en ligne droite — esquive sur le côté, puis frappe. Il m'en faut 8, leurs carapaces serviront à ton prochain palier de forge. Eux aussi sont rendus nerveux, c'est pas normal.",
+   "complete_text": "8 carapaces, propres. Ta future épée te remercie. Dis, t'as remarqué ? Les bêtes descendent toutes vers le bois, comme si quelque chose les appelait...",
+   "objectives": [
+    {
+     "type": "kill",
+     "target": "scarabee",
+     "count": 8,
+     "label": "Tuer des scarabées des champs",
+     "drop_from": "",
+     "poi": "",
+     "consume": false
+    }
+   ],
+   "rewards": {
+    "xp": 80,
+    "gold": 25,
+    "unlock": "",
+    "items": [
+     {
+      "item": "bouclier_bois",
+      "quantite": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "bois_gobelins",
+   "title": "Le bois aux gobelins",
+   "family": "histoire",
+   "chapter": 2,
+   "giver": "marchand",
+   "turn_in": "marchand",
+   "requires": "scarabees",
+   "level_min": 4,
+   "zone": "Abords — bois du nord-ouest",
+   "description": "Dans le bois au nord-ouest des Abords : tuer 6 gobelins ramasseurs et récupérer 3 outils volés.",
+   "accept_text": "Des gobelins ramasseurs m'ont volé mes outils, dans le bois au nord-ouest ! Tue 6 de ces petits voleurs et rapporte-moi 3 de mes outils. Ils fuient quand ils sont blessés — attrape-les avant qu'ils se sauvent !",
+   "complete_text": "Mes outils ! Tu m'as sauvé la mise. Tiens, pour ta peine. Entre nous : les gobelins ramassent tout ce qui brille depuis que la brume est là, comme s'ils préparaient quelque chose. Va raconter ça au conservateur.",
+   "objectives": [
+    {
+     "type": "kill",
+     "target": "gobelin",
+     "count": 6,
+     "label": "Tuer des gobelins ramasseurs",
+     "drop_from": "",
+     "poi": "",
+     "consume": false
+    },
+    {
+     "type": "collect",
+     "target": "outil",
+     "count": 3,
+     "label": "Récupérer des outils volés",
+     "consume": true,
+     "drop_from": "gobelin",
+     "poi": ""
+    }
+   ],
+   "rewards": {
+    "xp": 140,
+    "gold": 40,
+    "unlock": "",
+    "items": [
+     {
+      "item": "potion_sante",
+      "quantite": 1
+     },
+     {
+      "item": "bottes_cuir",
+      "quantite": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "guetteur_bois",
+   "title": "Le guetteur du bois",
+   "family": "chasse",
+   "chapter": 2,
+   "giver": "herboriste",
+   "turn_in": "herboriste",
+   "requires": "bois_gobelins",
+   "level_min": 6,
+   "zone": "Abords — bois du nord-ouest",
+   "description": "Un gobelin guetteur, plus gros et plus malin que les autres, surveille le bois depuis un promontoire. L'herboriste ne peut plus cueillir en paix.",
+   "accept_text": "T'as vu le gros gobelin sur le promontoire, dans le bois ? Le guetteur. Il surveille tout, il donne des ordres aux autres — c'est lui qui organise le ramassage. Tant qu'il est là, je peux pas cueillir mes herbes en paix. Tu me débarrasserais de lui ?",
+   "complete_text": "Le guetteur est tombé ! Le bois respire déjà mieux. Tiens, des herbes de brume — ça soigne, et ça se vend bien au marché.",
+   "objectives": [
+    {
+     "type": "kill",
+     "target": "gobelin_elite",
+     "count": 1,
+     "label": "Vaincre le Gobelin guetteur (élite)",
+     "drop_from": "",
+     "poi": "",
+     "consume": false
+    }
+   ],
+   "rewards": {
+    "xp": 120,
+    "gold": 50,
+    "unlock": "",
+    "items": [
+     {
+      "item": "herbe_brume",
+      "quantite": 2
+     },
+     {
+      "item": "cape_voyageur",
+      "quantite": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "pierre_brume",
+   "title": "Préparer l'évolution",
+   "family": "histoire",
+   "chapter": 3,
+   "giver": "conservateur",
+   "turn_in": "conservateur",
+   "requires": "bois_gobelins",
+   "level_min": 5,
+   "zone": "Abords — clairière du sud-est",
+   "description": "Trouver une pierre de brume dans la clairière, au sud-est des Abords. Attention aux vieux slimes costauds qui la gardent.",
+   "accept_text": "La clairière au sud-est t'attend. Va y chercher une pierre de brume — c'est le premier pas vers ton évolution, au niveau 10. Les vieux slimes là-bas sont costauds, fais attention. Et écoute la brume, en passant... des fois, on dirait qu'elle chuchote.",
+   "complete_text": "La pierre de brume... Elle vibre encore. Quand tu seras niveau 10, reviens me voir ou va à la clairière : deux voies s'ouvriront devant toi. En attendant, la forêt et les Mines t'appellent — la brume vient de quelque part, et c'est pas d'ici.",
+   "objectives": [
+    {
+     "type": "collect",
+     "target": "pierre_brume",
+     "count": 1,
+     "label": "Ramasser une pierre de brume",
+     "consume": false,
+     "drop_from": "",
+     "poi": ""
+    }
+   ],
+   "rewards": {
+    "xp": 160,
+    "gold": 40,
+    "unlock": "",
+    "items": []
+   }
+  },
+  {
+   "id": "chasse_geant",
+   "title": "Le Vieux Broyeur",
+   "family": "histoire",
+   "chapter": 3,
+   "giver": "conservateur",
+   "turn_in": "conservateur",
+   "requires": "pierre_brume",
+   "level_min": 6,
+   "zone": "Abords — bois du nord-ouest",
+   "description": "Le Vieux Broyeur, ancien golem des champs, s'est éveillé dans le bois au nord-ouest des Abords. Le conservateur veut son noyau ancien pour le musée.",
+   "accept_text": "Tu as entendu le bois gronder ? C'est le Vieux Broyeur, un ancien golem agricole brisé qui écrase les champs. Il dormait depuis cent ans — la brume l'a réveillé. Abats-le, et rapporte-moi son noyau ancien. Attention : il fait tomber des rochers quand il frappe le sol, et sa charge est annoncée — esquive sur le côté !",
+   "complete_text": "Le noyau ancien ! Regarde comme il luit encore... Il y a des runes dessus, les mêmes que sur tes curiosités. Quelqu'un — ou quelque chose — a déjà vécu ça avant nous. Le musée te remercie, et le bois peut respirer.",
+   "objectives": [
+    {
+     "type": "kill",
+     "target": "geant",
+     "count": 1,
+     "label": "Vaincre le Vieux Broyeur",
+     "drop_from": "",
+     "poi": "",
+     "consume": false
+    }
+   ],
+   "rewards": {
+    "xp": 220,
+    "gold": 80,
+    "unlock": "",
+    "items": [
+     {
+      "item": "potion_sante",
+      "quantite": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "evolution_brume",
+   "title": "Deux voies dans la brume",
+   "family": "histoire",
+   "chapter": 3,
+   "giver": "conservateur",
+   "turn_in": "conservateur",
+   "requires": "pierre_brume",
+   "level_min": 10,
+   "zone": "Ville — maître de classe / clairière",
+   "description": "Niveau 10 atteint : choisis ton évolution chez ton maître de classe en ville, ou à la clairière des Abords. Deux voies, un seul choix. Débloque : l'évolution de classe.",
+   "accept_text": "Le niveau 10, déjà ! Ta pierre de brume vibre plus fort, je le sens d'ici. Va voir ton maître de classe sur la place — ou retourne à la clairière — et choisis ton évolution. Deux voies s'ouvrent ; les deux sont belles, mais une seule est la tienne.",
+   "complete_text": "Regarde-toi donc ! Une évolution, c'est pas juste des stats, c'est une promesse. La ville compte sur toi, maintenant — la rivière et les Mines nous attendent.",
+   "objectives": [
+    {
+     "type": "evolution",
+     "target": "evolution",
+     "count": 1,
+     "label": "Choisir ton évolution (niveau 10)",
+     "drop_from": "",
+     "poi": "",
+     "consume": false
+    }
+   ],
+   "rewards": {
+    "xp": 200,
+    "gold": 60,
+    "unlock": "evolution",
+    "items": [
+     {
+      "item": "elixir_sp",
+      "quantite": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "foret_loups",
+   "title": "Les loups des berges",
+   "family": "histoire",
+   "chapter": 4,
+   "giver": "forgeron",
+   "turn_in": "forgeron",
+   "requires": "pierre_brume",
+   "level_min": 7,
+   "zone": "Forêt et rivière",
+   "description": "Dans la forêt, à l'est des Abords : tuer 5 loups des berges. Ils chassent en meute — ne les laisse pas t'encercler.",
+   "accept_text": "La forêt, au bout de la route à l'est, grouille de loups des berges. Ils chassent en meute, alors ne les laisse pas t'encercler — et rapporte-moi leurs fourrures, ça fera du bon cuir. Le conservateur dit que la brume suit la rivière... va voir par toi-même.",
+   "complete_text": "5 loups, propres. Leurs fourrures feront du bon cuir pour la forge. La rivière, là-bas, cache d'autres secrets — et les dryades sont rendues folles, paraît-il.",
+   "objectives": [
+    {
+     "type": "kill",
+     "target": "loup",
+     "count": 5,
+     "label": "Tuer des loups des berges",
+     "drop_from": "",
+     "poi": "",
+     "consume": false
+    }
+   ],
+   "rewards": {
+    "xp": 180,
+    "gold": 50,
+    "unlock": "",
+    "items": []
+   }
+  },
+  {
+   "id": "dryades_corrompues",
+   "title": "Les dryades corrompues",
+   "family": "histoire",
+   "chapter": 4,
+   "giver": "herboriste",
+   "turn_in": "herboriste",
+   "requires": "foret_loups",
+   "level_min": 9,
+   "zone": "Forêt — sous-bois",
+   "description": "Les dryades mineures de la forêt sont corrompues par la brume : elles crachent sur tout ce qui bouge. En libérer 4.",
+   "accept_text": "Je suis allée cueillir dans la forêt... les dryades m'ont attaquée. Elles, si douces d'habitude ! La brume les a corrompues, elles crachent sur tout ce qui bouge. Libère-en 4, veux-tu ? C'est triste, mais c'est ça ou elles empoisonnent tout le sous-bois.",
+   "complete_text": "Merci... La forêt va s'en remettre, tranquillement. Quand tu les as battues, t'as entendu ? La brume fait un bruit, comme une voix loin. Ça vient du nord, de la chute d'eau.",
+   "objectives": [
+    {
+     "type": "kill",
+     "target": "dryade",
+     "count": 4,
+     "label": "Libérer des dryades corrompues",
+     "drop_from": "",
+     "poi": "",
+     "consume": false
+    }
+   ],
+   "rewards": {
+    "xp": 220,
+    "gold": 60,
+    "unlock": "",
+    "items": [
+     {
+      "item": "herbe_brume",
+      "quantite": 3
+     }
+    ]
+   }
+  },
+  {
+   "id": "secret_chute",
+   "title": "Le secret de la chute",
+   "family": "histoire",
+   "chapter": 4,
+   "giver": "conservateur",
+   "turn_in": "conservateur",
+   "requires": "foret_loups",
+   "level_min": 9,
+   "zone": "Forêt — chute d'eau",
+   "description": "Derrière la chute d'eau de la rivière, un passage secret cache un fossile ancien. La vieille vanne, au nord de la forêt, peut assécher la chute — lis le panneau de bois.",
+   "accept_text": "On raconte qu'un fossile ancien dort derrière la chute d'eau, au nord-est de la forêt. Un rocher bouche l'entrée... mais la vieille vanne peut détourner l'eau et assécher la chute. Lis le panneau de bois près de la vanne, il explique tout. Ramène-moi ce fossile — je veux voir si les runes sont les mêmes.",
+   "complete_text": "Le fossile de la chute ! Les mêmes runes que le noyau du Broyeur... et regarde, derrière le rocher, il y a une porte de pierre. Scellée. Il faudra une clé — une clé de brume, si les vieilles histoires disent vrai.",
+   "objectives": [
+    {
+     "type": "explore",
+     "target": "foret_chute",
+     "count": 1,
+     "label": "Explorer derrière la chute d'eau",
+     "drop_from": "",
+     "poi": "",
+     "consume": false
+    },
+    {
+     "type": "collect",
+     "target": "fossile",
+     "count": 1,
+     "label": "Ramasser le fossile derrière la chute",
+     "consume": false,
+     "drop_from": "",
+     "poi": ""
+    }
+   ],
+   "rewards": {
+    "xp": 200,
+    "gold": 50,
+    "unlock": "",
+    "items": []
+   }
+  },
+  {
+   "id": "loutres_vase",
+   "title": "Les loutres de vase",
+   "family": "chasse",
+   "chapter": 4,
+   "giver": "marchand",
+   "turn_in": "marchand",
+   "requires": "dryades_corrompues",
+   "level_min": 10,
+   "zone": "Forêt — berges de la rivière",
+   "description": "Des loutres de vase géantes bloquent les berges et chargent les voyageurs. En chasser 3 et rapporter leur cuir imperméable.",
+   "accept_text": "Les loutres de vase géantes bloquent les berges — mes livreurs osent plus passer ! Chasse-m'en 3, leur cuir imperméable vaut de l'or. Elles chargent en ligne droite, comme tes scarabées, mais en pas mal plus gros.",
+   "complete_text": "3 loutres, et du beau cuir ! La route de la rivière est rouverte. Il reste juste la grosse araignée des canopées, dans le passage étroit... elle, je te la laisse, merci.",
+   "objectives": [
+    {
+     "type": "kill",
+     "target": "loutre",
+     "count": 3,
+     "label": "Chasser des loutres de vase géantes",
+     "drop_from": "",
+     "poi": "",
+     "consume": false
+    }
+   ],
+   "rewards": {
+    "xp": 240,
+    "gold": 80,
+    "unlock": "",
+    "items": []
+   }
+  },
+  {
+   "id": "araignee_canopees",
+   "title": "L'araignée des canopées",
+   "family": "histoire",
+   "chapter": 4,
+   "giver": "cartographe",
+   "turn_in": "cartographe",
+   "requires": "loutres_vase",
+   "level_min": 11,
+   "zone": "Forêt — passage des canopées",
+   "description": "Une araignée géante tisse ses toiles dans le passage étroit de la forêt et bloque la route vers les falaises. C'est le mini-boss du chapitre.",
+   "accept_text": "Sur ma carte, le passage des canopées mène aux falaises de brume, au nord-est. Sauf qu'une araignée géante y a tissé ses toiles — personne passe. Elle ralentit avec ses toiles, alors garde tes distances et frappe entre ses jets. Ouvre-moi cette route, et je te dessine la suite du monde.",
+   "complete_text": "La route des falaises est ouverte ! Je vais pouvoir cartographier ce qui se cache là-haut. Mais d'abord, les Mines : le conservateur veut savoir ce qui gronde en dessous.",
+   "objectives": [
+    {
+     "type": "kill",
+     "target": "araignee",
+     "count": 1,
+     "label": "Vaincre l'araignée des canopées (élite)",
+     "drop_from": "",
+     "poi": "",
+     "consume": false
+    }
+   ],
+   "rewards": {
+    "xp": 300,
+    "gold": 100,
+    "unlock": "",
+    "items": [
+     {
+      "item": "potion_sante",
+      "quantite": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "profondeurs",
+   "title": "Les profondeurs",
+   "family": "histoire",
+   "chapter": 5,
+   "giver": "forgeron",
+   "turn_in": "forgeron",
+   "requires": "pierre_brume",
+   "level_min": 7,
+   "zone": "Mines — étages 1 à 4",
+   "description": "Descendre dans les Mines (entrée en ville) : ramasser 3 minerais de fer et tuer 5 rats des galeries.",
+   "accept_text": "Les Mines sont ouvertes, et j'ai besoin de fer pour tes prochains paliers. Descends, ramasse-moi 3 minerais de fer et débarrasse-moi de 5 rats des galeries — ils rongent les poutres. Et écoute ce qui gronde en bas... c'est pas juste la pierre qui travaille.",
+   "complete_text": "Du beau fer, bien lourd. Avec ça, ton épée passera au palier 4 — et les cristaux des profondeurs te mèneront au palier 5. Le palier sûr du 5e étage t'attend, avec son ascenseur.",
+   "objectives": [
+    {
+     "type": "collect",
+     "target": "minerai_fer",
+     "count": 3,
+     "label": "Ramasser du minerai de fer",
+     "consume": true,
+     "drop_from": "",
+     "poi": ""
+    },
+    {
+     "type": "kill",
+     "target": "rat",
+     "count": 5,
+     "label": "Tuer des rats des galeries",
+     "drop_from": "",
+     "poi": "",
+     "consume": false
+    }
+   ],
+   "rewards": {
+    "xp": 200,
+    "gold": 60,
+    "unlock": "",
+    "items": []
+   }
+  },
+  {
+   "id": "palier_cinq",
+   "title": "Le palier sûr",
+   "family": "histoire",
+   "chapter": 5,
+   "giver": "forgeron",
+   "turn_in": "forgeron",
+   "requires": "profondeurs",
+   "level_min": 9,
+   "zone": "Mines — étage 5",
+   "description": "Atteindre le palier sûr du 5e étage des Mines et nettoyer les slimes de poussière des galeries (5).",
+   "accept_text": "Le 5e étage, c'est le palier sûr : un banc, des lampes, l'ascenseur vers la surface. Atteins-le, et nettoie-moi 5 slimes de poussière en chemin — ils encrassent les rails. Une fois le palier atteint, l'ascenseur te ramènera ici quand tu veux.",
+   "complete_text": "Le palier est à toi, l'ascenseur aussi. En dessous, ça se corse : une grille, des leviers, et des chauves-souris partout. La tablette du 7e étage explique l'ordre des leviers, paraît-il.",
+   "objectives": [
+    {
+     "type": "explore",
+     "target": "mines_palier5",
+     "count": 1,
+     "label": "Atteindre le palier sûr (étage 5)",
+     "drop_from": "",
+     "poi": "",
+     "consume": false
+    },
+    {
+     "type": "kill",
+     "target": "slime_poussiere",
+     "count": 5,
+     "label": "Tuer des slimes de poussière",
+     "drop_from": "",
+     "poi": "",
+     "consume": false
+    }
+   ],
+   "rewards": {
+    "xp": 240,
+    "gold": 70,
+    "unlock": "",
+    "items": [
+     {
+      "item": "repas_auberge",
+      "quantite": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "leviers_profondeurs",
+   "title": "Pioche, Cristal, Flamme",
+   "family": "histoire",
+   "chapter": 5,
+   "giver": "bibliothecaire",
+   "turn_in": "bibliothecaire",
+   "requires": "palier_cinq",
+   "level_min": 10,
+   "zone": "Mines — étages 6 et 7",
+   "description": "La grille du 7e étage bloque la descente. Lis la tablette, actionne les trois leviers dans le bon ordre, et chasse 6 chauves-souris des galeries.",
+   "accept_text": "J'ai traduit la vieille tablette des Mines : « La pioche ouvre la voie, le cristal éclaire le chemin, la flamme scelle le passage. » Les trois leviers du 7e étage, dans cet ordre, ouvrent la grille. Et chasse-moi 6 chauves-souris pendant que tu y es — elles nichent dans mes archives, les tannantes.",
+   "complete_text": "La grille est ouverte ! Pioche, Cristal, Flamme — les anciens savaient écrire des énigmes, hein ? En dessous, les cristaux chantent. Va voir, mais reviens me raconter.",
+   "objectives": [
+    {
+     "type": "flag",
+     "target": "mines_f7_open",
+     "count": 1,
+     "label": "Ouvrir la grille des leviers (étage 7)",
+     "drop_from": "",
+     "poi": "",
+     "consume": false
+    },
+    {
+     "type": "kill",
+     "target": "chauve_souris",
+     "count": 6,
+     "label": "Chasser des chauves-souris des galeries",
+     "drop_from": "",
+     "poi": "",
+     "consume": false
+    }
+   ],
+   "rewards": {
+    "xp": 280,
+    "gold": 80,
+    "unlock": "",
+    "items": []
+   }
+  },
+  {
+   "id": "cristaux_profonds",
+   "title": "Les cristaux qui chantent",
+   "family": "collecte",
+   "chapter": 5,
+   "giver": "forgeron",
+   "turn_in": "forgeron",
+   "requires": "leviers_profondeurs",
+   "level_min": 11,
+   "zone": "Mines — étages 8 et 9",
+   "description": "Ramasser 3 éclats de cristal aux étages 8 et 9 (slimes de cristal et filons). Ils serviront au palier 5 de la forge.",
+   "accept_text": "Aux étages 8 et 9, les slimes sont en cristal et les filons brillent tout seuls. Ramasse-moi 3 éclats de cristal — c'est le palier 5 de ta forge. Garde-les précieusement, je te les demanderai à l'enclume, pas ici.",
+   "complete_text": "Des éclats qui chantent quand on les cogne... La brume vient de là, je te le dis : le cristal la respire. Tout en bas, le Gardien veille. C'est lui qu'il faut convaincre, maintenant.",
+   "objectives": [
+    {
+     "type": "collect",
+     "target": "eclat_cristal",
+     "count": 3,
+     "label": "Ramasser des éclats de cristal",
+     "consume": false,
+     "drop_from": "",
+     "poi": ""
+    }
+   ],
+   "rewards": {
+    "xp": 300,
+    "gold": 90,
+    "unlock": "",
+    "items": []
+   }
+  },
+  {
+   "id": "gardien_profondeurs",
+   "title": "Le Gardien des profondeurs",
+   "family": "histoire",
+   "chapter": 5,
+   "giver": "conservateur",
+   "turn_in": "conservateur",
+   "requires": "cristaux_profonds",
+   "level_min": 12,
+   "zone": "Mines — étage 10",
+   "description": "Au 10e étage des Mines, le Gardien des profondeurs veille sur le cœur de la brume. Allume les deux braseros pour l'affaiblir, puis vaincs-le.",
+   "accept_text": "Tout en bas, le Gardien veille depuis avant la ville. Il n'est pas méchant — il garde quelque chose, et la brume l'a rendu fou. Allume les deux braseros de sa salle, ça l'affaiblit, puis vaincs-le. Rapporte-moi ce que tu trouveras : je veux comprendre, pas juste collectionner.",
+   "complete_text": "La relique du Gardien... et les runes, encore les mêmes. Écoute : le Gardien gardait une porte, pas un trésor. La vraie source est plus haut, dans les falaises — et la porte derrière la chute attend sa clé. Le cartographe a fini sa carte.",
+   "objectives": [
+    {
+     "type": "kill",
+     "target": "gardien",
+     "count": 1,
+     "label": "Vaincre le Gardien des profondeurs",
+     "drop_from": "",
+     "poi": "",
+     "consume": false
+    }
+   ],
+   "rewards": {
+    "xp": 400,
+    "gold": 150,
+    "unlock": "",
+    "items": [
+     {
+      "item": "eclat_cristal",
+      "quantite": 2
+     },
+     {
+      "item": "potion_sante",
+      "quantite": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "brume_monte",
+   "title": "La brume monte",
+   "family": "histoire",
+   "chapter": 6,
+   "giver": "cartographe",
+   "turn_in": "cartographe",
+   "requires": "",
+   "level_min": 13,
+   "zone": "Falaises de brume",
+   "description": "La route des falaises est ouverte et le Gardien est vaincu. Explorer les Falaises de brume, au nord-est de la forêt, et revenir faire rapport.",
+   "accept_text": "Ma carte est finie : au nord-est de la forêt, le passage des canopées mène aux Falaises de brume. C'est là que la brume naît, je le sens dans mes crayons. Va explorer là-haut, et reviens me raconter ce que tu vois — chaque pas que tu fais, je le dessine.",
+   "complete_text": "Des loups alpha, des dryades anciennes, et au sommet, une araignée-mère qui garde quelque chose qui brille... La clé de brume, j'en mettrais ma main au feu. Prépare-toi bien avant de monter.",
+   "objectives": [
+    {
+     "type": "explore",
+     "target": "falaises",
+     "count": 1,
+     "label": "Explorer les Falaises de brume",
+     "drop_from": "",
+     "poi": "",
+     "consume": false
+    }
+   ],
+   "rewards": {
+    "xp": 300,
+    "gold": 80,
+    "unlock": "",
+    "items": []
+   },
+   "requires_all": [
+    "araignee_canopees",
+    "gardien_profondeurs"
+   ]
+  },
+  {
+   "id": "chasse_falaises",
+   "title": "La chasse des falaises",
+   "family": "chasse",
+   "chapter": 6,
+   "giver": "cartographe",
+   "turn_in": "cartographe",
+   "requires": "brume_monte",
+   "level_min": 14,
+   "zone": "Falaises de brume",
+   "description": "Les falaises grouillent de loups des berges rendus fous et de dryades anciennes. En chasser 6 et 4 pour dégager le chemin du sommet.",
+   "accept_text": "Le chemin du sommet est bloqué par les bêtes de brume : des loups en meute et des dryades anciennes, plus coriaces que celles de la forêt. Chasse-m'en 6 et 4, et la voie vers l'araignée-mère sera libre. Reste mobile, là-haut le vent pousse fort.",
+   "complete_text": "Le chemin du sommet est libre ! L'araignée-mère t'attend avec sa clé. Elle est énorme, mais lente à se retourner — frappe, esquive, recommence. Tu peux le faire.",
+   "objectives": [
+    {
+     "type": "kill",
+     "target": "loup",
+     "count": 6,
+     "label": "Chasser des loups des falaises",
+     "drop_from": "",
+     "poi": "",
+     "consume": false
+    },
+    {
+     "type": "kill",
+     "target": "dryade",
+     "count": 4,
+     "label": "Libérer des dryades anciennes",
+     "drop_from": "",
+     "poi": "",
+     "consume": false
+    }
+   ],
+   "rewards": {
+    "xp": 350,
+    "gold": 120,
+    "unlock": "",
+    "items": [
+     {
+      "item": "potion_sante",
+      "quantite": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "cle_brume",
+   "title": "La clé de brume",
+   "family": "histoire",
+   "chapter": 6,
+   "giver": "cartographe",
+   "turn_in": "conservateur",
+   "requires": "chasse_falaises",
+   "level_min": 15,
+   "zone": "Falaises — sommet",
+   "description": "Au sommet des falaises, l'araignée-mère garde la clé de brume. La vaincre et rapporter la clé au conservateur.",
+   "accept_text": "L'araignée-mère, au sommet, garde la clé de brume dans ses toiles. Vaincs-la, prends la clé, et rapporte-la au conservateur — c'est lui qui sait ce qu'elle ouvre. Moi, je reste ici : les araignées grosses comme des charrettes, c'est pas mon département.",
+   "complete_text": "La clé de brume... Elle est chaude, comme si elle respirait. Derrière la chute d'eau, la porte de pierre t'attend : la Crypte de brume. C'est là que la voix chante, j'en suis sûr maintenant. Prépare-toi, et descends.",
+   "objectives": [
+    {
+     "type": "kill",
+     "target": "araignee_mere",
+     "count": 1,
+     "label": "Vaincre l'araignée-mère des falaises",
+     "drop_from": "",
+     "poi": "",
+     "consume": false
+    },
+    {
+     "type": "collect",
+     "target": "cle_brume",
+     "count": 1,
+     "label": "Prendre la clé de brume",
+     "consume": false,
+     "drop_from": "araignee_mere",
+     "poi": ""
+    }
+   ],
+   "rewards": {
+    "xp": 350,
+    "gold": 120,
+    "unlock": "",
+    "items": []
+   }
+  },
+  {
+   "id": "porte_crypte",
+   "title": "La porte derrière la chute",
+   "family": "histoire",
+   "chapter": 6,
+   "giver": "conservateur",
+   "turn_in": "conservateur",
+   "requires": "cle_brume",
+   "level_min": 15,
+   "zone": "Forêt — grotte / Crypte de brume",
+   "description": "Tourner la vanne de la rivière (rive ouest, près de la chute) si ce n'est pas fait, puis ouvrir la porte de pierre dans la grotte avec la clé de brume et explorer la Crypte.",
+   "accept_text": "La porte derrière la chute, dans la grotte : ta clé de brume devrait l'ouvrir. Si le rocher bouche encore l'entrée, tourne la vieille vanne sur la rive ouest, près de la chute — l'eau se détournera et le rocher glissera. Descends dans la Crypte, explore, et reviens me dire ce que tu y trouves. Si la voix te parle... écoute-la, mais ne lui réponds pas tout de suite. On ne sait jamais.",
+   "complete_text": "Une crypte, des cristaux partout, et au fond, quelque chose qui veille dans la brume... Le Veilleur. C'est lui, la source — ou le gardien de la source. Une dernière descente, héros. La ville retient son souffle.",
+   "objectives": [
+    {
+     "type": "flag",
+     "target": "riviere_detournee",
+     "count": 1,
+     "label": "Tourner la vanne de la rivière (près de la chute)",
+     "drop_from": "",
+     "poi": "",
+     "consume": false
+    },
+    {
+     "type": "explore",
+     "target": "crypte",
+     "count": 1,
+     "label": "Explorer la Crypte de brume",
+     "drop_from": "",
+     "poi": "",
+     "consume": false
+    }
+   ],
+   "rewards": {
+    "xp": 300,
+    "gold": 100,
+    "unlock": "",
+    "items": [
+     {
+      "item": "elixir_sp",
+      "quantite": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "veilleur_brume",
+   "title": "Le Veilleur de brume",
+   "family": "histoire",
+   "chapter": 6,
+   "giver": "conservateur",
+   "turn_in": "conservateur",
+   "requires": "porte_crypte",
+   "level_min": 16,
+   "zone": "Crypte de brume — salle du cœur",
+   "description": "Au fond de la Crypte, le Veilleur de brume garde le cœur qui fait monter la brume sur Aubelia. Le vaincre et rapporter le cœur de brume.",
+   "accept_text": "Le Veilleur de brume, au fond de la Crypte : il garde le cœur qui souffle la brume sur nos champs. Vaincs-le, rapporte-moi le cœur, et on décidera ensemble quoi en faire. Tu as commencé comme un voyageur sans voie — regarde-toi maintenant. Va, et reviens-nous.",
+   "complete_text": "Le cœur de brume... il bat encore, doucement, comme un cœur endormi. La brume sur les champs commence déjà à se lever, tu as vu ? Tu as sauvé Aubelia. Le musée gardera le cœur en vitrine — avec ton nom à côté, en grosses lettres.",
+   "objectives": [
+    {
+     "type": "kill",
+     "target": "veilleur",
+     "count": 1,
+     "label": "Vaincre le Veilleur de brume",
+     "drop_from": "",
+     "poi": "",
+     "consume": false
+    },
+    {
+     "type": "collect",
+     "target": "coeur_brume",
+     "count": 1,
+     "label": "Rapporter le cœur de brume",
+     "consume": false,
+     "drop_from": "veilleur",
+     "poi": ""
+    }
+   ],
+   "rewards": {
+    "xp": 600,
+    "gold": 300,
+    "unlock": "",
+    "items": [
+     {
+      "item": "potion_sante",
+      "quantite": 3
+     }
+    ]
+   }
+  },
+  {
+   "id": "epilogue_aubelia",
+   "title": "La brume se lève",
+   "family": "histoire",
+   "chapter": 6,
+   "giver": "conservateur",
+   "turn_in": "conservateur",
+   "requires": "veilleur_brume",
+   "level_min": 17,
+   "zone": "Ville d'Aubelia",
+   "description": "La brume se lève sur Aubelia. Faire le tour de ceux qui t'ont accompagné : l'aubergiste, le forgeron, puis le conservateur.",
+   "accept_text": "La brume se lève, les champs respirent, les bêtes redeviennent douces. Va faire ton tour : l'aubergiste veut te payer une soupe, le forgeron veut voir ton épée, et moi... je veux te montrer la nouvelle vitrine. C'est ton histoire, maintenant, qui est dans le musée.",
+   "complete_text": "Voilà. Ton nom dans le musée, ta voie choisie, ta ville sauvée. Mais Aubelia a encore des secrets — les répétables, les élites, les coins que le cartographe n'a pas dessinés. L'aventure continue, héros. À ton rythme.",
+   "objectives": [
+    {
+     "type": "talk",
+     "target": "aubergiste",
+     "count": 1,
+     "label": "Passer à l'auberge",
+     "drop_from": "",
+     "poi": "",
+     "consume": false
+    },
+    {
+     "type": "talk",
+     "target": "forgeron",
+     "count": 1,
+     "label": "Passer à la forge",
+     "drop_from": "",
+     "poi": "",
+     "consume": false
+    },
+    {
+     "type": "talk",
+     "target": "conservateur",
+     "count": 1,
+     "label": "Voir la nouvelle vitrine du musée",
+     "drop_from": "",
+     "poi": "",
+     "consume": false
+    }
+   ],
+   "rewards": {
+    "xp": 400,
+    "gold": 200,
+    "unlock": "",
+    "items": []
+   }
+  },
+  {
+   "id": "soupe_rumeurs",
+   "title": "La soupe et les rumeurs",
+   "family": "habitants",
+   "chapter": 0,
+   "giver": "aubergiste",
+   "turn_in": "aubergiste",
+   "requires": "arrivee",
+   "level_min": 2,
+   "zone": "Ville",
+   "description": "L'aubergiste veut les rumeurs fraîches : parle au voyageur et au tavernier, puis reviens lui raconter.",
+   "accept_text": "Bienvenue ! Ma soupe est sur le feu, mais il me manque l'ingrédient principal : les rumeurs. Va jaser avec le voyageur et le tavernier, et reviens me raconter ce qui se dit en ville. C'est comme ça qu'on tient une auberge, mon ami.",
+   "complete_text": "Ah, voilà des nouvelles fraîches ! Le voyageur dit que les routes sont pires ailleurs, le tavernier dit que tout va bien... la vérité est entre les deux, comme toujours. Tiens, un repas à emporter, pour la route.",
+   "objectives": [
+    {
+     "type": "talk",
+     "target": "voyageur",
+     "count": 1,
+     "label": "Jaser avec le voyageur",
+     "drop_from": "",
+     "poi": "",
+     "consume": false
+    },
+    {
+     "type": "talk",
+     "target": "tavernier",
+     "count": 1,
+     "label": "Jaser avec le tavernier",
+     "drop_from": "",
+     "poi": "",
+     "consume": false
+    }
+   ],
+   "rewards": {
+    "xp": 60,
+    "gold": 20,
+    "unlock": "",
+    "items": [
+     {
+      "item": "repas_auberge",
+      "quantite": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "inscriptions_biblio",
+   "title": "Les inscriptions de la bibliothécaire",
+   "family": "habitants",
+   "chapter": 0,
+   "giver": "bibliothecaire",
+   "turn_in": "bibliothecaire",
+   "requires": "arrivee",
+   "level_min": 4,
+   "zone": "Abords / forêt",
+   "description": "Rapporter 2 fragments de carte à la bibliothécaire : elle consigne les inscriptions runiques qu'on y trouve.",
+   "accept_text": "Chut... enfin, pas trop. Les fragments de carte que les élites laissent tomber portent des inscriptions runiques. Rapporte-m'en 2, je les consigne dans le grand registre. Les livres d'énigmes sont là pour être lus, mais les vraies énigmes sont dehors.",
+   "complete_text": "Deux fragments, et de belles inscriptions ! Je les consigne tout de suite. Tu sais, à force, on va finir par lire cette langue-là. Reviens quand tu en trouveras d'autres.",
+   "objectives": [
+    {
+     "type": "collect",
+     "target": "fragment_carte",
+     "count": 2,
+     "label": "Rapporter des fragments de carte",
+     "consume": false,
+     "drop_from": "",
+     "poi": ""
+    }
+   ],
+   "rewards": {
+    "xp": 90,
+    "gold": 30,
+    "unlock": "",
+    "items": []
+   }
+  },
+  {
+   "id": "carte_abords",
+   "title": "Dessiner les Abords",
+   "family": "habitants",
+   "chapter": 0,
+   "giver": "cartographe",
+   "turn_in": "cartographe",
+   "requires": "arrivee",
+   "level_min": 3,
+   "zone": "Abords",
+   "description": "Explorer la clairière du sud-est et le bois du nord-ouest des Abords pour le cartographe.",
+   "accept_text": "Chaque pas que tu fais dehors, je le dessine. Il me manque deux coins des Abords : la clairière du sud-est et le bois du nord-ouest. Va y mettre les pieds, et reviens me raconter — je m'occupe des lignes.",
+   "complete_text": "La clairière et le bois, dessinés ! Ma carte des Abords est complète. Un jour, on dessinera les falaises, tu vas voir.",
+   "objectives": [
+    {
+     "type": "explore",
+     "target": "abords_clairiere",
+     "count": 1,
+     "label": "Explorer la clairière des Abords",
+     "drop_from": "",
+     "poi": "",
+     "consume": false
+    },
+    {
+     "type": "explore",
+     "target": "abords_bois",
+     "count": 1,
+     "label": "Explorer le bois des Abords",
+     "drop_from": "",
+     "poi": "",
+     "consume": false
+    }
+   ],
+   "rewards": {
+    "xp": 80,
+    "gold": 30,
+    "unlock": "",
+    "items": []
+   }
+  },
+  {
+   "id": "jardin_habitante",
+   "title": "Les scarabées du jardin",
+   "family": "habitants",
+   "chapter": 0,
+   "giver": "habitante",
+   "turn_in": "habitante",
+   "requires": "arrivee",
+   "level_min": 3,
+   "zone": "Abords — champs",
+   "description": "Les scarabées ont tout mangé dans le jardin de l'habitante. En chasser 6 dans les champs.",
+   "accept_text": "Tu as vu les champs ? Les scarabées ont tout mangé, cette année... mon jardin aussi ! Chasse-m'en 6, veux-tu ? Au moins, ça fait du travail pour les jeunes héros comme toi.",
+   "complete_text": "6 scarabées de moins, mon jardin respire ! Tiens, pour ta peine. Il fait beau, les fleurs sont sorties, la fontaine chante — une belle journée, non ?",
+   "objectives": [
+    {
+     "type": "kill",
+     "target": "scarabee",
+     "count": 6,
+     "label": "Chasser des scarabées des champs",
+     "drop_from": "",
+     "poi": "",
+     "consume": false
+    }
+   ],
+   "rewards": {
+    "xp": 70,
+    "gold": 25,
+    "unlock": "",
+    "items": []
+   }
+  },
+  {
+   "id": "escorte_voyageur",
+   "title": "Escorter le voyageur",
+   "family": "habitants",
+   "chapter": 0,
+   "giver": "voyageur",
+   "turn_in": "voyageur",
+   "requires": "arrivee",
+   "level_min": 2,
+   "zone": "Ville — porte sud",
+   "description": "Le voyageur veut voir la porte sud et les champs, mais il a peur des slimes. Parle-lui, puis escorte-le jusqu'à la porte sud de la ville.",
+   "accept_text": "Je viens de l'autre côté de la rivière, et crois-moi, les routes sont pires qu'ici. J'aimerais voir vos champs par la porte sud, mais ces slimes... tu m'escortes ? Parle-moi quand t'es prêt, je te suis de près.",
+   "complete_text": "Les champs, la brume, les slimes au loin... magnifique, de loin ! Merci de m'avoir escorté, héros. La ville vaut le détour, et toi aussi.",
+   "objectives": [
+    {
+     "type": "talk",
+     "target": "voyageur",
+     "count": 1,
+     "label": "Dire au voyageur que tu es prêt",
+     "drop_from": "",
+     "poi": "",
+     "consume": false
+    },
+    {
+     "type": "escort",
+     "target": "voyageur",
+     "count": 1,
+     "poi": "ville_porte_sud",
+     "label": "Escorter le voyageur jusqu'à la porte sud",
+     "drop_from": "",
+     "consume": false
+    }
+   ],
+   "rewards": {
+    "xp": 70,
+    "gold": 30,
+    "unlock": "",
+    "items": []
+   }
+  },
+  {
+   "id": "fleurs_jardinier",
+   "title": "Le jardin du Savoir",
+   "family": "habitants",
+   "chapter": 0,
+   "giver": "jardinier",
+   "turn_in": "jardinier",
+   "requires": "arrivee",
+   "level_min": 2,
+   "zone": "Abords — champs",
+   "description": "Le jardinier a besoin de 3 sèves épaisses pour nourrir les fleurs du jardin du Savoir.",
+   "accept_text": "Les fleurs du jardin du Savoir, c'est moi. Elles ont soif de sève épaisse, celles-là — les slimes en laissent tomber. Rapporte-m'en 3, et je te montre comment on leur parle, le matin, doucement.",
+   "complete_text": "De la belle sève, merci ! Les fleurs vont se redresser tout de suite. Faut leur parler doucement, le matin, elles écoutent mieux.",
+   "objectives": [
+    {
+     "type": "collect",
+     "target": "seve",
+     "count": 3,
+     "label": "Rapporter de la sève épaisse",
+     "consume": true,
+     "drop_from": "slime",
+     "poi": ""
+    }
+   ],
+   "rewards": {
+    "xp": 60,
+    "gold": 20,
+    "unlock": "",
+    "items": []
+   }
+  },
+  {
+   "id": "planches_charpentier",
+   "title": "Les outils de la scierie",
+   "family": "habitants",
+   "chapter": 0,
+   "giver": "charpentier",
+   "turn_in": "charpentier",
+   "requires": "bois_gobelins",
+   "level_min": 5,
+   "zone": "Abords — bois",
+   "description": "Les gobelins ont aussi volé des outils à la scierie. En récupérer 2 dans le bois des Abords.",
+   "accept_text": "La scierie, c'est mon royaume — mais les gobelins m'ont volé des outils, à moi aussi ! Récupère-m'en 2 dans le bois, et je te fais un prix sur les planches. Du bon bois, une bonne scie, et la ville tient debout.",
+   "complete_text": "Mes outils ! Le marchand n'était pas le seul, hein ? Merci, héros. L'après-midi, la scie ne s'arrête pas — grâce à toi.",
+   "objectives": [
+    {
+     "type": "collect",
+     "target": "outil",
+     "count": 2,
+     "label": "Récupérer des outils de scierie",
+     "consume": true,
+     "drop_from": "gobelin",
+     "poi": ""
+    }
+   ],
+   "rewards": {
+    "xp": 80,
+    "gold": 35,
+    "unlock": "",
+    "items": []
+   }
+  },
+  {
+   "id": "chope_histoires",
+   "title": "Une chope, une histoire",
+   "family": "habitants",
+   "chapter": 0,
+   "giver": "tavernier",
+   "turn_in": "tavernier",
+   "requires": "arrivee",
+   "level_min": 2,
+   "zone": "Ville",
+   "description": "Le tavernier collectionne les histoires : parle à l'habitante et au voyageur, puis reviens les lui raconter à la Chope Dorée.",
+   "accept_text": "La Chope Dorée, c'est ici que la ville se retrouve. Une chope, une histoire, et la journée passe toute seule. Va écouter l'habitante et le voyageur, et reviens me raconter — la première chope est pour les histoires que tu rapportes.",
+   "complete_text": "Ha ! L'habitante et ses scarabées, le voyageur et ses routes... tu rapportes de la bonne matière, toi. Tiens, un repas de taverne, sur la maison.",
+   "objectives": [
+    {
+     "type": "talk",
+     "target": "habitante",
+     "count": 1,
+     "label": "Écouter l'habitante",
+     "drop_from": "",
+     "poi": "",
+     "consume": false
+    },
+    {
+     "type": "talk",
+     "target": "voyageur",
+     "count": 1,
+     "label": "Écouter le voyageur",
+     "drop_from": "",
+     "poi": "",
+     "consume": false
+    }
+   ],
+   "rewards": {
+    "xp": 60,
+    "gold": 20,
+    "unlock": "",
+    "items": [
+     {
+      "item": "repas_auberge",
+      "quantite": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "pain_boulangere",
+   "title": "Le levain de la boulangère",
+   "family": "habitants",
+   "chapter": 0,
+   "giver": "boulangere",
+   "turn_in": "boulangere",
+   "requires": "arrivee",
+   "level_min": 2,
+   "zone": "Abords — champs",
+   "description": "La boulangère fait lever son pain à la sève de slime. Lui rapporter 2 sèves épaisses.",
+   "accept_text": "Le pain chaud, c'est moi. Mon secret ? Un peu de sève de slime dans le levain, ça lève comme rien d'autre. Rapporte-m'en 2, et je te garde une miche encore tiède. Le four est allumé avant le soleil, tu sais.",
+   "complete_text": "De la sève fraîche ! Mon pain va lever jusqu'au plafond. Tiens, un repas à emporter — enfin, du pain, mais c'est presque un repas.",
+   "objectives": [
+    {
+     "type": "collect",
+     "target": "seve",
+     "count": 2,
+     "label": "Rapporter de la sève pour le levain",
+     "consume": true,
+     "drop_from": "slime",
+     "poi": ""
+    }
+   ],
+   "rewards": {
+    "xp": 50,
+    "gold": 20,
+    "unlock": "",
+    "items": [
+     {
+      "item": "repas_auberge",
+      "quantite": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "lames_armurier",
+   "title": "Polir les lames",
+   "family": "habitants",
+   "chapter": 0,
+   "giver": "armurier",
+   "turn_in": "armurier",
+   "requires": "arrivee",
+   "level_min": 4,
+   "zone": "Abords — champs",
+   "description": "L'armurier polit ses lames à la poudre de carapace. Lui rapporter 3 carapaces de scarabée.",
+   "accept_text": "Des lames qui coupent, des boucliers qui tiennent. Le forgeron frappe, moi je finis — et je polis à la poudre de carapace de scarabée. Rapporte-m'en 3, et tes lames brilleront comme des miroirs.",
+   "complete_text": "3 belles carapaces ! Une belle lame, ça se polit comme un miroir, et grâce à toi, les miennes vont briller. Reviens me voir quand ton épée aura besoin d'amour.",
+   "objectives": [
+    {
+     "type": "collect",
+     "target": "carapace",
+     "count": 3,
+     "label": "Rapporter des carapaces de scarabée",
+     "consume": true,
+     "drop_from": "scarabee",
+     "poi": ""
+    }
+   ],
+   "rewards": {
+    "xp": 90,
+    "gold": 35,
+    "unlock": "",
+    "items": []
+   }
+  },
+  {
+   "id": "herbes_herboriste",
+   "title": "Les herbes de la clairière",
+   "family": "habitants",
+   "chapter": 0,
+   "giver": "herboriste",
+   "turn_in": "herboriste",
+   "requires": "arrivee",
+   "level_min": 5,
+   "zone": "Abords — clairière",
+   "description": "Cueillir 3 herbes de brume près de la clairière des Abords pour l'herboriste. Elles soignent — et se vendent bien.",
+   "accept_text": "Les herbes médicinales, là, sous les champs... faut les cueillir au bon moment. Près de la clairière, il pousse de l'herbe de brume : cueille-m'en 3. Ça soigne, ça se vend, et ça sent la pluie. Attention aux vieux slimes, par contre.",
+   "complete_text": "3 belles herbes de brume, cueillies au bon moment ! Tiens, je t'en laisse une — mâche-la quand ça va mal, ça remet d'aplomb.",
+   "objectives": [
+    {
+     "type": "collect",
+     "target": "herbe_brume",
+     "count": 3,
+     "label": "Cueillir des herbes de brume",
+     "consume": true,
+     "drop_from": "",
+     "poi": ""
+    }
+   ],
+   "rewards": {
+    "xp": 100,
+    "gold": 40,
+    "unlock": "",
+    "items": [
+     {
+      "item": "herbe_brume",
+      "quantite": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "stock_marchand",
+   "title": "Le stock du marchand",
+   "family": "habitants",
+   "chapter": 0,
+   "giver": "marchand",
+   "turn_in": "marchand",
+   "requires": "bois_gobelins",
+   "level_min": 6,
+   "zone": "Abords / forêt",
+   "description": "Le marchand a besoin de 4 cuirs pour son étal (gobelins, loups, loutres). Il paie comptant, et il achète aussi tes surplus.",
+   "accept_text": "J'achète, je vends, je perds mes outils dans le bois... là, il me faut du cuir pour mon étal : 4 pièces, gobelin ou loup, je suis pas difficile. Et rappelle-toi : j'achète tes surplus de matériaux, et je vends potions et repas. L'or, ça doit circuler !",
+   "complete_text": "4 beaux cuirs ! Mon étal va avoir de l'allure. Reviens me voir pour tes potions — et vends-moi tes surplus, je paie comptant.",
+   "objectives": [
+    {
+     "type": "collect",
+     "target": "cuir",
+     "count": 4,
+     "label": "Rapporter du cuir au marchand",
+     "consume": true,
+     "drop_from": "",
+     "poi": ""
+    }
+   ],
+   "rewards": {
+    "xp": 100,
+    "gold": 50,
+    "unlock": "",
+    "items": []
+   }
+  },
+  {
+   "id": "rep_chasse_slimes",
+   "title": "Chasse aux slimes (répétable)",
+   "family": "repetable",
+   "chapter": 0,
+   "giver": "forgeron",
+   "turn_in": "forgeron",
+   "requires": "premiers_slimes",
+   "level_min": 2,
+   "zone": "Abords — champs",
+   "description": "Les slimes reviennent toujours. En tuer 10 pour le forgeron. Répétable.",
+   "accept_text": "Les slimes reviennent toujours, c'est comme les mauvaises herbes. Tue-m'en 10, je te paie à chaque fois. La sève, garde-la ou vends-la au marchand.",
+   "complete_text": "10 slimes de moins ! Reviens quand tu veux, il y en aura d'autres. C'est ça, la vie aux Abords.",
+   "objectives": [
+    {
+     "type": "kill",
+     "target": "slime",
+     "count": 10,
+     "label": "Tuer des slimes de sève",
+     "drop_from": "",
+     "poi": "",
+     "consume": false
+    }
+   ],
+   "rewards": {
+    "xp": 60,
+    "gold": 30,
+    "unlock": "",
+    "items": []
+   },
+   "repeatable": true
+  },
+  {
+   "id": "rep_chasse_loups",
+   "title": "Chasse aux loups (répétable)",
+   "family": "repetable",
+   "chapter": 0,
+   "giver": "forgeron",
+   "turn_in": "forgeron",
+   "requires": "foret_loups",
+   "level_min": 9,
+   "zone": "Forêt et rivière",
+   "description": "Les loups des berges rôdent toujours. En chasser 8. Répétable.",
+   "accept_text": "Les loups des berges rôdent toujours près de la rivière. Chasse-m'en 8, je prends les fourrures. Meute ou pas, tu sais comment t'y prendre, maintenant.",
+   "complete_text": "8 loups, propres ! Les berges sont tranquilles... jusqu'à la prochaine meute. Reviens quand tu veux.",
+   "objectives": [
+    {
+     "type": "kill",
+     "target": "loup",
+     "count": 8,
+     "label": "Chasser des loups des berges",
+     "drop_from": "",
+     "poi": "",
+     "consume": false
+    }
+   ],
+   "rewards": {
+    "xp": 160,
+    "gold": 70,
+    "unlock": "",
+    "items": []
+   },
+   "repeatable": true
+  },
+  {
+   "id": "rep_minerai",
+   "title": "Fer pour la forge (répétable)",
+   "family": "repetable",
+   "chapter": 0,
+   "giver": "forgeron",
+   "turn_in": "forgeron",
+   "requires": "profondeurs",
+   "level_min": 8,
+   "zone": "Mines",
+   "description": "Rapporter 5 minerais de fer des Mines. Répétable.",
+   "accept_text": "La forge a toujours faim de fer. Descends aux Mines, rapporte-moi 5 minerais, je te paie comptant. Les rats, c'est en prime.",
+   "complete_text": "Du beau fer, comme toujours ! La forge te remercie. Reviens quand les galeries te manqueront.",
+   "objectives": [
+    {
+     "type": "collect",
+     "target": "minerai_fer",
+     "count": 5,
+     "label": "Rapporter du minerai de fer",
+     "consume": true,
+     "drop_from": "",
+     "poi": ""
+    }
+   ],
+   "rewards": {
+    "xp": 140,
+    "gold": 80,
+    "unlock": "",
+    "items": []
+   },
+   "repeatable": true
+  },
+  {
+   "id": "rep_curiosites",
+   "title": "Curiosités pour le musée (répétable)",
+   "family": "repetable",
+   "chapter": 0,
+   "giver": "conservateur",
+   "turn_in": "conservateur",
+   "requires": "slimes_cachent",
+   "level_min": 3,
+   "zone": "Partout",
+   "description": "Rapporter 3 curiosités au musée. Répétable — ou dépose-les directement au musée pour l'expérience.",
+   "accept_text": "Le musée ne se remplit pas tout seul, tu sais. Rapporte-moi 3 curiosités, je te paie pour chacune. Ou dépose-les directement dans les vitrines : chaque pièce rapporte de l'expérience.",
+   "complete_text": "3 curiosités de plus dans la collection ! C'est comme ça qu'on construit un musée : une pièce à la fois. Reviens quand tu en trouveras d'autres.",
+   "objectives": [
+    {
+     "type": "collect",
+     "target": "curiosite",
+     "count": 3,
+     "label": "Rapporter des curiosités",
+     "consume": true,
+     "drop_from": "",
+     "poi": ""
+    }
+   ],
+   "rewards": {
+    "xp": 70,
+    "gold": 40,
+    "unlock": "",
+    "items": []
+   },
+   "repeatable": true
+  },
+  {
+   "id": "rep_herbes",
+   "title": "Herbes de brume (répétable)",
+   "family": "repetable",
+   "chapter": 0,
+   "giver": "herboriste",
+   "turn_in": "herboriste",
+   "requires": "herbes_herboriste",
+   "level_min": 6,
+   "zone": "Abords — clairière",
+   "description": "Cueillir 4 herbes de brume près de la clairière. Répétable.",
+   "accept_text": "L'herbe de brume repousse vite près de la clairière. Cueille-m'en 4, je te paie à chaque fois. Au bon moment, hein — quand elle sent la pluie.",
+   "complete_text": "Belle cueillette ! Mes réserves sont pleines... jusqu'à demain. Reviens quand tu passeras par la clairière.",
+   "objectives": [
+    {
+     "type": "collect",
+     "target": "herbe_brume",
+     "count": 4,
+     "label": "Cueillir des herbes de brume",
+     "consume": true,
+     "drop_from": "",
+     "poi": ""
+    }
+   ],
+   "rewards": {
+    "xp": 90,
+    "gold": 50,
+    "unlock": "",
+    "items": []
+   },
+   "repeatable": true
+  },
+  {
+   "id": "rep_cuir",
+   "title": "Cuir pour l'étal (répétable)",
+   "family": "repetable",
+   "chapter": 0,
+   "giver": "marchand",
+   "turn_in": "marchand",
+   "requires": "stock_marchand",
+   "level_min": 7,
+   "zone": "Abords / forêt",
+   "description": "Rapporter 5 cuirs au marchand. Répétable.",
+   "accept_text": "Mon étal a toujours besoin de cuir : 5 pièces, je paie comptant. Gobelins, loups, loutres — je suis pas difficile, moi.",
+   "complete_text": "5 beaux cuirs ! L'or circule, les affaires roulent. Reviens quand tu auras d'autres surplus.",
+   "objectives": [
+    {
+     "type": "collect",
+     "target": "cuir",
+     "count": 5,
+     "label": "Rapporter du cuir",
+     "consume": true,
+     "drop_from": "",
+     "poi": ""
+    }
+   ],
+   "rewards": {
+    "xp": 110,
+    "gold": 70,
+    "unlock": "",
+    "items": []
+   },
+   "repeatable": true
+  },
+  {
+   "id": "rep_cristaux",
+   "title": "Éclats pour le musée (répétable)",
+   "family": "repetable",
+   "chapter": 0,
+   "giver": "conservateur",
+   "turn_in": "conservateur",
+   "requires": "cristaux_profonds",
+   "level_min": 12,
+   "zone": "Mines — étages 8 et 9 / Crypte",
+   "description": "Rapporter 3 éclats de cristal. Répétable.",
+   "accept_text": "Les éclats de cristal chantent dans les vitrines, les visiteurs adorent. Rapporte-m'en 3 des profondeurs, je te paie bien. Le Gardien ne t'en voudra pas, il dort, maintenant.",
+   "complete_text": "3 éclats qui chantent ! Le musée n'a jamais été aussi beau. Reviens quand les profondeurs t'appelleront.",
+   "objectives": [
+    {
+     "type": "collect",
+     "target": "eclat_cristal",
+     "count": 3,
+     "label": "Rapporter des éclats de cristal",
+     "consume": true,
+     "drop_from": "",
+     "poi": ""
+    }
+   ],
+   "rewards": {
+    "xp": 200,
+    "gold": 120,
+    "unlock": "",
+    "items": []
+   },
+   "repeatable": true
+  },
+  {
+   "id": "contrat_broyeur",
+   "title": "Contrat : le Vieux Broyeur",
+   "family": "contrat",
+   "chapter": 0,
+   "giver": "forgeron",
+   "turn_in": "forgeron",
+   "requires": "epilogue_aubelia",
+   "level_min": 17,
+   "zone": "Abords — bois du nord-ouest",
+   "description": "Contrat post-histoire : vaincre à nouveau le Vieux Broyeur (anneau de rocs : reste au centre). Répétable.",
+   "accept_text": "Le Broyeur s'est réveillé dans le bois, et les bûcherons n'osent plus y aller. Tu connais son anneau de rocs : reste au centre, frappe entre ses écrasements. Je te paie en minerai et en or.",
+   "complete_text": "Le bois respire à nouveau. Voilà ton minerai — de quoi accorder ta lame autrement, si le cœur t'en dit.",
+   "objectives": [
+    {
+     "type": "kill",
+     "target": "geant",
+     "count": 1,
+     "label": "Vaincre le Vieux Broyeur",
+     "drop_from": "",
+     "poi": "",
+     "consume": false
+    }
+   ],
+   "rewards": {
+    "xp": 500,
+    "gold": 180,
+    "unlock": "",
+    "items": [
+     {
+      "item": "minerai_fer",
+      "quantite": 2
+     }
+    ]
+   },
+   "repeatable": true,
+   "contract": true
+  },
+  {
+   "id": "contrat_gardien",
+   "title": "Contrat : le Gardien des profondeurs",
+   "family": "contrat",
+   "chapter": 0,
+   "giver": "conservateur",
+   "turn_in": "conservateur",
+   "requires": "epilogue_aubelia",
+   "level_min": 17,
+   "zone": "Mines — étage 10",
+   "description": "Contrat post-histoire : redescendre affronter le Gardien (allume les deux braseros pour l'affaiblir). Répétable, difficulté Éprouvé possible au panneau.",
+   "accept_text": "Le Gardien s'est reformé au fond des Mines — la pierre se souvient. Redescends, allume les deux braseros, et rapporte-moi des éclats de sa salle. L'ascenseur du palier 5 te fera gagner du temps.",
+   "complete_text": "La salle du Gardien chante à nouveau, mais doucement, cette fois. Merci, héros des profondeurs.",
+   "objectives": [
+    {
+     "type": "kill",
+     "target": "gardien",
+     "count": 1,
+     "label": "Vaincre le Gardien des profondeurs",
+     "drop_from": "",
+     "poi": "",
+     "consume": false
+    }
+   ],
+   "rewards": {
+    "xp": 600,
+    "gold": 220,
+    "unlock": "",
+    "items": [
+     {
+      "item": "eclat_cristal",
+      "quantite": 2
+     }
+    ]
+   },
+   "repeatable": true,
+   "contract": true
+  },
+  {
+   "id": "contrat_veilleur",
+   "title": "Contrat : le Veilleur de brume",
+   "family": "contrat",
+   "chapter": 0,
+   "giver": "conservateur",
+   "turn_in": "conservateur",
+   "requires": "epilogue_aubelia",
+   "level_min": 18,
+   "zone": "Crypte de brume — salle du cœur",
+   "description": "Contrat post-histoire : affronter le Veilleur revenu (anneau de brume : le centre, collé à lui, est sûr). Répétable.",
+   "accept_text": "La voix chante encore, au fond de la Crypte. Le Veilleur s'est relevé. Son anneau de brume laisse le centre sûr, collé à lui — ou fuis loin. Les piliers brisés marquent le bord de la couronne.",
+   "complete_text": "Le silence, enfin. Le cœur de brume bat au rythme de la ville, maintenant.",
+   "objectives": [
+    {
+     "type": "kill",
+     "target": "veilleur",
+     "count": 1,
+     "label": "Vaincre le Veilleur de brume",
+     "drop_from": "",
+     "poi": "",
+     "consume": false
+    }
+   ],
+   "rewards": {
+    "xp": 700,
+    "gold": 260,
+    "unlock": "",
+    "items": [
+     {
+      "item": "eclat_cristal",
+      "quantite": 3
+     },
+     {
+      "item": "potion_sante",
+      "quantite": 2
+     }
+    ]
+   },
+   "repeatable": true,
+   "contract": true
+  },
+  {
+   "id": "contrat_araignee",
+   "title": "Contrat : l'Araignée-mère",
+   "family": "contrat",
+   "chapter": 0,
+   "giver": "cartographe",
+   "turn_in": "cartographe",
+   "requires": "epilogue_aubelia",
+   "level_min": 17,
+   "zone": "Falaises — sommet",
+   "description": "Contrat post-histoire : chasser l'Araignée-mère revenue au sommet (elle appelle ses petites à 66 % et 33 %). Répétable.",
+   "accept_text": "Une nouvelle mère a tissé au sommet des Falaises, et mes relevés sont bloqués. Attention à ses petites : elle les appelle quand elle faiblit. Rapporte-moi la paix du sommet.",
+   "complete_text": "Le sommet est libre, mes cartes respirent. Tiens, des herbes de brume pour la route.",
+   "objectives": [
+    {
+     "type": "kill",
+     "target": "araignee_mere",
+     "count": 1,
+     "label": "Vaincre l'Araignée-mère",
+     "drop_from": "",
+     "poi": "",
+     "consume": false
+    }
+   ],
+   "rewards": {
+    "xp": 550,
+    "gold": 200,
+    "unlock": "",
+    "items": [
+     {
+      "item": "herbe_brume",
+      "quantite": 3
+     }
+    ]
+   },
+   "repeatable": true,
+   "contract": true
+  },
+  {
+   "id": "contrat_crypte",
+   "title": "Contrat : nettoyage de la Crypte",
+   "family": "contrat",
+   "chapter": 0,
+   "giver": "cartographe",
+   "turn_in": "cartographe",
+   "requires": "epilogue_aubelia",
+   "level_min": 17,
+   "zone": "Crypte de brume",
+   "description": "Contrat post-histoire : disperser 6 slimes de cristal dans la Crypte (packs aux coins, arène du Veilleur dégagée). Répétable.",
+   "accept_text": "Les slimes de cristal recolonisent la Crypte, par petits packs aux coins. Disperse-les, six suffiront à rouvrir le passage. L'arène du fond, elle, reste au Veilleur.",
+   "complete_text": "La Crypte est praticable à nouveau. Beau travail, et sans te perdre dans la brume.",
+   "objectives": [
+    {
+     "type": "kill",
+     "target": "slime_cristal",
+     "count": 6,
+     "label": "Disperser des slimes de cristal",
+     "drop_from": "",
+     "poi": "",
+     "consume": false
+    }
+   ],
+   "rewards": {
+    "xp": 450,
+    "gold": 160,
+    "unlock": "",
+    "items": [
+     {
+      "item": "potion_sante",
+      "quantite": 1
+     }
+    ]
+   },
+   "repeatable": true,
+   "contract": true
+  },
+  {
+   "id": "contrat_profondeurs",
+   "title": "Contrat : matériaux des profondeurs",
+   "family": "contrat",
+   "chapter": 0,
+   "giver": "forgeron",
+   "turn_in": "forgeron",
+   "requires": "epilogue_aubelia",
+   "level_min": 17,
+   "zone": "Mines — étages 4, 8 et 9",
+   "description": "Contrat post-histoire : rapporter 3 minerais de fer et 3 éclats de cristal, la matière des accordages de forge. Répétable.",
+   "accept_text": "Pour accorder les lames — braise, rosée, brume ou pierre — il me faut la matière des profondeurs : minerai des veines, éclats des galeries de cristal. Rapporte-m'en, je te paie le prix fort.",
+   "complete_text": "Belle matière ! Avec ça, je peux accorder ta lame comme tu veux, et la réaccorder quand tu changes d'idée.",
+   "objectives": [
+    {
+     "type": "collect",
+     "target": "minerai_fer",
+     "count": 3,
+     "label": "Rapporter du minerai de fer",
+     "consume": true,
+     "drop_from": "",
+     "poi": ""
+    },
+    {
+     "type": "collect",
+     "target": "eclat_cristal",
+     "count": 3,
+     "label": "Rapporter des éclats de cristal",
+     "consume": true,
+     "drop_from": "",
+     "poi": ""
+    }
+   ],
+   "rewards": {
+    "xp": 450,
+    "gold": 180,
+    "unlock": "",
+    "items": []
+   },
+   "repeatable": true,
+   "contract": true
+  },
+  {
+   "id": "debloc_caracteristiques",
+   "title": "Connais tes forces",
+   "family": "deblocage",
+   "chapter": 7,
+   "giver": "aubergiste",
+   "turn_in": "aubergiste",
+   "requires": "arrivee",
+   "level_min": 2,
+   "zone": "Ville — auberge",
+   "description": "Courte quête de déblocage (niveau 2) : l'aubergiste te montre comment répartir tes points de caractéristiques (Force, Dextérité, Endurance, Intelligence). Débloque : les caractéristiques.",
+   "accept_text": "Tu as l'air de quelqu'un qui va se faire taper dessus souvent, toi. Avant ça, apprends à connaître tes forces : va jaser avec l'habitante, elle entraîne tout le monde ici. Après, tu pourras répartir tes points comme tu veux — et les refaire gratuitement, t'inquiète.",
+   "complete_text": "Voilà ! Ouvre ton personnage (C) : chaque niveau te donne 2 points à répartir. Force pour frapper, Dextérité pour critiquer, Endurance pour encaisser, Intelligence pour tes sorts.",
+   "objectives": [
+    {
+     "type": "talk",
+     "target": "habitante",
+     "count": 1,
+     "label": "Parler à l'habitante",
+     "drop_from": "",
+     "poi": "",
+     "consume": false
+    }
+   ],
+   "rewards": {
+    "xp": 40,
+    "gold": 10,
+    "unlock": "caracteristiques",
+    "items": []
+   }
+  },
+  {
+   "id": "debloc_forge",
+   "title": "Premiers coups de marteau",
+   "family": "deblocage",
+   "chapter": 7,
+   "giver": "forgeron",
+   "turn_in": "forgeron",
+   "requires": "premiers_slimes",
+   "level_min": 3,
+   "zone": "Ville — forge",
+   "description": "Courte quête de déblocage (niveau 3) : apporte 2 carapaces de scarabée au forgeron, il t'ouvre sa forge. Débloque : la forge (paliers d'arme et fabrication).",
+   "accept_text": "Ma forge, c'est pas un jouet pour débutants. Rapporte-moi 2 carapaces de scarabée des champs, prouve-moi que tu sais te débrouiller, et je t'apprends à monter ton épée en palier et à fabriquer des pièces.",
+   "complete_text": "Parfait, l'enclume est à toi. Paliers d'arme, fabrication de pièces : tout se fait ici, contre matériaux et or. Reviens quand tes poches sont pleines.",
+   "objectives": [
+    {
+     "type": "collect",
+     "target": "carapace",
+     "count": 2,
+     "label": "Rapporter des carapaces de scarabée",
+     "drop_from": "",
+     "poi": "",
+     "consume": false
+    }
+   ],
+   "rewards": {
+    "xp": 60,
+    "gold": 20,
+    "unlock": "forge",
+    "items": []
+   }
+  },
+  {
+   "id": "debloc_ameliorations",
+   "title": "La lueur des pièces",
+   "family": "deblocage",
+   "chapter": 7,
+   "giver": "forgeron",
+   "turn_in": "forgeron",
+   "requires": "choix_voie",
+   "level_min": 6,
+   "zone": "Ville — forge",
+   "description": "Quête de déblocage (niveau 6) : apporte 3 cuirs de gobelin, le forgeron t'enseigne les améliorations jusqu'à +10, lueur grandissante à chaque +1. Débloque : les améliorations +10.",
+   "accept_text": "T'as ta classe, maintenant on parle sérieux : améliorer chaque pièce jusqu'à +10, comme les grands. Ça prend du cuir pour les sangles et les gaines — 3 cuirs de gobelin, et je te montre. Un échec casse jamais rien, promis.",
+   "complete_text": "C'est fait ! Chaque pièce peut monter jusqu'à +10 : stats en plus et une lueur qui grandit lentement à chaque +1. Le matériau dépend du niveau de la pièce — plus elle est haute, plus il faut farmer loin.",
+   "objectives": [
+    {
+     "type": "collect",
+     "target": "cuir",
+     "count": 3,
+     "label": "Rapporter des cuirs de gobelin",
+     "drop_from": "",
+     "poi": "",
+     "consume": false
+    }
+   ],
+   "rewards": {
+    "xp": 100,
+    "gold": 40,
+    "unlock": "ameliorations",
+    "items": []
+   }
+  },
+  {
+   "id": "debloc_accordage",
+   "title": "Accorder les éléments",
+   "family": "deblocage",
+   "chapter": 7,
+   "giver": "forgeron",
+   "turn_in": "forgeron",
+   "requires": "debloc_ameliorations",
+   "level_min": 8,
+   "zone": "Ville — forge",
+   "description": "Quête de déblocage (niveau 8) : apporte 3 herbes de brume, le forgeron t'enseigne les accordages élémentaires (braise, rosée, brume, pierre). Débloque : les accordages — la clé des obstacles élémentaires du monde.",
+   "accept_text": "Une lame, ça peut porter un élément : braise, rosée, brume ou pierre. Ça change tes dégâts selon les monstres… et ça ouvre des passages dans le monde : geler une rivière, brûler des ronces, déplacer un rocher. Rapporte 3 herbes de brume et je t'accorde ça.",
+   "complete_text": "Voilà, ta lame peut maintenant porter l'élément de ton choix, changeable ici quand tu veux. Pense à l'accorder avant d'explorer : le monde a des portes que seul le bon élément ouvre.",
+   "objectives": [
+    {
+     "type": "collect",
+     "target": "herbe_brume",
+     "count": 3,
+     "label": "Rapporter des herbes de brume",
+     "drop_from": "",
+     "poi": "",
+     "consume": false
+    }
+   ],
+   "rewards": {
+    "xp": 160,
+    "gold": 60,
+    "unlock": "accordage",
+    "items": []
+   }
+  },
+  {
+   "id": "debloc_eprouve",
+   "title": "Donjons éprouvés",
+   "family": "deblocage",
+   "chapter": 7,
+   "giver": "conservateur",
+   "turn_in": "conservateur",
+   "requires": "epilogue_aubelia",
+   "level_min": 17,
+   "zone": "Crypte de brume",
+   "description": "Quête de déblocage (niveau 17) : nettoie 5 slimes de cristal dans la Crypte pour prouver que tu tiens le mode Éprouvé. Débloque : la difficulté Éprouvé des donjons.",
+   "accept_text": "L'histoire est finie, mais les donjons, eux, peuvent encore te surprendre. Nettoie-moi 5 slimes de cristal dans la Crypte, et je t'ouvre le mode Éprouvé : monstres plus coriaces, XP et butin bonifiés.",
+   "complete_text": "Impressionnant. Le panneau de quêtes peut maintenant basculer les donjons en mode Éprouvé. Bonne chance là-dedans.",
+   "objectives": [
+    {
+     "type": "kill",
+     "target": "slime_cristal",
+     "count": 5,
+     "label": "Tuer des slimes de cristal (Crypte)",
+     "drop_from": "",
+     "poi": "",
+     "consume": false
+    }
+   ],
+   "rewards": {
+    "xp": 400,
+    "gold": 150,
+    "unlock": "eprouve",
+    "items": []
+   }
+  },
+  {
+   "id": "debloc_specialisation",
+   "title": "La voie du spécialiste",
+   "family": "deblocage",
+   "chapter": 7,
+   "giver": "conservateur",
+   "turn_in": "conservateur",
+   "requires": "epilogue_aubelia",
+   "level_min": 30,
+   "zone": "Falaises et Crypte",
+   "description": "Longue quête de déblocage (niveau 30) : rapporte 3 cristaux royaux des profondeurs. Débloque : la spécialisation (+2 points de compétence, dégâts bonifiés).",
+   "accept_text": "Niveau 30… rares sont ceux qui se rendent là. Pour te spécialiser pour vrai, il me faut 3 cristaux royaux — boss des Mines, Veilleur, les profondeurs en gardent. C'est long, c'est dur, c'est le but.",
+   "complete_text": "Cristaux royaux, rien de moins. Ta spécialisation est ouverte : points de compétence bonus et une frappe plus lourde. Tu n'es plus un aventurier, tu es une référence.",
+   "objectives": [
+    {
+     "type": "collect",
+     "target": "cristal_royal",
+     "count": 3,
+     "label": "Rapporter des cristaux royaux",
+     "drop_from": "",
+     "poi": "",
+     "consume": false
+    }
+   ],
+   "rewards": {
+    "xp": 1200,
+    "gold": 500,
+    "unlock": "specialisation",
+    "items": []
+   }
+  },
+  {
+   "id": "debloc_eveil",
+   "title": "L'éveil",
+   "family": "deblocage",
+   "chapter": 7,
+   "giver": "conservateur",
+   "turn_in": "conservateur",
+   "requires": "debloc_specialisation",
+   "level_min": 50,
+   "zone": "Mines profondes et boss majeurs",
+   "description": "Très longue quête de déblocage (niveau 50) : rapporte un cœur d'étoile et un cœur de montagne. Débloque : l'éveil (+3 points de compétence, dégâts bonifiés).",
+   "accept_text": "Un cœur d'étoile des boss majeurs, un cœur de montagne des Mines les plus profondes. Deux légendes dans tes poches, et je t'ouvre l'éveil — le dernier palier. Prends ton temps, des mois s'il le faut.",
+   "complete_text": "L'éveil. Peu de héros d'Aubelia ont vu ça. Points bonus, frappe légendaire : le monde élémentaire entier est ton terrain de jeu maintenant.",
+   "objectives": [
+    {
+     "type": "collect",
+     "target": "coeur_etoile",
+     "count": 1,
+     "label": "Rapporter un cœur d'étoile",
+     "drop_from": "",
+     "poi": "",
+     "consume": false
+    },
+    {
+     "type": "collect",
+     "target": "coeur_montagne",
+     "count": 1,
+     "label": "Rapporter un cœur de montagne",
+     "drop_from": "",
+     "poi": "",
+     "consume": false
+    }
+   ],
+   "rewards": {
+    "xp": 3000,
+    "gold": 1500,
+    "unlock": "eveil",
+    "items": []
+   }
+  }
+ ],
+ "trameUnityExistante": {
+  "fichier": "Assets/Aubelia/Quetes/Resources/Quetes/quetes.json",
+  "arc": "La première minute volée",
+  "regles": [
+   "Dialogue : 2 lignes à l'ouverture, 1 ligne à la fin, jamais plus de 110 caractères par ligne.",
+   "Objectif direct : combat, objet à trouver sur place, ou personnage en danger. Aucun aller-retour, aucune livraison.",
+   "Chaîne en avant seulement : chaque quête commence là où la précédente finit.",
+   "Zéro grind forcé : l'XP de la quête suffit à atteindre le niveau de la suivante."
+  ],
+  "quetes": [
+   {
+    "id": "q01_ombre_partie",
+    "titre": "Ton ombre est partie sans toi",
+    "niveau": 1,
+    "deblocage": "Aucun",
+    "lieuDepart": "Auberge",
+    "lieuFin": "Fontaine"
+   },
+   {
+    "id": "q02_objets_deplaces",
+    "titre": "Midi, et tout est à l'envers",
+    "niveau": 2,
+    "deblocage": "Caracteristiques",
+    "lieuDepart": "Fontaine",
+    "lieuFin": "Marché"
+   },
+   {
+    "id": "q03_forgeron_gele",
+    "titre": "Le forgeron gelé",
+    "niveau": 3,
+    "deblocage": "Forge",
+    "lieuDepart": "Marché",
+    "lieuFin": "Forge"
+   },
+   {
+    "id": "q04_pas_sans_pieds",
+    "titre": "Des pas sans pieds",
+    "niveau": 4,
+    "deblocage": "Aucun",
+    "lieuDepart": "Forge",
+    "lieuFin": "Abords sud"
+   },
+   {
+    "id": "q05_quatre_maitres",
+    "titre": "Quatre maîtres, une minute",
+    "niveau": 5,
+    "deblocage": "Classe",
+    "lieuDepart": "Abords sud",
+    "lieuFin": "Camp des maîtres"
+   },
+   {
+    "id": "q06_fer_qui_chante",
+    "titre": "Le marteau qui compte",
+    "niveau": 6,
+    "deblocage": "ForgePlus10",
+    "lieuDepart": "Camp des maîtres",
+    "lieuFin": "Entrée des Mines"
+   },
+   {
+    "id": "q07_riviere_remonte",
+    "titre": "La rivière remonte",
+    "niveau": 7,
+    "deblocage": "Aucun",
+    "lieuDepart": "Entrée des Mines",
+    "lieuFin": "Pont de la rivière"
+   },
+   {
+    "id": "q08_quatre_elements",
+    "titre": "Quatre éléments, aucun à sa place",
+    "niveau": 8,
+    "deblocage": "Elements",
+    "lieuDepart": "Pont de la rivière",
+    "lieuFin": "Stèles des falaises"
+   },
+   {
+    "id": "q09_receveur_encaisse",
+    "titre": "Le Receveur encaisse",
+    "niveau": 9,
+    "deblocage": "Aucun",
+    "lieuDepart": "Stèles des falaises",
+    "lieuFin": "Lisière de la forêt"
+   },
+   {
+    "id": "q10_minute_volee",
+    "titre": "La minute volée",
+    "niveau": 10,
+    "deblocage": "Evolution",
+    "lieuDepart": "Lisière de la forêt",
+    "lieuFin": "Entrée de la Crypte"
+   }
+  ]
+ },
+ "deblocages": [
+  {
+   "id": "caracteristiques",
+   "nom": "Caractéristiques",
+   "niveau": 2,
+   "queteGodot": "debloc_caracteristiques",
+   "description": "Répartir tes points Force/Dextérité/Endurance/Intelligence (personnage, C)."
+  },
+  {
+   "id": "forge",
+   "nom": "Forge",
+   "niveau": 3,
+   "queteGodot": "debloc_forge",
+   "description": "Paliers d'arme et fabrication de pièces chez le forgeron."
+  },
+  {
+   "id": "classe",
+   "nom": "Classes (jobs)",
+   "niveau": 5,
+   "queteGodot": "choix_voie",
+   "description": "Choisir ta voie chez un maître de la place : Écuyer, Chasseur, Runiste ou Pèlerin."
+  },
+  {
+   "id": "ameliorations",
+   "nom": "Améliorations +10",
+   "niveau": 6,
+   "queteGodot": "debloc_ameliorations",
+   "description": "Améliorer chaque pièce jusqu'à +10, lueur grandissante à chaque +1."
+  },
+  {
+   "id": "accordage",
+   "nom": "Accordages élémentaires",
+   "niveau": 8,
+   "queteGodot": "debloc_accordage",
+   "description": "Braise, rosée, brume ou pierre sur ta lame : dégâts élémentaires et clé des obstacles du monde."
+  },
+  {
+   "id": "evolution",
+   "nom": "Évolution de classe",
+   "niveau": 10,
+   "queteGodot": "evolution_brume",
+   "description": "Évoluer vers l'une des deux voies avancées de ta classe."
+  },
+  {
+   "id": "eprouve",
+   "nom": "Donjons Éprouvé",
+   "niveau": 17,
+   "queteGodot": "debloc_eprouve",
+   "description": "Difficulté Éprouvé des donjons : plus coriaces, XP et butin bonifiés."
+  },
+  {
+   "id": "specialisation",
+   "nom": "Spécialisation",
+   "niveau": 30,
+   "queteGodot": "debloc_specialisation",
+   "description": "Points de compétence bonus et frappe bonifiée."
+  },
+  {
+   "id": "eveil",
+   "nom": "Éveil",
+   "niveau": 50,
+   "queteGodot": "debloc_eveil",
+   "description": "Le dernier palier : points bonus et frappe légendaire."
+  }
+ ]
+}
