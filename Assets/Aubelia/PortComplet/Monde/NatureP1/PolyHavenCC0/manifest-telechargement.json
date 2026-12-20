@@ -1,0 +1,48 @@
+{
+ "shrub_04": [
+  {
+   "file": "shrub_04_2k.fbx",
+   "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/2k/shrub_04/shrub_04_2k.fbx",
+   "md5_api": "c7e7a0255c7632ecfaa1c2e662ec71c6",
+   "md5_local": "c7e7a0255c7632ecfaa1c2e662ec71c6",
+   "size": 852556
+  },
+  {
+   "file": "shrub_04_alpha_2k.png",
+   "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/2k/shrub_04/shrub_04_alpha_2k.png",
+   "md5_api": "c580b41967ed8e43358c2b8621fd07b1",
+   "md5_local": "c580b41967ed8e43358c2b8621fd07b1",
+   "size": 91048
+  },
+  {
+   "file": "shrub_04_diff_2k.jpg",
+   "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/shrub_04/shrub_04_diff_2k.jpg",
+   "md5_api": "76f10cb443bc5964ec9484cfea474196",
+   "md5_local": "76f10cb443bc5964ec9484cfea474196",
+   "size": 1202317
+  }
+ ],
+ "fern_02": [
+  {
+   "file": "fern_02_2k.fbx",
+   "url": "https://dl.polyhaven.org/file/ph-assets/Models/fbx/2k/fern_02/fern_02_2k.fbx",
+   "md5_api": "b0faf5c26baf61032ac5abea4f4ce568",
+   "md5_local": "b0faf5c26baf61032ac5abea4f4ce568",
+   "size": 223596
+  },
+  {
+   "file": "fern_02_diff_2k.jpg",
+   "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/fern_02/fern_02_diff_2k.jpg",
+   "md5_api": "ba8bbb9dc9ff55bdc081565cd926d776",
+   "md5_local": "ba8bbb9dc9ff55bdc081565cd926d776",
+   "size": 993703
+  },
+  {
+   "file": "fern_02_alpha_2k.png",
+   "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/2k/fern_02/fern_02_alpha_2k.png",
+   "md5_api": "ff18f7e8e869c58eac8f9c7d7c519f4a",
+   "md5_local": "ff18f7e8e869c58eac8f9c7d7c519f4a",
+   "size": 230089
+  }
+ ]
+}

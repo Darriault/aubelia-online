@@ -1,0 +1,1236 @@
+{
+ "especes": [
+  {
+   "nom": "chene",
+   "troncTuile": "chene_tronc",
+   "troncHauteur": 0.6,
+   "grappes": [
+    {
+     "tile": "chene_grappe_1",
+     "x": 0.092,
+     "y": 0.66,
+     "z": 0.039,
+     "w": 0.52,
+     "yaw": 67.1,
+     "pitch": 0,
+     "shade": 0
+    },
+    {
+     "tile": "chene_grappe_2",
+     "x": -0.009,
+     "y": 0.7,
+     "z": 0.1,
+     "w": 0.52,
+     "yaw": -4.9,
+     "pitch": 0,
+     "shade": 0
+    },
+    {
+     "tile": "chene_grappe_3",
+     "x": -0.097,
+     "y": 0.66,
+     "z": 0.023,
+     "w": 0.52,
+     "yaw": -76.9,
+     "pitch": 0,
+     "shade": 0
+    },
+    {
+     "tile": "chene_grappe_4",
+     "x": -0.052,
+     "y": 0.7,
+     "z": -0.086,
+     "w": 0.52,
+     "yaw": -148.9,
+     "pitch": 0,
+     "shade": 0
+    },
+    {
+     "tile": "chene_grappe_5",
+     "x": 0.065,
+     "y": 0.66,
+     "z": -0.076,
+     "w": 0.52,
+     "yaw": -220.9,
+     "pitch": 0,
+     "shade": 0
+    },
+    {
+     "tile": "chene_grappe_1",
+     "x": 0.239,
+     "y": 0.7,
+     "z": 0.024,
+     "w": 0.5,
+     "yaw": 84.3,
+     "pitch": 0,
+     "shade": 1
+    },
+    {
+     "tile": "chene_grappe_2",
+     "x": 0.13,
+     "y": 0.74,
+     "z": 0.202,
+     "w": 0.5,
+     "yaw": 32.8,
+     "pitch": 0,
+     "shade": 1
+    },
+    {
+     "tile": "chene_grappe_3",
+     "x": -0.076,
+     "y": 0.7,
+     "z": 0.227,
+     "w": 0.5,
+     "yaw": -18.6,
+     "pitch": 0,
+     "shade": 1
+    },
+    {
+     "tile": "chene_grappe_4",
+     "x": -0.226,
+     "y": 0.74,
+     "z": 0.082,
+     "w": 0.5,
+     "yaw": -70.0,
+     "pitch": 0,
+     "shade": 1
+    },
+    {
+     "tile": "chene_grappe_5",
+     "x": -0.205,
+     "y": 0.7,
+     "z": -0.125,
+     "w": 0.5,
+     "yaw": -121.4,
+     "pitch": 0,
+     "shade": 1
+    },
+    {
+     "tile": "chene_grappe_1",
+     "x": -0.03,
+     "y": 0.74,
+     "z": -0.238,
+     "w": 0.5,
+     "yaw": -172.9,
+     "pitch": 0,
+     "shade": 1
+    },
+    {
+     "tile": "chene_grappe_2",
+     "x": 0.168,
+     "y": 0.7,
+     "z": -0.172,
+     "w": 0.5,
+     "yaw": -224.3,
+     "pitch": 0,
+     "shade": 1
+    },
+    {
+     "tile": "chene_grappe_1",
+     "x": 0.281,
+     "y": 0.78,
+     "z": 0.172,
+     "w": 0.44,
+     "yaw": 58.5,
+     "pitch": -8,
+     "shade": 1
+    },
+    {
+     "tile": "chene_grappe_2",
+     "x": 0.041,
+     "y": 0.82,
+     "z": 0.327,
+     "w": 0.44,
+     "yaw": 7.1,
+     "pitch": -8,
+     "shade": 1
+    },
+    {
+     "tile": "chene_grappe_3",
+     "x": -0.231,
+     "y": 0.78,
+     "z": 0.236,
+     "w": 0.44,
+     "yaw": -44.4,
+     "pitch": -8,
+     "shade": 1
+    },
+    {
+     "tile": "chene_grappe_4",
+     "x": -0.328,
+     "y": 0.82,
+     "z": -0.033,
+     "w": 0.44,
+     "yaw": -95.8,
+     "pitch": -8,
+     "shade": 1
+    },
+    {
+     "tile": "chene_grappe_5",
+     "x": -0.179,
+     "y": 0.78,
+     "z": -0.277,
+     "w": 0.44,
+     "yaw": -147.2,
+     "pitch": -8,
+     "shade": 1
+    },
+    {
+     "tile": "chene_grappe_1",
+     "x": 0.106,
+     "y": 0.82,
+     "z": -0.313,
+     "w": 0.44,
+     "yaw": -198.7,
+     "pitch": -8,
+     "shade": 1
+    },
+    {
+     "tile": "chene_grappe_2",
+     "x": 0.31,
+     "y": 0.78,
+     "z": -0.112,
+     "w": 0.44,
+     "yaw": -250.1,
+     "pitch": -8,
+     "shade": 1
+    },
+    {
+     "tile": "chene_grappe_1",
+     "x": 0,
+     "y": 0.94,
+     "z": 0,
+     "w": 0.52,
+     "yaw": 20,
+     "pitch": -18,
+     "shade": 2
+    },
+    {
+     "tile": "chene_grappe_2",
+     "x": 0.14,
+     "y": 0.9,
+     "z": 0.1,
+     "w": 0.44,
+     "yaw": 110,
+     "pitch": -14,
+     "shade": 2
+    },
+    {
+     "tile": "chene_grappe_5",
+     "x": -0.15,
+     "y": 0.89,
+     "z": -0.08,
+     "w": 0.44,
+     "yaw": 200,
+     "pitch": -14,
+     "shade": 2
+    },
+    {
+     "tile": "chene_grappe_3",
+     "x": 0,
+     "y": 0.6,
+     "z": 0,
+     "w": 0.46,
+     "yaw": 70,
+     "pitch": 6,
+     "shade": 0
+    }
+   ]
+  },
+  {
+   "nom": "parasol",
+   "troncTuile": "parasol_tronc",
+   "troncHauteur": 0.7,
+   "grappes": [
+    {
+     "tile": "parasol_grappe_1",
+     "x": 0.172,
+     "y": 0.78,
+     "z": 0.053,
+     "w": 0.66,
+     "yaw": 72.8,
+     "pitch": 10,
+     "shade": 0
+    },
+    {
+     "tile": "parasol_grappe_2",
+     "x": 0.04,
+     "y": 0.82,
+     "z": 0.176,
+     "w": 0.66,
+     "yaw": 12.8,
+     "pitch": 10,
+     "shade": 0
+    },
+    {
+     "tile": "parasol_grappe_3",
+     "x": -0.132,
+     "y": 0.78,
+     "z": 0.122,
+     "w": 0.66,
+     "yaw": -47.2,
+     "pitch": 10,
+     "shade": 0
+    },
+    {
+     "tile": "parasol_grappe_1",
+     "x": -0.172,
+     "y": 0.82,
+     "z": -0.053,
+     "w": 0.66,
+     "yaw": -107.2,
+     "pitch": 10,
+     "shade": 0
+    },
+    {
+     "tile": "parasol_grappe_2",
+     "x": -0.04,
+     "y": 0.78,
+     "z": -0.176,
+     "w": 0.66,
+     "yaw": -167.2,
+     "pitch": 10,
+     "shade": 0
+    },
+    {
+     "tile": "parasol_grappe_3",
+     "x": 0.132,
+     "y": 0.82,
+     "z": -0.122,
+     "w": 0.66,
+     "yaw": -227.2,
+     "pitch": 10,
+     "shade": 0
+    },
+    {
+     "tile": "parasol_grappe_1",
+     "x": 0.38,
+     "y": 0.85,
+     "z": 0.0,
+     "w": 0.62,
+     "yaw": 90.0,
+     "pitch": 14,
+     "shade": 1
+    },
+    {
+     "tile": "parasol_grappe_2",
+     "x": 0.269,
+     "y": 0.89,
+     "z": 0.269,
+     "w": 0.62,
+     "yaw": 45.0,
+     "pitch": 14,
+     "shade": 1
+    },
+    {
+     "tile": "parasol_grappe_3",
+     "x": 0.0,
+     "y": 0.85,
+     "z": 0.38,
+     "w": 0.62,
+     "yaw": 0.0,
+     "pitch": 14,
+     "shade": 1
+    },
+    {
+     "tile": "parasol_grappe_1",
+     "x": -0.269,
+     "y": 0.89,
+     "z": 0.269,
+     "w": 0.62,
+     "yaw": -45.0,
+     "pitch": 14,
+     "shade": 1
+    },
+    {
+     "tile": "parasol_grappe_2",
+     "x": -0.38,
+     "y": 0.85,
+     "z": 0.0,
+     "w": 0.62,
+     "yaw": -90.0,
+     "pitch": 14,
+     "shade": 1
+    },
+    {
+     "tile": "parasol_grappe_3",
+     "x": -0.269,
+     "y": 0.89,
+     "z": -0.269,
+     "w": 0.62,
+     "yaw": -135.0,
+     "pitch": 14,
+     "shade": 1
+    },
+    {
+     "tile": "parasol_grappe_1",
+     "x": -0.0,
+     "y": 0.85,
+     "z": -0.38,
+     "w": 0.62,
+     "yaw": -180.0,
+     "pitch": 14,
+     "shade": 1
+    },
+    {
+     "tile": "parasol_grappe_2",
+     "x": 0.269,
+     "y": 0.89,
+     "z": -0.269,
+     "w": 0.62,
+     "yaw": -225.0,
+     "pitch": 14,
+     "shade": 1
+    },
+    {
+     "tile": "parasol_grappe_1",
+     "x": 0.211,
+     "y": 0.94,
+     "z": 0.115,
+     "w": 0.56,
+     "yaw": 61.4,
+     "pitch": -6,
+     "shade": 2
+    },
+    {
+     "tile": "parasol_grappe_2",
+     "x": 0.006,
+     "y": 0.98,
+     "z": 0.24,
+     "w": 0.56,
+     "yaw": 1.4,
+     "pitch": -6,
+     "shade": 2
+    },
+    {
+     "tile": "parasol_grappe_3",
+     "x": -0.205,
+     "y": 0.94,
+     "z": 0.125,
+     "w": 0.56,
+     "yaw": -58.6,
+     "pitch": -6,
+     "shade": 2
+    },
+    {
+     "tile": "parasol_grappe_1",
+     "x": -0.211,
+     "y": 0.98,
+     "z": -0.115,
+     "w": 0.56,
+     "yaw": -118.6,
+     "pitch": -6,
+     "shade": 2
+    },
+    {
+     "tile": "parasol_grappe_2",
+     "x": -0.006,
+     "y": 0.94,
+     "z": -0.24,
+     "w": 0.56,
+     "yaw": -178.6,
+     "pitch": -6,
+     "shade": 2
+    },
+    {
+     "tile": "parasol_grappe_3",
+     "x": 0.205,
+     "y": 0.98,
+     "z": -0.125,
+     "w": 0.56,
+     "yaw": -238.6,
+     "pitch": -6,
+     "shade": 2
+    },
+    {
+     "tile": "parasol_grappe_3",
+     "x": 0,
+     "y": 1.0,
+     "z": 0,
+     "w": 0.55,
+     "yaw": 40,
+     "pitch": -16,
+     "shade": 2
+    }
+   ]
+  },
+  {
+   "nom": "peuplier",
+   "troncTuile": "peuplier_tronc",
+   "troncHauteur": 0.55,
+   "grappes": [
+    {
+     "tile": "peuplier_grappe_1",
+     "x": 0.069,
+     "y": 0.4,
+     "z": 0.014,
+     "w": 0.3,
+     "yaw": 78.5,
+     "pitch": 0,
+     "shade": 0
+    },
+    {
+     "tile": "peuplier_grappe_2",
+     "x": -0.014,
+     "y": 0.44,
+     "z": 0.069,
+     "w": 0.3,
+     "yaw": -11.5,
+     "pitch": 0,
+     "shade": 0
+    },
+    {
+     "tile": "peuplier_grappe_3",
+     "x": -0.069,
+     "y": 0.4,
+     "z": -0.014,
+     "w": 0.3,
+     "yaw": -101.5,
+     "pitch": 0,
+     "shade": 0
+    },
+    {
+     "tile": "peuplier_grappe_1",
+     "x": 0.014,
+     "y": 0.44,
+     "z": -0.069,
+     "w": 0.3,
+     "yaw": -191.5,
+     "pitch": 0,
+     "shade": 0
+    },
+    {
+     "tile": "peuplier_grappe_1",
+     "x": 0.076,
+     "y": 0.6,
+     "z": 0.064,
+     "w": 0.32,
+     "yaw": 49.9,
+     "pitch": 0,
+     "shade": 1
+    },
+    {
+     "tile": "peuplier_grappe_2",
+     "x": -0.038,
+     "y": 0.64,
+     "z": 0.093,
+     "w": 0.32,
+     "yaw": -22.1,
+     "pitch": 0,
+     "shade": 1
+    },
+    {
+     "tile": "peuplier_grappe_3",
+     "x": -0.1,
+     "y": 0.6,
+     "z": -0.007,
+     "w": 0.32,
+     "yaw": -94.1,
+     "pitch": 0,
+     "shade": 1
+    },
+    {
+     "tile": "peuplier_grappe_1",
+     "x": -0.024,
+     "y": 0.64,
+     "z": -0.097,
+     "w": 0.32,
+     "yaw": -166.1,
+     "pitch": 0,
+     "shade": 1
+    },
+    {
+     "tile": "peuplier_grappe_2",
+     "x": 0.085,
+     "y": 0.6,
+     "z": -0.053,
+     "w": 0.32,
+     "yaw": -238.1,
+     "pitch": 0,
+     "shade": 1
+    },
+    {
+     "tile": "peuplier_grappe_1",
+     "x": 0.09,
+     "y": 0.8,
+     "z": 0.009,
+     "w": 0.3,
+     "yaw": 84.3,
+     "pitch": -6,
+     "shade": 1
+    },
+    {
+     "tile": "peuplier_grappe_2",
+     "x": 0.019,
+     "y": 0.84,
+     "z": 0.088,
+     "w": 0.3,
+     "yaw": 12.3,
+     "pitch": -6,
+     "shade": 1
+    },
+    {
+     "tile": "peuplier_grappe_3",
+     "x": -0.078,
+     "y": 0.8,
+     "z": 0.045,
+     "w": 0.3,
+     "yaw": -59.7,
+     "pitch": -6,
+     "shade": 1
+    },
+    {
+     "tile": "peuplier_grappe_1",
+     "x": -0.067,
+     "y": 0.84,
+     "z": -0.06,
+     "w": 0.3,
+     "yaw": -131.7,
+     "pitch": -6,
+     "shade": 1
+    },
+    {
+     "tile": "peuplier_grappe_2",
+     "x": 0.036,
+     "y": 0.8,
+     "z": -0.082,
+     "w": 0.3,
+     "yaw": -203.7,
+     "pitch": -6,
+     "shade": 1
+    },
+    {
+     "tile": "peuplier_grappe_1",
+     "x": 0,
+     "y": 0.97,
+     "z": 0,
+     "w": 0.26,
+     "yaw": 30,
+     "pitch": -12,
+     "shade": 2
+    },
+    {
+     "tile": "peuplier_grappe_2",
+     "x": 0,
+     "y": 0.72,
+     "z": 0,
+     "w": 0.3,
+     "yaw": 120,
+     "pitch": 0,
+     "shade": 0
+    }
+   ]
+  },
+  {
+   "nom": "conifere",
+   "troncTuile": "parasol_tronc",
+   "troncHauteur": 0.92,
+   "grappes": [
+    {
+     "tile": "parasol_grappe_1",
+     "x": 0.333,
+     "y": 0.32,
+     "z": 0.068,
+     "w": 0.52,
+     "yaw": 78.5,
+     "pitch": 26,
+     "shade": 0
+    },
+    {
+     "tile": "parasol_grappe_2",
+     "x": 0.155,
+     "y": 0.36,
+     "z": 0.303,
+     "w": 0.52,
+     "yaw": 27.1,
+     "pitch": 26,
+     "shade": 0
+    },
+    {
+     "tile": "parasol_grappe_3",
+     "x": -0.14,
+     "y": 0.32,
+     "z": 0.31,
+     "w": 0.52,
+     "yaw": -24.3,
+     "pitch": 26,
+     "shade": 0
+    },
+    {
+     "tile": "parasol_grappe_1",
+     "x": -0.33,
+     "y": 0.36,
+     "z": 0.084,
+     "w": 0.52,
+     "yaw": -75.7,
+     "pitch": 26,
+     "shade": 0
+    },
+    {
+     "tile": "parasol_grappe_2",
+     "x": -0.271,
+     "y": 0.32,
+     "z": -0.205,
+     "w": 0.52,
+     "yaw": -127.2,
+     "pitch": 26,
+     "shade": 0
+    },
+    {
+     "tile": "parasol_grappe_3",
+     "x": -0.008,
+     "y": 0.36,
+     "z": -0.34,
+     "w": 0.52,
+     "yaw": -178.6,
+     "pitch": 26,
+     "shade": 0
+    },
+    {
+     "tile": "parasol_grappe_1",
+     "x": 0.261,
+     "y": 0.32,
+     "z": -0.218,
+     "w": 0.52,
+     "yaw": -230.0,
+     "pitch": 26,
+     "shade": 0
+    },
+    {
+     "tile": "parasol_grappe_1",
+     "x": 0.239,
+     "y": 0.48,
+     "z": 0.182,
+     "w": 0.48,
+     "yaw": 52.8,
+     "pitch": 24,
+     "shade": 1
+    },
+    {
+     "tile": "parasol_grappe_2",
+     "x": 0.007,
+     "y": 0.52,
+     "z": 0.3,
+     "w": 0.48,
+     "yaw": 1.3,
+     "pitch": 24,
+     "shade": 1
+    },
+    {
+     "tile": "parasol_grappe_3",
+     "x": -0.23,
+     "y": 0.48,
+     "z": 0.192,
+     "w": 0.48,
+     "yaw": -50.1,
+     "pitch": 24,
+     "shade": 1
+    },
+    {
+     "tile": "parasol_grappe_1",
+     "x": -0.294,
+     "y": 0.52,
+     "z": -0.06,
+     "w": 0.48,
+     "yaw": -101.5,
+     "pitch": 24,
+     "shade": 1
+    },
+    {
+     "tile": "parasol_grappe_2",
+     "x": -0.136,
+     "y": 0.48,
+     "z": -0.267,
+     "w": 0.48,
+     "yaw": -153.0,
+     "pitch": 24,
+     "shade": 1
+    },
+    {
+     "tile": "parasol_grappe_3",
+     "x": 0.124,
+     "y": 0.52,
+     "z": -0.273,
+     "w": 0.48,
+     "yaw": -204.4,
+     "pitch": 24,
+     "shade": 1
+    },
+    {
+     "tile": "parasol_grappe_1",
+     "x": 0.291,
+     "y": 0.48,
+     "z": -0.074,
+     "w": 0.48,
+     "yaw": -255.8,
+     "pitch": 24,
+     "shade": 1
+    },
+    {
+     "tile": "parasol_grappe_1",
+     "x": 0.249,
+     "y": 0.63,
+     "z": 0.025,
+     "w": 0.43,
+     "yaw": 84.3,
+     "pitch": 20,
+     "shade": 1
+    },
+    {
+     "tile": "parasol_grappe_2",
+     "x": 0.103,
+     "y": 0.67,
+     "z": 0.228,
+     "w": 0.43,
+     "yaw": 24.3,
+     "pitch": 20,
+     "shade": 1
+    },
+    {
+     "tile": "parasol_grappe_3",
+     "x": -0.146,
+     "y": 0.63,
+     "z": 0.203,
+     "w": 0.43,
+     "yaw": -35.7,
+     "pitch": 20,
+     "shade": 1
+    },
+    {
+     "tile": "parasol_grappe_1",
+     "x": -0.249,
+     "y": 0.67,
+     "z": -0.025,
+     "w": 0.43,
+     "yaw": -95.7,
+     "pitch": 20,
+     "shade": 1
+    },
+    {
+     "tile": "parasol_grappe_2",
+     "x": -0.103,
+     "y": 0.63,
+     "z": -0.228,
+     "w": 0.43,
+     "yaw": -155.7,
+     "pitch": 20,
+     "shade": 1
+    },
+    {
+     "tile": "parasol_grappe_3",
+     "x": 0.146,
+     "y": 0.67,
+     "z": -0.203,
+     "w": 0.43,
+     "yaw": -215.7,
+     "pitch": 20,
+     "shade": 1
+    },
+    {
+     "tile": "parasol_grappe_1",
+     "x": 0.162,
+     "y": 0.77,
+     "z": 0.099,
+     "w": 0.37,
+     "yaw": 58.5,
+     "pitch": 16,
+     "shade": 2
+    },
+    {
+     "tile": "parasol_grappe_2",
+     "x": -0.005,
+     "y": 0.81,
+     "z": 0.19,
+     "w": 0.37,
+     "yaw": -1.5,
+     "pitch": 16,
+     "shade": 2
+    },
+    {
+     "tile": "parasol_grappe_3",
+     "x": -0.167,
+     "y": 0.77,
+     "z": 0.091,
+     "w": 0.37,
+     "yaw": -61.5,
+     "pitch": 16,
+     "shade": 2
+    },
+    {
+     "tile": "parasol_grappe_1",
+     "x": -0.162,
+     "y": 0.81,
+     "z": -0.099,
+     "w": 0.37,
+     "yaw": -121.5,
+     "pitch": 16,
+     "shade": 2
+    },
+    {
+     "tile": "parasol_grappe_2",
+     "x": 0.005,
+     "y": 0.77,
+     "z": -0.19,
+     "w": 0.37,
+     "yaw": -181.5,
+     "pitch": 16,
+     "shade": 2
+    },
+    {
+     "tile": "parasol_grappe_3",
+     "x": 0.167,
+     "y": 0.81,
+     "z": -0.091,
+     "w": 0.37,
+     "yaw": -241.5,
+     "pitch": 16,
+     "shade": 2
+    },
+    {
+     "tile": "parasol_grappe_1",
+     "x": 0.115,
+     "y": 0.88,
+     "z": 0.035,
+     "w": 0.3,
+     "yaw": 72.8,
+     "pitch": 10,
+     "shade": 2
+    },
+    {
+     "tile": "parasol_grappe_2",
+     "x": 0.002,
+     "y": 0.92,
+     "z": 0.12,
+     "w": 0.3,
+     "yaw": 0.8,
+     "pitch": 10,
+     "shade": 2
+    },
+    {
+     "tile": "parasol_grappe_3",
+     "x": -0.114,
+     "y": 0.88,
+     "z": 0.039,
+     "w": 0.3,
+     "yaw": -71.2,
+     "pitch": 10,
+     "shade": 2
+    },
+    {
+     "tile": "parasol_grappe_1",
+     "x": -0.072,
+     "y": 0.92,
+     "z": -0.096,
+     "w": 0.3,
+     "yaw": -143.2,
+     "pitch": 10,
+     "shade": 2
+    },
+    {
+     "tile": "parasol_grappe_2",
+     "x": 0.069,
+     "y": 0.88,
+     "z": -0.098,
+     "w": 0.3,
+     "yaw": -215.2,
+     "pitch": 10,
+     "shade": 2
+    },
+    {
+     "tile": "parasol_grappe_3",
+     "x": 0,
+     "y": 0.99,
+     "z": 0,
+     "w": 0.26,
+     "yaw": 15,
+     "pitch": -20,
+     "shade": 2
+    }
+   ]
+  },
+  {
+   "nom": "buisson",
+   "troncTuile": "",
+   "troncHauteur": 0,
+   "grappes": [
+    {
+     "tile": "buisson_grappe_1",
+     "x": 0.203,
+     "y": 0.4,
+     "z": 0.086,
+     "w": 0.72,
+     "yaw": 67.1,
+     "pitch": 0,
+     "shade": 0
+    },
+    {
+     "tile": "buisson_grappe_2",
+     "x": -0.019,
+     "y": 0.44,
+     "z": 0.219,
+     "w": 0.72,
+     "yaw": -4.9,
+     "pitch": 0,
+     "shade": 0
+    },
+    {
+     "tile": "buisson_grappe_3",
+     "x": -0.214,
+     "y": 0.4,
+     "z": 0.05,
+     "w": 0.72,
+     "yaw": -76.9,
+     "pitch": 0,
+     "shade": 0
+    },
+    {
+     "tile": "buisson_grappe_1",
+     "x": -0.114,
+     "y": 0.44,
+     "z": -0.188,
+     "w": 0.72,
+     "yaw": -148.9,
+     "pitch": 0,
+     "shade": 0
+    },
+    {
+     "tile": "buisson_grappe_2",
+     "x": 0.144,
+     "y": 0.4,
+     "z": -0.166,
+     "w": 0.72,
+     "yaw": -220.9,
+     "pitch": 0,
+     "shade": 0
+    },
+    {
+     "tile": "buisson_grappe_1",
+     "x": 0.34,
+     "y": 0.53,
+     "z": 0.0,
+     "w": 0.68,
+     "yaw": 90.0,
+     "pitch": -6,
+     "shade": 1
+    },
+    {
+     "tile": "buisson_grappe_2",
+     "x": 0.17,
+     "y": 0.57,
+     "z": 0.294,
+     "w": 0.68,
+     "yaw": 30.0,
+     "pitch": -6,
+     "shade": 1
+    },
+    {
+     "tile": "buisson_grappe_3",
+     "x": -0.17,
+     "y": 0.53,
+     "z": 0.294,
+     "w": 0.68,
+     "yaw": -30.0,
+     "pitch": -6,
+     "shade": 1
+    },
+    {
+     "tile": "buisson_grappe_1",
+     "x": -0.34,
+     "y": 0.57,
+     "z": 0.0,
+     "w": 0.68,
+     "yaw": -90.0,
+     "pitch": -6,
+     "shade": 1
+    },
+    {
+     "tile": "buisson_grappe_2",
+     "x": -0.17,
+     "y": 0.53,
+     "z": -0.294,
+     "w": 0.68,
+     "yaw": -150.0,
+     "pitch": -6,
+     "shade": 1
+    },
+    {
+     "tile": "buisson_grappe_3",
+     "x": 0.17,
+     "y": 0.57,
+     "z": -0.294,
+     "w": 0.68,
+     "yaw": -210.0,
+     "pitch": -6,
+     "shade": 1
+    },
+    {
+     "tile": "buisson_grappe_1",
+     "x": 0,
+     "y": 0.82,
+     "z": 0,
+     "w": 0.72,
+     "yaw": 25,
+     "pitch": -18,
+     "shade": 2
+    },
+    {
+     "tile": "buisson_grappe_2",
+     "x": 0.2,
+     "y": 0.72,
+     "z": 0.12,
+     "w": 0.6,
+     "yaw": 130,
+     "pitch": -12,
+     "shade": 2
+    },
+    {
+     "tile": "buisson_grappe_3",
+     "x": -0.2,
+     "y": 0.7,
+     "z": -0.1,
+     "w": 0.6,
+     "yaw": 220,
+     "pitch": -12,
+     "shade": 1
+    }
+   ]
+  },
+  {
+   "nom": "haie",
+   "troncTuile": "",
+   "troncHauteur": 0,
+   "grappes": [
+    {
+     "tile": "buisson_grappe_1",
+     "x": -1.5,
+     "y": 0.52,
+     "z": -0.06,
+     "w": 0.85,
+     "yaw": 0,
+     "pitch": -4,
+     "shade": 1
+    },
+    {
+     "tile": "buisson_grappe_2",
+     "x": -1.0,
+     "y": 0.52,
+     "z": 0.06,
+     "w": 0.85,
+     "yaw": 53,
+     "pitch": -4,
+     "shade": 1
+    },
+    {
+     "tile": "buisson_grappe_3",
+     "x": -0.5,
+     "y": 0.52,
+     "z": -0.06,
+     "w": 0.85,
+     "yaw": 106,
+     "pitch": -4,
+     "shade": 1
+    },
+    {
+     "tile": "buisson_grappe_1",
+     "x": 0.0,
+     "y": 0.52,
+     "z": 0.06,
+     "w": 0.85,
+     "yaw": 159,
+     "pitch": -4,
+     "shade": 1
+    },
+    {
+     "tile": "buisson_grappe_2",
+     "x": 0.5,
+     "y": 0.52,
+     "z": -0.06,
+     "w": 0.85,
+     "yaw": 32,
+     "pitch": -4,
+     "shade": 1
+    },
+    {
+     "tile": "buisson_grappe_3",
+     "x": 1.0,
+     "y": 0.52,
+     "z": 0.06,
+     "w": 0.85,
+     "yaw": 85,
+     "pitch": -4,
+     "shade": 1
+    },
+    {
+     "tile": "buisson_grappe_1",
+     "x": 1.5,
+     "y": 0.52,
+     "z": -0.06,
+     "w": 0.85,
+     "yaw": 138,
+     "pitch": -4,
+     "shade": 1
+    },
+    {
+     "tile": "buisson_grappe_1",
+     "x": -1.25,
+     "y": 0.78,
+     "z": 0,
+     "w": 0.8,
+     "yaw": 30,
+     "pitch": -16,
+     "shade": 2
+    },
+    {
+     "tile": "buisson_grappe_2",
+     "x": -0.75,
+     "y": 0.78,
+     "z": 0,
+     "w": 0.8,
+     "yaw": 101,
+     "pitch": -16,
+     "shade": 2
+    },
+    {
+     "tile": "buisson_grappe_3",
+     "x": -0.25,
+     "y": 0.78,
+     "z": 0,
+     "w": 0.8,
+     "yaw": 172,
+     "pitch": -16,
+     "shade": 2
+    },
+    {
+     "tile": "buisson_grappe_1",
+     "x": 0.25,
+     "y": 0.78,
+     "z": 0,
+     "w": 0.8,
+     "yaw": 63,
+     "pitch": -16,
+     "shade": 2
+    },
+    {
+     "tile": "buisson_grappe_2",
+     "x": 0.75,
+     "y": 0.78,
+     "z": 0,
+     "w": 0.8,
+     "yaw": 134,
+     "pitch": -16,
+     "shade": 2
+    },
+    {
+     "tile": "buisson_grappe_3",
+     "x": 1.25,
+     "y": 0.78,
+     "z": 0,
+     "w": 0.8,
+     "yaw": 25,
+     "pitch": -16,
+     "shade": 2
+    }
+   ]
+  }
+ ]
+}

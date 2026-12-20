@@ -1,0 +1,1038 @@
+{
+ "source": "Godot item_catalog.gd + equipement_images.gd (2026-12-15)",
+ "equipements": 66,
+ "consommables": 2,
+ "items": [
+  {
+   "id": "chapeau_voyageur",
+   "nom": "Chapeau de voyageur",
+   "slot": "coiffe",
+   "rarete": 0,
+   "niveau": 1,
+   "stats": {
+    "def": 1,
+    "end": 1
+   },
+   "prix": 60,
+   "kit": "voyageur",
+   "pieceDessinee": "voyageur-coiffe",
+   "icone": "AubeliaItems/chapeau_voyageur"
+  },
+  {
+   "id": "casquette_cuir",
+   "nom": "Capuche de chasseur",
+   "slot": "coiffe",
+   "rarete": 0,
+   "niveau": 3,
+   "stats": {
+    "def": 2,
+    "dex": 1
+   },
+   "prix": 110,
+   "kit": "chasseur",
+   "pieceDessinee": "chasseur-coiffe",
+   "icone": "AubeliaItems/casquette_cuir"
+  },
+  {
+   "id": "capuche_brume",
+   "nom": "Capuche de brume",
+   "slot": "coiffe",
+   "rarete": 1,
+   "niveau": 6,
+   "stats": {
+    "def": 3,
+    "int": 2
+   },
+   "prix": 260,
+   "kit": "brume",
+   "pieceDessinee": "brume-coiffe",
+   "icone": "AubeliaItems/capuche_brume"
+  },
+  {
+   "id": "chapeau_runique",
+   "nom": "Casque de braise",
+   "slot": "coiffe",
+   "rarete": 2,
+   "niveau": 10,
+   "stats": {
+    "def": 4,
+    "int": 4
+   },
+   "prix": 620,
+   "kit": "braise",
+   "pieceDessinee": "braise-coiffe",
+   "icone": "AubeliaItems/chapeau_runique"
+  },
+  {
+   "id": "casque_fer",
+   "nom": "Casque de fer",
+   "slot": "coiffe",
+   "rarete": 1,
+   "niveau": 8,
+   "stats": {
+    "def": 5,
+    "end": 2
+   },
+   "prix": 480,
+   "kit": "soldat",
+   "pieceDessinee": "soldat-coiffe",
+   "icone": "AubeliaItems/casque_fer"
+  },
+  {
+   "id": "couronne_cristal",
+   "nom": "Voile d'aube",
+   "slot": "coiffe",
+   "rarete": 3,
+   "niveau": 16,
+   "stats": {
+    "def": 6,
+    "int": 6,
+    "sp": 20
+   },
+   "prix": 1800,
+   "kit": "aube",
+   "pieceDessinee": "aube-coiffe",
+   "icone": "AubeliaItems/couronne_cristal"
+  },
+  {
+   "id": "masque_bois",
+   "nom": "Masque de voyageur",
+   "slot": "masque",
+   "rarete": 0,
+   "niveau": 1,
+   "stats": {
+    "crit": 1
+   },
+   "prix": 70,
+   "kit": "voyageur",
+   "pieceDessinee": "voyageur-masque",
+   "icone": "AubeliaItems/masque_bois"
+  },
+  {
+   "id": "masque_cuir",
+   "nom": "Masque de cuir",
+   "slot": "masque",
+   "rarete": 0,
+   "niveau": 4,
+   "stats": {
+    "crit": 2,
+    "dex": 1
+   },
+   "prix": 150,
+   "kit": "chasseur",
+   "pieceDessinee": "chasseur-masque",
+   "icone": "AubeliaItems/masque_cuir"
+  },
+  {
+   "id": "masque_brume",
+   "nom": "Masque de brume",
+   "slot": "masque",
+   "rarete": 1,
+   "niveau": 7,
+   "stats": {
+    "crit": 3,
+    "int": 1
+   },
+   "prix": 320,
+   "kit": "brume",
+   "pieceDessinee": "brume-masque",
+   "icone": "AubeliaItems/masque_brume"
+  },
+  {
+   "id": "masque_lune",
+   "nom": "Masque de braise",
+   "slot": "masque",
+   "rarete": 2,
+   "niveau": 12,
+   "stats": {
+    "crit": 5,
+    "dex": 2
+   },
+   "prix": 780,
+   "kit": "braise",
+   "pieceDessinee": "braise-masque",
+   "icone": "AubeliaItems/masque_lune"
+  },
+  {
+   "id": "masque_fer",
+   "nom": "Masque de soldat",
+   "slot": "masque",
+   "rarete": 2,
+   "niveau": 11,
+   "stats": {
+    "def": 3,
+    "crit": 4
+   },
+   "prix": 720,
+   "kit": "soldat",
+   "pieceDessinee": "soldat-masque",
+   "icone": "AubeliaItems/masque_fer"
+  },
+  {
+   "id": "masque_aube",
+   "nom": "Masque doré de l'aube",
+   "slot": "masque",
+   "rarete": 3,
+   "niveau": 17,
+   "stats": {
+    "def": 4,
+    "crit": 7,
+    "int": 3
+   },
+   "prix": 1950,
+   "kit": "aube",
+   "pieceDessinee": "aube-masque",
+   "icone": "AubeliaItems/masque_aube"
+  },
+  {
+   "id": "epee_fer",
+   "nom": "Épée de fer",
+   "slot": "arme",
+   "rarete": 0,
+   "niveau": 1,
+   "stats": {
+    "atk": 4
+   },
+   "prix": 90,
+   "kit": "soldat",
+   "pieceDessinee": "soldat-arme",
+   "icone": "AubeliaItems/epee_fer"
+  },
+  {
+   "id": "arc_bois",
+   "nom": "Arc de bois",
+   "slot": "arme",
+   "rarete": 0,
+   "niveau": 1,
+   "stats": {
+    "atk": 4,
+    "dex": 1
+   },
+   "prix": 90,
+   "kit": "chasseur",
+   "pieceDessinee": "chasseur-arme",
+   "icone": "AubeliaItems/arc_bois"
+  },
+  {
+   "id": "baton_runique",
+   "nom": "Bâton runique",
+   "slot": "arme",
+   "rarete": 1,
+   "niveau": 5,
+   "stats": {
+    "atk": 7,
+    "int": 3
+   },
+   "prix": 340,
+   "kit": "brume",
+   "pieceDessinee": "brume-arme",
+   "icone": "AubeliaItems/baton_runique"
+  },
+  {
+   "id": "dague_ombre",
+   "nom": "Épée courte de voyageur",
+   "slot": "arme",
+   "rarete": 1,
+   "niveau": 6,
+   "stats": {
+    "atk": 7,
+    "crit": 4
+   },
+   "prix": 380,
+   "kit": "voyageur",
+   "pieceDessinee": "voyageur-arme",
+   "icone": "AubeliaItems/dague_ombre"
+  },
+  {
+   "id": "epee_braise",
+   "nom": "Épée de braise",
+   "slot": "arme",
+   "rarete": 2,
+   "niveau": 12,
+   "stats": {
+    "atk": 12,
+    "for": 2
+   },
+   "prix": 950,
+   "kit": "braise",
+   "pieceDessinee": "braise-arme",
+   "icone": "AubeliaItems/epee_braise"
+  },
+  {
+   "id": "baton_cristal",
+   "nom": "Bâton de cristal",
+   "slot": "arme",
+   "rarete": 3,
+   "niveau": 16,
+   "stats": {
+    "atk": 15,
+    "int": 5,
+    "sp": 25
+   },
+   "prix": 2100,
+   "kit": "aube",
+   "pieceDessinee": "aube-arme",
+   "icone": "AubeliaItems/baton_cristal"
+  },
+  {
+   "id": "cape_voyageur",
+   "nom": "Cape de voyageur",
+   "slot": "cape",
+   "rarete": 0,
+   "niveau": 1,
+   "stats": {
+    "def": 1,
+    "speed": 3
+   },
+   "prix": 65,
+   "kit": "voyageur",
+   "pieceDessinee": "voyageur-cape",
+   "icone": "AubeliaItems/cape_voyageur"
+  },
+  {
+   "id": "cape_feuilles",
+   "nom": "Cape de feuilles",
+   "slot": "cape",
+   "rarete": 1,
+   "niveau": 6,
+   "stats": {
+    "def": 2,
+    "speed": 6,
+    "end": 1
+   },
+   "prix": 300,
+   "kit": "chasseur",
+   "pieceDessinee": "chasseur-cape",
+   "icone": "AubeliaItems/cape_feuilles"
+  },
+  {
+   "id": "cape_brume",
+   "nom": "Cape de brume",
+   "slot": "cape",
+   "rarete": 1,
+   "niveau": 8,
+   "stats": {
+    "def": 3,
+    "speed": 7
+   },
+   "prix": 420,
+   "kit": "brume",
+   "pieceDessinee": "brume-cape",
+   "icone": "AubeliaItems/cape_brume"
+  },
+  {
+   "id": "cape_velours",
+   "nom": "Cape de velours",
+   "slot": "cape",
+   "rarete": 2,
+   "niveau": 11,
+   "stats": {
+    "def": 4,
+    "int": 2,
+    "speed": 5
+   },
+   "prix": 700,
+   "kit": "braise",
+   "pieceDessinee": "braise-cape",
+   "icone": "AubeliaItems/cape_velours"
+  },
+  {
+   "id": "cape_etoilee",
+   "nom": "Cape écarlate",
+   "slot": "cape",
+   "rarete": 2,
+   "niveau": 13,
+   "stats": {
+    "def": 5,
+    "int": 4,
+    "sp": 15
+   },
+   "prix": 980,
+   "kit": "soldat",
+   "pieceDessinee": "soldat-cape",
+   "icone": "AubeliaItems/cape_etoilee"
+  },
+  {
+   "id": "cape_doree",
+   "nom": "Cape dorée",
+   "slot": "cape",
+   "rarete": 3,
+   "niveau": 17,
+   "stats": {
+    "def": 7,
+    "speed": 10,
+    "end": 3
+   },
+   "prix": 2000,
+   "kit": "aube",
+   "pieceDessinee": "aube-cape",
+   "icone": "AubeliaItems/cape_doree"
+  },
+  {
+   "id": "collier_perle",
+   "nom": "Collier d'aube",
+   "slot": "collier",
+   "rarete": 1,
+   "niveau": 5,
+   "stats": {
+    "sp": 20,
+    "int": 2
+   },
+   "prix": 360,
+   "kit": "aube",
+   "pieceDessinee": "aube-collier",
+   "icone": "AubeliaItems/collier_perle"
+  },
+  {
+   "id": "collier_brume",
+   "nom": "Collier de pierre de brume",
+   "slot": "collier",
+   "rarete": 2,
+   "niveau": 12,
+   "stats": {
+    "sp": 35,
+    "int": 4,
+    "def": 2
+   },
+   "prix": 920,
+   "kit": "brume",
+   "pieceDessinee": "brume-collier",
+   "icone": "AubeliaItems/collier_brume"
+  },
+  {
+   "id": "anneau_fer",
+   "nom": "Anneau de fer",
+   "slot": "anneau",
+   "rarete": 0,
+   "niveau": 2,
+   "stats": {
+    "def": 1,
+    "for": 1
+   },
+   "prix": 100,
+   "kit": "soldat",
+   "pieceDessinee": "soldat-anneau",
+   "icone": "AubeliaItems/anneau_fer"
+  },
+  {
+   "id": "anneau_cristal",
+   "nom": "Anneau de cristal",
+   "slot": "anneau",
+   "rarete": 1,
+   "niveau": 8,
+   "stats": {
+    "int": 3,
+    "sp": 12
+   },
+   "prix": 450,
+   "kit": "brume",
+   "pieceDessinee": "brume-anneau",
+   "icone": "AubeliaItems/anneau_cristal"
+  },
+  {
+   "id": "anneau_braise",
+   "nom": "Anneau de braise",
+   "slot": "anneau",
+   "rarete": 2,
+   "niveau": 12,
+   "stats": {
+    "atk": 3,
+    "crit": 3
+   },
+   "prix": 850,
+   "kit": "braise",
+   "pieceDessinee": "braise-anneau",
+   "icone": "AubeliaItems/anneau_braise"
+  },
+  {
+   "id": "anneau_dore",
+   "nom": "Anneau doré",
+   "slot": "anneau",
+   "rarete": 2,
+   "niveau": 14,
+   "stats": {
+    "for": 2,
+    "dex": 2,
+    "end": 2,
+    "int": 2
+   },
+   "prix": 1150,
+   "kit": "aube",
+   "pieceDessinee": "aube-anneau",
+   "icone": "AubeliaItems/anneau_dore"
+  },
+  {
+   "id": "bottes_cuir",
+   "nom": "Bottes de cuir",
+   "slot": "bottes",
+   "rarete": 0,
+   "niveau": 1,
+   "stats": {
+    "def": 1,
+    "speed": 4
+   },
+   "prix": 60,
+   "kit": "voyageur",
+   "pieceDessinee": "voyageur-bottes",
+   "icone": "AubeliaItems/bottes_cuir"
+  },
+  {
+   "id": "bottes_pisteur",
+   "nom": "Bottes de pisteur",
+   "slot": "bottes",
+   "rarete": 1,
+   "niveau": 5,
+   "stats": {
+    "def": 2,
+    "speed": 8,
+    "dex": 1
+   },
+   "prix": 280,
+   "kit": "chasseur",
+   "pieceDessinee": "chasseur-bottes",
+   "icone": "AubeliaItems/bottes_pisteur"
+  },
+  {
+   "id": "bottes_fer",
+   "nom": "Bottes de fer",
+   "slot": "bottes",
+   "rarete": 1,
+   "niveau": 8,
+   "stats": {
+    "def": 4,
+    "speed": 2,
+    "end": 1
+   },
+   "prix": 440,
+   "kit": "soldat",
+   "pieceDessinee": "soldat-bottes",
+   "icone": "AubeliaItems/bottes_fer"
+  },
+  {
+   "id": "bottes_brume",
+   "nom": "Bottes de brume",
+   "slot": "bottes",
+   "rarete": 2,
+   "niveau": 11,
+   "stats": {
+    "def": 3,
+    "speed": 11
+   },
+   "prix": 760,
+   "kit": "brume",
+   "pieceDessinee": "brume-bottes",
+   "icone": "AubeliaItems/bottes_brume"
+  },
+  {
+   "id": "bottes_vent",
+   "nom": "Bottes de braise",
+   "slot": "bottes",
+   "rarete": 2,
+   "niveau": 13,
+   "stats": {
+    "def": 3,
+    "speed": 15,
+    "dex": 2
+   },
+   "prix": 1020,
+   "kit": "braise",
+   "pieceDessinee": "braise-bottes",
+   "icone": "AubeliaItems/bottes_vent"
+  },
+  {
+   "id": "bottes_dorees",
+   "nom": "Bottes dorées",
+   "slot": "bottes",
+   "rarete": 3,
+   "niveau": 17,
+   "stats": {
+    "def": 6,
+    "speed": 12,
+    "end": 3
+   },
+   "prix": 1900,
+   "kit": "aube",
+   "pieceDessinee": "aube-bottes",
+   "icone": "AubeliaItems/bottes_dorees"
+  },
+  {
+   "id": "bouclier_bois",
+   "nom": "Bouclier de bois",
+   "slot": "bouclier",
+   "rarete": 0,
+   "niveau": 1,
+   "stats": {
+    "def": 3
+   },
+   "prix": 80,
+   "kit": "voyageur",
+   "pieceDessinee": "voyageur-bouclier",
+   "icone": "AubeliaItems/bouclier_bois"
+  },
+  {
+   "id": "bouclier_fer",
+   "nom": "Bouclier de fer",
+   "slot": "bouclier",
+   "rarete": 1,
+   "niveau": 8,
+   "stats": {
+    "def": 7,
+    "end": 2
+   },
+   "prix": 520,
+   "kit": "soldat",
+   "pieceDessinee": "soldat-bouclier",
+   "icone": "AubeliaItems/bouclier_fer"
+  },
+  {
+   "id": "gants_cuir",
+   "nom": "Gants de cuir",
+   "slot": "gants",
+   "rarete": 0,
+   "niveau": 1,
+   "stats": {
+    "atk": 1,
+    "dex": 1
+   },
+   "prix": 55,
+   "kit": "voyageur",
+   "pieceDessinee": "voyageur-gants",
+   "icone": "AubeliaItems/gants_cuir"
+  },
+  {
+   "id": "gants_maille",
+   "nom": "Gants de soldat",
+   "slot": "gants",
+   "rarete": 1,
+   "niveau": 7,
+   "stats": {
+    "def": 3,
+    "atk": 2
+   },
+   "prix": 340,
+   "kit": "soldat",
+   "pieceDessinee": "soldat-gants",
+   "icone": "AubeliaItems/gants_maille"
+  },
+  {
+   "id": "gants_cristal",
+   "nom": "Gants d'aube",
+   "slot": "gants",
+   "rarete": 2,
+   "niveau": 13,
+   "stats": {
+    "atk": 3,
+    "int": 3,
+    "crit": 2
+   },
+   "prix": 900,
+   "kit": "aube",
+   "pieceDessinee": "aube-gants",
+   "icone": "AubeliaItems/gants_cristal"
+  },
+  {
+   "id": "gants_braise",
+   "nom": "Gants de braise",
+   "slot": "gants",
+   "rarete": 2,
+   "niveau": 12,
+   "stats": {
+    "atk": 4,
+    "crit": 3
+   },
+   "prix": 880,
+   "kit": "braise",
+   "pieceDessinee": "braise-gants",
+   "icone": "AubeliaItems/gants_braise"
+  },
+  {
+   "id": "armure_cuir",
+   "nom": "Armure de cuir",
+   "slot": "armure",
+   "rarete": 0,
+   "niveau": 1,
+   "stats": {
+    "def": 4,
+    "hp": 10
+   },
+   "prix": 120,
+   "kit": "voyageur",
+   "pieceDessinee": "voyageur-armure",
+   "icone": "AubeliaItems/armure_cuir"
+  },
+  {
+   "id": "armure_maille",
+   "nom": "Armure de braise",
+   "slot": "armure",
+   "rarete": 1,
+   "niveau": 7,
+   "stats": {
+    "def": 8,
+    "hp": 25
+   },
+   "prix": 560,
+   "kit": "braise",
+   "pieceDessinee": "braise-armure",
+   "icone": "AubeliaItems/armure_maille"
+  },
+  {
+   "id": "robe_runique",
+   "nom": "Robe de brume",
+   "slot": "armure",
+   "rarete": 2,
+   "niveau": 11,
+   "stats": {
+    "def": 7,
+    "int": 5,
+    "sp": 30
+   },
+   "prix": 980,
+   "kit": "brume",
+   "pieceDessinee": "brume-armure",
+   "icone": "AubeliaItems/robe_runique"
+  },
+  {
+   "id": "armure_plaques",
+   "nom": "Armure de plaques",
+   "slot": "armure",
+   "rarete": 2,
+   "niveau": 13,
+   "stats": {
+    "def": 13,
+    "hp": 45,
+    "end": 3
+   },
+   "prix": 1250,
+   "kit": "soldat",
+   "pieceDessinee": "soldat-armure",
+   "icone": "AubeliaItems/armure_plaques"
+  },
+  {
+   "id": "ceinture_cuir",
+   "nom": "Ceinture de cuir",
+   "slot": "ceinture",
+   "rarete": 0,
+   "niveau": 2,
+   "stats": {
+    "hp": 15,
+    "end": 1
+   },
+   "prix": 90,
+   "kit": "voyageur",
+   "pieceDessinee": "voyageur-ceinture",
+   "icone": "AubeliaItems/ceinture_cuir"
+  },
+  {
+   "id": "ceinture_cristal",
+   "nom": "Ceinture d'aube",
+   "slot": "ceinture",
+   "rarete": 2,
+   "niveau": 13,
+   "stats": {
+    "hp": 30,
+    "sp": 20,
+    "int": 2
+   },
+   "prix": 900,
+   "kit": "aube",
+   "pieceDessinee": "aube-ceinture",
+   "icone": "AubeliaItems/ceinture_cristal"
+  },
+  {
+   "id": "armure_chasseur",
+   "nom": "Armure de chasseur",
+   "slot": "armure",
+   "rarete": 1,
+   "niveau": 5,
+   "stats": {
+    "def": 6,
+    "dex": 2,
+    "hp": 15
+   },
+   "prix": 420,
+   "kit": "chasseur",
+   "pieceDessinee": "chasseur-armure",
+   "icone": "AubeliaItems/armure_chasseur"
+  },
+  {
+   "id": "robe_aube",
+   "nom": "Robe d'aube",
+   "slot": "armure",
+   "rarete": 3,
+   "niveau": 16,
+   "stats": {
+    "def": 9,
+    "int": 6,
+    "sp": 35
+   },
+   "prix": 1900,
+   "kit": "aube",
+   "pieceDessinee": "aube-armure",
+   "icone": "AubeliaItems/robe_aube"
+  },
+  {
+   "id": "bouclier_braise",
+   "nom": "Bouclier de braise",
+   "slot": "bouclier",
+   "rarete": 2,
+   "niveau": 12,
+   "stats": {
+    "def": 10,
+    "end": 2
+   },
+   "prix": 900,
+   "kit": "braise",
+   "pieceDessinee": "braise-bouclier",
+   "icone": "AubeliaItems/bouclier_braise"
+  },
+  {
+   "id": "carquois_chasseur",
+   "nom": "Carquois de chasseur",
+   "slot": "bouclier",
+   "rarete": 1,
+   "niveau": 6,
+   "stats": {
+    "dex": 3,
+    "crit": 2
+   },
+   "prix": 480,
+   "kit": "chasseur",
+   "pieceDessinee": "chasseur-bouclier",
+   "icone": "AubeliaItems/carquois_chasseur"
+  },
+  {
+   "id": "grimoire_brume",
+   "nom": "Grimoire de brume",
+   "slot": "bouclier",
+   "rarete": 1,
+   "niveau": 7,
+   "stats": {
+    "int": 3,
+    "sp": 15
+   },
+   "prix": 520,
+   "kit": "brume",
+   "pieceDessinee": "brume-bouclier",
+   "icone": "AubeliaItems/grimoire_brume"
+  },
+  {
+   "id": "grimoire_aube",
+   "nom": "Grimoire d'aube",
+   "slot": "bouclier",
+   "rarete": 3,
+   "niveau": 16,
+   "stats": {
+    "int": 5,
+    "sp": 25
+   },
+   "prix": 1750,
+   "kit": "aube",
+   "pieceDessinee": "aube-bouclier",
+   "icone": "AubeliaItems/grimoire_aube"
+  },
+  {
+   "id": "gants_chasseur",
+   "nom": "Gants de chasseur",
+   "slot": "gants",
+   "rarete": 1,
+   "niveau": 5,
+   "stats": {
+    "dex": 2,
+    "crit": 1
+   },
+   "prix": 300,
+   "kit": "chasseur",
+   "pieceDessinee": "chasseur-gants",
+   "icone": "AubeliaItems/gants_chasseur"
+  },
+  {
+   "id": "gants_brume",
+   "nom": "Gants de brume",
+   "slot": "gants",
+   "rarete": 1,
+   "niveau": 8,
+   "stats": {
+    "int": 2,
+    "sp": 10
+   },
+   "prix": 460,
+   "kit": "brume",
+   "pieceDessinee": "brume-gants",
+   "icone": "AubeliaItems/gants_brume"
+  },
+  {
+   "id": "ceinture_brume",
+   "nom": "Ceinture de brume",
+   "slot": "ceinture",
+   "rarete": 1,
+   "niveau": 8,
+   "stats": {
+    "sp": 15,
+    "int": 1
+   },
+   "prix": 500,
+   "kit": "brume",
+   "pieceDessinee": "brume-ceinture",
+   "icone": "AubeliaItems/ceinture_brume"
+  },
+  {
+   "id": "collier_soldat",
+   "nom": "Collier écarlate",
+   "slot": "collier",
+   "rarete": 1,
+   "niveau": 8,
+   "stats": {
+    "for": 2,
+    "end": 1
+   },
+   "prix": 560,
+   "kit": "soldat",
+   "pieceDessinee": "soldat-collier",
+   "icone": "AubeliaItems/collier_soldat"
+  },
+  {
+   "id": "collier_braise",
+   "nom": "Collier de braise",
+   "slot": "collier",
+   "rarete": 2,
+   "niveau": 12,
+   "stats": {
+    "for": 3,
+    "crit": 2
+   },
+   "prix": 920,
+   "kit": "braise",
+   "pieceDessinee": "braise-collier",
+   "icone": "AubeliaItems/collier_braise"
+  },
+  {
+   "id": "collier_voyageur",
+   "nom": "Collier de voyageur",
+   "slot": "collier",
+   "rarete": 0,
+   "niveau": 3,
+   "stats": {
+    "end": 1,
+    "speed": 2
+   },
+   "prix": 220,
+   "kit": "voyageur",
+   "pieceDessinee": "voyageur-collier",
+   "icone": "AubeliaItems/collier_voyageur"
+  },
+  {
+   "id": "collier_chasseur",
+   "nom": "Collier de chasseur",
+   "slot": "collier",
+   "rarete": 1,
+   "niveau": 6,
+   "stats": {
+    "dex": 2,
+    "crit": 1
+   },
+   "prix": 420,
+   "kit": "chasseur",
+   "pieceDessinee": "chasseur-collier",
+   "icone": "AubeliaItems/collier_chasseur"
+  },
+  {
+   "id": "anneau_voyageur",
+   "nom": "Anneau de voyageur",
+   "slot": "anneau",
+   "rarete": 0,
+   "niveau": 3,
+   "stats": {
+    "dex": 1,
+    "end": 1
+   },
+   "prix": 200,
+   "kit": "voyageur",
+   "pieceDessinee": "voyageur-anneau",
+   "icone": "AubeliaItems/anneau_voyageur"
+  },
+  {
+   "id": "anneau_chasseur",
+   "nom": "Anneau de chasseur",
+   "slot": "anneau",
+   "rarete": 1,
+   "niveau": 6,
+   "stats": {
+    "dex": 2,
+    "crit": 1
+   },
+   "prix": 440,
+   "kit": "chasseur",
+   "pieceDessinee": "chasseur-anneau",
+   "icone": "AubeliaItems/anneau_chasseur"
+  },
+  {
+   "id": "ceinture_soldat",
+   "nom": "Ceinture de soldat",
+   "slot": "ceinture",
+   "rarete": 1,
+   "niveau": 8,
+   "stats": {
+    "hp": 25,
+    "end": 2
+   },
+   "prix": 520,
+   "kit": "soldat",
+   "pieceDessinee": "soldat-ceinture",
+   "icone": "AubeliaItems/ceinture_soldat"
+  },
+  {
+   "id": "ceinture_braise",
+   "nom": "Ceinture de braise",
+   "slot": "ceinture",
+   "rarete": 2,
+   "niveau": 12,
+   "stats": {
+    "hp": 35,
+    "for": 2
+   },
+   "prix": 880,
+   "kit": "braise",
+   "pieceDessinee": "braise-ceinture",
+   "icone": "AubeliaItems/ceinture_braise"
+  },
+  {
+   "id": "ceinture_chasseur",
+   "nom": "Ceinture de chasseur",
+   "slot": "ceinture",
+   "rarete": 1,
+   "niveau": 5,
+   "stats": {
+    "hp": 20,
+    "dex": 1
+   },
+   "prix": 380,
+   "kit": "chasseur",
+   "pieceDessinee": "chasseur-ceinture",
+   "icone": "AubeliaItems/ceinture_chasseur"
+  },
+  {
+   "id": "potion_doree",
+   "nom": "Grande potion dorée",
+   "slot": "consommable",
+   "rarete": 1,
+   "niveau": 1,
+   "stats": {},
+   "prix": 160,
+   "kit": "",
+   "pieceDessinee": "",
+   "icone": "AubeliaItems/potion_doree"
+  },
+  {
+   "id": "parchemin_retour",
+   "nom": "Parchemin de retour",
+   "slot": "consommable",
+   "rarete": 1,
+   "niveau": 1,
+   "stats": {},
+   "prix": 120,
+   "kit": "",
+   "pieceDessinee": "",
+   "icone": "AubeliaItems/parchemin_retour"
+  }
+ ]
+}
