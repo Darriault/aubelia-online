@@ -1,0 +1,1189 @@
+{
+ "date": "2026-12-16",
+ "licence": "CC0 1.0 Universal (texte dans chaque dossier source, LICENCE-*.txt)",
+ "sources": {
+  "QuaterniusVillageMegaKit": {
+   "url": "https://quaternius.itch.io/medieval-village-megakit",
+   "tier": "Standard gratuit",
+   "zip": "Medieval Village MegaKit[Standard].zip"
+  },
+  "QuaterniusNatureMegaKit": {
+   "url": "https://quaternius.itch.io/stylized-nature-megakit",
+   "tier": "Standard gratuit (68/116 modeles)",
+   "zip": "Stylized Nature MegaKit[Standard].zip"
+  },
+  "QuaterniusFantasyProps": {
+   "url": "https://quaternius.itch.io/fantasy-props-megakit",
+   "tier": "Standard gratuit",
+   "zip": "Fantasy Props MegaKit[Standard].zip"
+  },
+  "KenneyNatureKit": {
+   "url": "https://kenney.nl/assets/nature-kit",
+   "tier": "gratuit",
+   "zip": "kenney_nature-kit (2.1)"
+  },
+  "KenneyCastleKit": {
+   "url": "https://kenney.nl/assets/castle-kit",
+   "tier": "gratuit",
+   "zip": "kenney_castle-kit (2.0)"
+  },
+  "QuaterniusVillagePackDrive": {
+   "url": "https://drive.google.com/drive/folders/18T92VcNldHG0ugWo1u0hSJGDLua-n7o5",
+   "etat": "NON telecharge 2026-12-16 : Google Drive Quota exceeded sur tous les fichiers testes (FBX/OBJ/License) via uc?export=download et drive.usercontent; page quaternius.com/packs/medievalvillage.html annonce CC0, 44 modeles. Reessayer plus tard, IDs dans Docs/cc0-village-montagnes-20261216.md"
+  }
+ },
+ "pieces": [
+  {
+   "source": "QuaterniusVillageMegaKit",
+   "modele": "Wall_Plaster_Straight",
+   "categorie": "modulaire",
+   "usage": "mur bibliotheque/boulangerie",
+   "fichier": "Assets/Aubelia/AssetsExternesGratuits/CC0VillageMontagnes/QuaterniusVillageMegaKit/Modeles/Wall_Plaster_Straight.fbx",
+   "octets": 28700,
+   "bounds_obj_xyz_minY_maxY": [
+    2.0,
+    3.125,
+    0.406,
+    -0.002,
+    3.123
+   ],
+   "membre_zip": "Medieval Village MegaKit[Standard]/FBX/Wall_Plaster_Straight.fbx"
+  },
+  {
+   "source": "QuaterniusVillageMegaKit",
+   "modele": "Wall_Plaster_Window_Wide_Flat",
+   "categorie": "modulaire",
+   "usage": "mur fenetre large",
+   "fichier": "Assets/Aubelia/AssetsExternesGratuits/CC0VillageMontagnes/QuaterniusVillageMegaKit/Modeles/Wall_Plaster_Window_Wide_Flat.fbx",
+   "octets": 33964,
+   "bounds_obj_xyz_minY_maxY": [
+    2.0,
+    3.123,
+    0.406,
+    0.0,
+    3.123
+   ],
+   "membre_zip": "Medieval Village MegaKit[Standard]/FBX/Wall_Plaster_Window_Wide_Flat.fbx"
+  },
+  {
+   "source": "QuaterniusVillageMegaKit",
+   "modele": "Wall_Plaster_Door_Flat",
+   "categorie": "modulaire",
+   "usage": "mur porte",
+   "fichier": "Assets/Aubelia/AssetsExternesGratuits/CC0VillageMontagnes/QuaterniusVillageMegaKit/Modeles/Wall_Plaster_Door_Flat.fbx",
+   "octets": 32220,
+   "bounds_obj_xyz_minY_maxY": [
+    2.0,
+    3.123,
+    0.406,
+    0.0,
+    3.123
+   ],
+   "membre_zip": "Medieval Village MegaKit[Standard]/FBX/Wall_Plaster_Door_Flat.fbx"
+  },
+  {
+   "source": "QuaterniusVillageMegaKit",
+   "modele": "Wall_UnevenBrick_Straight",
+   "categorie": "modulaire",
+   "usage": "mur pierre",
+   "fichier": "Assets/Aubelia/AssetsExternesGratuits/CC0VillageMontagnes/QuaterniusVillageMegaKit/Modeles/Wall_UnevenBrick_Straight.fbx",
+   "octets": 32396,
+   "bounds_obj_xyz_minY_maxY": [
+    2.0,
+    3.123,
+    0.406,
+    0.0,
+    3.123
+   ],
+   "membre_zip": "Medieval Village MegaKit[Standard]/FBX/Wall_UnevenBrick_Straight.fbx"
+  },
+  {
+   "source": "QuaterniusVillageMegaKit",
+   "modele": "Wall_UnevenBrick_Window_Wide_Flat",
+   "categorie": "modulaire",
+   "usage": "mur pierre fenetre",
+   "fichier": "Assets/Aubelia/AssetsExternesGratuits/CC0VillageMontagnes/QuaterniusVillageMegaKit/Modeles/Wall_UnevenBrick_Window_Wide_Flat.fbx",
+   "octets": 33804,
+   "bounds_obj_xyz_minY_maxY": [
+    2.0,
+    3.123,
+    0.406,
+    0.0,
+    3.123
+   ],
+   "membre_zip": "Medieval Village MegaKit[Standard]/FBX/Wall_UnevenBrick_Window_Wide_Flat.fbx"
+  },
+  {
+   "source": "QuaterniusVillageMegaKit",
+   "modele": "Roof_RoundTiles_6x8",
+   "categorie": "modulaire",
+   "usage": "toit tuiles 6x8",
+   "fichier": "Assets/Aubelia/AssetsExternesGratuits/CC0VillageMontagnes/QuaterniusVillageMegaKit/Modeles/Roof_RoundTiles_6x8.fbx",
+   "octets": 135580,
+   "bounds_obj_xyz_minY_maxY": [
+    8.25,
+    5.672,
+    9.683,
+    -0.782,
+    4.89
+   ],
+   "membre_zip": "Medieval Village MegaKit[Standard]/FBX/Roof_RoundTiles_6x8.fbx"
+  },
+  {
+   "source": "QuaterniusVillageMegaKit",
+   "modele": "Roof_RoundTiles_4x6",
+   "categorie": "modulaire",
+   "usage": "toit tuiles 4x6",
+   "fichier": "Assets/Aubelia/AssetsExternesGratuits/CC0VillageMontagnes/QuaterniusVillageMegaKit/Modeles/Roof_RoundTiles_4x6.fbx",
+   "octets": 98924,
+   "bounds_obj_xyz_minY_maxY": [
+    5.513,
+    4.234,
+    7.572,
+    -0.516,
+    3.718
+   ],
+   "membre_zip": "Medieval Village MegaKit[Standard]/FBX/Roof_RoundTiles_4x6.fbx"
+  },
+  {
+   "source": "QuaterniusVillageMegaKit",
+   "modele": "Roof_Tower_RoundTiles",
+   "categorie": "modulaire",
+   "usage": "toit tour",
+   "fichier": "Assets/Aubelia/AssetsExternesGratuits/CC0VillageMontagnes/QuaterniusVillageMegaKit/Modeles/Roof_Tower_RoundTiles.fbx",
+   "octets": 150444,
+   "bounds_obj_xyz_minY_maxY": [
+    5.651,
+    7.361,
+    5.427,
+    -0.572,
+    6.789
+   ],
+   "membre_zip": "Medieval Village MegaKit[Standard]/FBX/Roof_Tower_RoundTiles.fbx"
+  },
+  {
+   "source": "QuaterniusVillageMegaKit",
+   "modele": "Roof_Wooden_2x1",
+   "categorie": "modulaire",
+   "usage": "toit bois",
+   "fichier": "Assets/Aubelia/AssetsExternesGratuits/CC0VillageMontagnes/QuaterniusVillageMegaKit/Modeles/Roof_Wooden_2x1.fbx",
+   "octets": 32924,
+   "bounds_obj_xyz_minY_maxY": [
+    2.258,
+    1.248,
+    1.56,
+    -0.161,
+    1.087
+   ],
+   "membre_zip": "Medieval Village MegaKit[Standard]/FBX/Roof_Wooden_2x1.fbx"
+  },
+  {
+   "source": "QuaterniusVillageMegaKit",
+   "modele": "Door_1_Flat",
+   "categorie": "modulaire",
+   "usage": "porte",
+   "fichier": "Assets/Aubelia/AssetsExternesGratuits/CC0VillageMontagnes/QuaterniusVillageMegaKit/Modeles/Door_1_Flat.fbx",
+   "octets": 33436,
+   "bounds_obj_xyz_minY_maxY": [
+    1.118,
+    2.1,
+    0.121,
+    0.035,
+    2.135
+   ],
+   "membre_zip": "Medieval Village MegaKit[Standard]/FBX/Door_1_Flat.fbx"
+  },
+  {
+   "source": "QuaterniusVillageMegaKit",
+   "modele": "Window_Wide_Flat1",
+   "categorie": "modulaire",
+   "usage": "fenetre",
+   "fichier": "Assets/Aubelia/AssetsExternesGratuits/CC0VillageMontagnes/QuaterniusVillageMegaKit/Modeles/Window_Wide_Flat1.fbx",
+   "octets": 26812,
+   "bounds_obj_xyz_minY_maxY": [
+    1.608,
+    1.58,
+    0.683,
+    0.944,
+    2.524
+   ],
+   "membre_zip": "Medieval Village MegaKit[Standard]/FBX/Window_Wide_Flat1.fbx"
+  },
+  {
+   "source": "QuaterniusVillageMegaKit",
+   "modele": "Prop_Chimney",
+   "categorie": "prop",
+   "usage": "cheminee",
+   "fichier": "Assets/Aubelia/AssetsExternesGratuits/CC0VillageMontagnes/QuaterniusVillageMegaKit/Modeles/Prop_Chimney.fbx",
+   "octets": 44044,
+   "bounds_obj_xyz_minY_maxY": [
+    0.946,
+    3.178,
+    1.0,
+    0.0,
+    3.178
+   ],
+   "membre_zip": "Medieval Village MegaKit[Standard]/FBX/Prop_Chimney.fbx"
+  },
+  {
+   "source": "QuaterniusVillageMegaKit",
+   "modele": "Prop_Wagon",
+   "categorie": "prop",
+   "usage": "chariot marche",
+   "fichier": "Assets/Aubelia/AssetsExternesGratuits/CC0VillageMontagnes/QuaterniusVillageMegaKit/Modeles/Prop_Wagon.fbx",
+   "octets": 70700,
+   "bounds_obj_xyz_minY_maxY": [
+    1.951,
+    1.529,
+    4.024,
+    0.003,
+    1.532
+   ],
+   "membre_zip": "Medieval Village MegaKit[Standard]/FBX/Prop_Wagon.fbx"
+  },
+  {
+   "source": "QuaterniusVillageMegaKit",
+   "modele": "Prop_WoodenFence_Single",
+   "categorie": "prop",
+   "usage": "cloture bois",
+   "fichier": "Assets/Aubelia/AssetsExternesGratuits/CC0VillageMontagnes/QuaterniusVillageMegaKit/Modeles/Prop_WoodenFence_Single.fbx",
+   "octets": 22876,
+   "bounds_obj_xyz_minY_maxY": [
+    2.064,
+    0.838,
+    0.12,
+    -0.028,
+    0.81
+   ],
+   "membre_zip": "Medieval Village MegaKit[Standard]/FBX/Prop_WoodenFence_Single.fbx"
+  },
+  {
+   "source": "QuaterniusVillageMegaKit",
+   "modele": "Stairs_Exterior_Straight",
+   "categorie": "modulaire",
+   "usage": "escalier exterieur",
+   "fichier": "Assets/Aubelia/AssetsExternesGratuits/CC0VillageMontagnes/QuaterniusVillageMegaKit/Modeles/Stairs_Exterior_Straight.fbx",
+   "octets": 27020,
+   "bounds_obj_xyz_minY_maxY": [
+    2.0,
+    1.204,
+    2.078,
+    -0.204,
+    1.0
+   ],
+   "membre_zip": "Medieval Village MegaKit[Standard]/FBX/Stairs_Exterior_Straight.fbx"
+  },
+  {
+   "source": "QuaterniusVillageMegaKit",
+   "modele": "Floor_WoodDark",
+   "categorie": "modulaire",
+   "usage": "plancher bois",
+   "fichier": "Assets/Aubelia/AssetsExternesGratuits/CC0VillageMontagnes/QuaterniusVillageMegaKit/Modeles/Floor_WoodDark.fbx",
+   "octets": 22284,
+   "bounds_obj_xyz_minY_maxY": [
+    2.0,
+    0.02,
+    2.0,
+    -0.01,
+    0.01
+   ],
+   "membre_zip": "Medieval Village MegaKit[Standard]/FBX/Floor_WoodDark.fbx"
+  },
+  {
+   "source": "QuaterniusVillageMegaKit",
+   "modele": "Balcony_Simple_Straight",
+   "categorie": "modulaire",
+   "usage": "balcon simple",
+   "fichier": "Assets/Aubelia/AssetsExternesGratuits/CC0VillageMontagnes/QuaterniusVillageMegaKit/Modeles/Balcony_Simple_Straight.fbx",
+   "octets": 42236,
+   "bounds_obj_xyz_minY_maxY": [
+    2.0,
+    1.23,
+    0.206,
+    -0.105,
+    1.125
+   ],
+   "membre_zip": "Medieval Village MegaKit[Standard]/FBX/Balcony_Simple_Straight.fbx"
+  },
+  {
+   "source": "QuaterniusNatureMegaKit",
+   "modele": "Rock_Medium_1",
+   "categorie": "rocher",
+   "usage": "anneau grands decors",
+   "fichier": "Assets/Aubelia/AssetsExternesGratuits/CC0VillageMontagnes/QuaterniusNatureMegaKit/Modeles/Rock_Medium_1.fbx",
+   "octets": 30572,
+   "bounds_obj_xyz_minY_maxY": [
+    3.225,
+    2.26,
+    2.989,
+    -0.271,
+    1.989
+   ],
+   "membre_zip": "FBX/Rock_Medium_1.fbx"
+  },
+  {
+   "source": "QuaterniusNatureMegaKit",
+   "modele": "Rock_Medium_2",
+   "categorie": "rocher",
+   "usage": "anneau grands decors",
+   "fichier": "Assets/Aubelia/AssetsExternesGratuits/CC0VillageMontagnes/QuaterniusNatureMegaKit/Modeles/Rock_Medium_2.fbx",
+   "octets": 27164,
+   "bounds_obj_xyz_minY_maxY": [
+    3.049,
+    1.899,
+    2.479,
+    -0.051,
+    1.848
+   ],
+   "membre_zip": "FBX/Rock_Medium_2.fbx"
+  },
+  {
+   "source": "QuaterniusNatureMegaKit",
+   "modele": "Rock_Medium_3",
+   "categorie": "rocher",
+   "usage": "anneau grands decors",
+   "fichier": "Assets/Aubelia/AssetsExternesGratuits/CC0VillageMontagnes/QuaterniusNatureMegaKit/Modeles/Rock_Medium_3.fbx",
+   "octets": 37052,
+   "bounds_obj_xyz_minY_maxY": [
+    3.42,
+    2.316,
+    3.476,
+    -0.316,
+    2.001
+   ],
+   "membre_zip": "FBX/Rock_Medium_3.fbx"
+  },
+  {
+   "source": "QuaterniusNatureMegaKit",
+   "modele": "Pebble_Round_1",
+   "categorie": "petit",
+   "usage": "pied de falaise",
+   "fichier": "Assets/Aubelia/AssetsExternesGratuits/CC0VillageMontagnes/QuaterniusNatureMegaKit/Modeles/Pebble_Round_1.fbx",
+   "octets": 22716,
+   "bounds_obj_xyz_minY_maxY": [
+    0.5,
+    0.095,
+    0.367,
+    -0.008,
+    0.088
+   ],
+   "membre_zip": "FBX/Pebble_Round_1.fbx"
+  },
+  {
+   "source": "QuaterniusNatureMegaKit",
+   "modele": "Pebble_Round_3",
+   "categorie": "petit",
+   "usage": "pied de falaise",
+   "fichier": "Assets/Aubelia/AssetsExternesGratuits/CC0VillageMontagnes/QuaterniusNatureMegaKit/Modeles/Pebble_Round_3.fbx",
+   "octets": 22396,
+   "bounds_obj_xyz_minY_maxY": [
+    0.45,
+    0.099,
+    0.485,
+    -0.002,
+    0.097
+   ],
+   "membre_zip": "FBX/Pebble_Round_3.fbx"
+  },
+  {
+   "source": "QuaterniusNatureMegaKit",
+   "modele": "Pebble_Square_2",
+   "categorie": "petit",
+   "usage": "pied de falaise",
+   "fichier": "Assets/Aubelia/AssetsExternesGratuits/CC0VillageMontagnes/QuaterniusNatureMegaKit/Modeles/Pebble_Square_2.fbx",
+   "octets": 20908,
+   "bounds_obj_xyz_minY_maxY": [
+    0.391,
+    0.14,
+    0.28,
+    -0.005,
+    0.135
+   ],
+   "membre_zip": "FBX/Pebble_Square_2.fbx"
+  },
+  {
+   "source": "QuaterniusFantasyProps",
+   "modele": "Stall_Empty",
+   "categorie": "marche",
+   "usage": "etal marche",
+   "fichier": "Assets/Aubelia/AssetsExternesGratuits/CC0VillageMontagnes/QuaterniusFantasyProps/Modeles/Stall_Empty.fbx",
+   "octets": 73708,
+   "bounds_obj_xyz_minY_maxY": [
+    1.845,
+    2.627,
+    0.932,
+    -0.005,
+    2.622
+   ],
+   "membre_zip": "Exports/FBX/Stall_Empty.fbx"
+  },
+  {
+   "source": "QuaterniusFantasyProps",
+   "modele": "Stall_Cart_Empty",
+   "categorie": "marche",
+   "usage": "etal chariot",
+   "fichier": "Assets/Aubelia/AssetsExternesGratuits/CC0VillageMontagnes/QuaterniusFantasyProps/Modeles/Stall_Cart_Empty.fbx",
+   "octets": 143324,
+   "bounds_obj_xyz_minY_maxY": [
+    3.021,
+    2.632,
+    1.06,
+    -0.004,
+    2.628
+   ],
+   "membre_zip": "Exports/FBX/Stall_Cart_Empty.fbx"
+  },
+  {
+   "source": "QuaterniusFantasyProps",
+   "modele": "FarmCrate_Apple",
+   "categorie": "marche",
+   "usage": "caisse pommes",
+   "fichier": "Assets/Aubelia/AssetsExternesGratuits/CC0VillageMontagnes/QuaterniusFantasyProps/Modeles/FarmCrate_Apple.fbx",
+   "octets": 129596,
+   "bounds_obj_xyz_minY_maxY": [
+    0.714,
+    0.244,
+    0.414,
+    -0.016,
+    0.228
+   ],
+   "membre_zip": "Exports/FBX/FarmCrate_Apple.fbx"
+  },
+  {
+   "source": "QuaterniusFantasyProps",
+   "modele": "FarmCrate_Carrot",
+   "categorie": "marche",
+   "usage": "caisse carottes",
+   "fichier": "Assets/Aubelia/AssetsExternesGratuits/CC0VillageMontagnes/QuaterniusFantasyProps/Modeles/FarmCrate_Carrot.fbx",
+   "octets": 211500,
+   "bounds_obj_xyz_minY_maxY": [
+    0.714,
+    0.411,
+    0.567,
+    -0.016,
+    0.395
+   ],
+   "membre_zip": "Exports/FBX/FarmCrate_Carrot.fbx"
+  },
+  {
+   "source": "QuaterniusFantasyProps",
+   "modele": "FarmCrate_Empty",
+   "categorie": "marche",
+   "usage": "caisse vide",
+   "fichier": "Assets/Aubelia/AssetsExternesGratuits/CC0VillageMontagnes/QuaterniusFantasyProps/Modeles/FarmCrate_Empty.fbx",
+   "octets": 66668,
+   "bounds_obj_xyz_minY_maxY": [
+    0.714,
+    0.244,
+    0.414,
+    -0.016,
+    0.228
+   ],
+   "membre_zip": "Exports/FBX/FarmCrate_Empty.fbx"
+  },
+  {
+   "source": "QuaterniusFantasyProps",
+   "modele": "Barrel_Apples",
+   "categorie": "marche",
+   "usage": "tonneau pommes",
+   "fichier": "Assets/Aubelia/AssetsExternesGratuits/CC0VillageMontagnes/QuaterniusFantasyProps/Modeles/Barrel_Apples.fbx",
+   "octets": 92412,
+   "bounds_obj_xyz_minY_maxY": [
+    0.698,
+    0.898,
+    0.698,
+    0.003,
+    0.901
+   ],
+   "membre_zip": "Exports/FBX/Barrel_Apples.fbx"
+  },
+  {
+   "source": "QuaterniusFantasyProps",
+   "modele": "Bag",
+   "categorie": "petit",
+   "usage": "sac marche",
+   "fichier": "Assets/Aubelia/AssetsExternesGratuits/CC0VillageMontagnes/QuaterniusFantasyProps/Modeles/Bag.fbx",
+   "octets": 50956,
+   "bounds_obj_xyz_minY_maxY": [
+    0.655,
+    0.799,
+    0.544,
+    0.002,
+    0.802
+   ],
+   "membre_zip": "Exports/FBX/Bag.fbx"
+  },
+  {
+   "source": "QuaterniusFantasyProps",
+   "modele": "Crate_Wooden",
+   "categorie": "marche",
+   "usage": "caisse bois",
+   "fichier": "Assets/Aubelia/AssetsExternesGratuits/CC0VillageMontagnes/QuaterniusFantasyProps/Modeles/Crate_Wooden.fbx",
+   "octets": 59580,
+   "bounds_obj_xyz_minY_maxY": [
+    0.842,
+    0.931,
+    0.908,
+    -0.052,
+    0.878
+   ],
+   "membre_zip": "Exports/FBX/Crate_Wooden.fbx"
+  },
+  {
+   "source": "QuaterniusFantasyProps",
+   "modele": "Banner_1",
+   "categorie": "marche",
+   "usage": "banniere",
+   "fichier": "Assets/Aubelia/AssetsExternesGratuits/CC0VillageMontagnes/QuaterniusFantasyProps/Modeles/Banner_1.fbx",
+   "octets": 42492,
+   "bounds_obj_xyz_minY_maxY": [
+    1.613,
+    2.392,
+    0.191,
+    -1.549,
+    0.844
+   ],
+   "membre_zip": "Exports/FBX/Banner_1.fbx"
+  },
+  {
+   "source": "QuaterniusFantasyProps",
+   "modele": "Lantern_Wall",
+   "categorie": "petit",
+   "usage": "lanterne murale",
+   "fichier": "Assets/Aubelia/AssetsExternesGratuits/CC0VillageMontagnes/QuaterniusFantasyProps/Modeles/Lantern_Wall.fbx",
+   "octets": 95484,
+   "bounds_obj_xyz_minY_maxY": [
+    0.357,
+    1.337,
+    1.302,
+    0.082,
+    1.419
+   ],
+   "membre_zip": "Exports/FBX/Lantern_Wall.fbx"
+  },
+  {
+   "source": "QuaterniusFantasyProps",
+   "modele": "Bench",
+   "categorie": "marche",
+   "usage": "banc sobre a verifier zoom",
+   "fichier": "Assets/Aubelia/AssetsExternesGratuits/CC0VillageMontagnes/QuaterniusFantasyProps/Modeles/Bench.fbx",
+   "octets": 34604,
+   "bounds_obj_xyz_minY_maxY": [
+    2.777,
+    0.533,
+    0.534,
+    -0.007,
+    0.526
+   ],
+   "membre_zip": "Exports/FBX/Bench.fbx"
+  },
+  {
+   "source": "QuaterniusFantasyProps",
+   "modele": "Bookcase_2",
+   "categorie": "bibliotheque",
+   "usage": "bibliotheque",
+   "fichier": "Assets/Aubelia/AssetsExternesGratuits/CC0VillageMontagnes/QuaterniusFantasyProps/Modeles/Bookcase_2.fbx",
+   "octets": 78940,
+   "bounds_obj_xyz_minY_maxY": [
+    1.461,
+    2.545,
+    0.429,
+    -0.017,
+    2.527
+   ],
+   "membre_zip": "Exports/FBX/Bookcase_2.fbx"
+  },
+  {
+   "source": "QuaterniusFantasyProps",
+   "modele": "BookStand",
+   "categorie": "bibliotheque",
+   "usage": "lutrin",
+   "fichier": "Assets/Aubelia/AssetsExternesGratuits/CC0VillageMontagnes/QuaterniusFantasyProps/Modeles/BookStand.fbx",
+   "octets": 63068,
+   "bounds_obj_xyz_minY_maxY": [
+    0.507,
+    1.447,
+    0.511,
+    -0.003,
+    1.444
+   ],
+   "membre_zip": "Exports/FBX/BookStand.fbx"
+  },
+  {
+   "source": "QuaterniusFantasyProps",
+   "modele": "BookGroup_Medium_1",
+   "categorie": "bibliotheque",
+   "usage": "livres",
+   "fichier": "Assets/Aubelia/AssetsExternesGratuits/CC0VillageMontagnes/QuaterniusFantasyProps/Modeles/BookGroup_Medium_1.fbx",
+   "octets": 33100,
+   "bounds_obj_xyz_minY_maxY": [
+    1.063,
+    0.298,
+    0.247,
+    -0.004,
+    0.294
+   ],
+   "membre_zip": "Exports/FBX/BookGroup_Medium_1.fbx"
+  },
+  {
+   "source": "QuaterniusFantasyProps",
+   "modele": "Shelf_Arch",
+   "categorie": "bibliotheque",
+   "usage": "etagere arche",
+   "fichier": "Assets/Aubelia/AssetsExternesGratuits/CC0VillageMontagnes/QuaterniusFantasyProps/Modeles/Shelf_Arch.fbx",
+   "octets": 55052,
+   "bounds_obj_xyz_minY_maxY": [
+    1.245,
+    1.589,
+    0.312,
+    -0.614,
+    0.975
+   ],
+   "membre_zip": "Exports/FBX/Shelf_Arch.fbx"
+  },
+  {
+   "source": "QuaterniusFantasyProps",
+   "modele": "Anvil",
+   "categorie": "forge",
+   "usage": "enclume",
+   "fichier": "Assets/Aubelia/AssetsExternesGratuits/CC0VillageMontagnes/QuaterniusFantasyProps/Modeles/Anvil.fbx",
+   "octets": 40652,
+   "bounds_obj_xyz_minY_maxY": [
+    1.082,
+    0.556,
+    0.402,
+    0.003,
+    0.559
+   ],
+   "membre_zip": "Exports/FBX/Anvil.fbx"
+  },
+  {
+   "source": "QuaterniusFantasyProps",
+   "modele": "Workbench",
+   "categorie": "forge",
+   "usage": "etabli",
+   "fichier": "Assets/Aubelia/AssetsExternesGratuits/CC0VillageMontagnes/QuaterniusFantasyProps/Modeles/Workbench.fbx",
+   "octets": 58668,
+   "bounds_obj_xyz_minY_maxY": [
+    2.019,
+    0.895,
+    1.024,
+    0.0,
+    0.895
+   ],
+   "membre_zip": "Exports/FBX/Workbench.fbx"
+  },
+  {
+   "source": "QuaterniusFantasyProps",
+   "modele": "Cauldron",
+   "categorie": "forge",
+   "usage": "chaudron",
+   "fichier": "Assets/Aubelia/AssetsExternesGratuits/CC0VillageMontagnes/QuaterniusFantasyProps/Modeles/Cauldron.fbx",
+   "octets": 72188,
+   "bounds_obj_xyz_minY_maxY": [
+    0.989,
+    0.816,
+    0.944,
+    -0.003,
+    0.813
+   ],
+   "membre_zip": "Exports/FBX/Cauldron.fbx"
+  },
+  {
+   "source": "QuaterniusFantasyProps",
+   "modele": "Pot_1",
+   "categorie": "petit",
+   "usage": "pot",
+   "fichier": "Assets/Aubelia/AssetsExternesGratuits/CC0VillageMontagnes/QuaterniusFantasyProps/Modeles/Pot_1.fbx",
+   "octets": 47228,
+   "bounds_obj_xyz_minY_maxY": [
+    0.539,
+    0.224,
+    0.486,
+    -0.023,
+    0.201
+   ],
+   "membre_zip": "Exports/FBX/Pot_1.fbx"
+  },
+  {
+   "source": "KenneyNatureKit",
+   "modele": "rock_largeA",
+   "categorie": "rocher",
+   "usage": "anneau grands decors",
+   "fichier": "Assets/Aubelia/AssetsExternesGratuits/CC0VillageMontagnes/KenneyNatureKit/Modeles/rock_largeA.fbx",
+   "octets": 25590,
+   "bounds_obj_xyz_minY_maxY": [
+    0.785,
+    0.26,
+    1.015,
+    0.0,
+    0.26
+   ],
+   "membre_zip": "Models/FBX format/rock_largeA.fbx"
+  },
+  {
+   "source": "KenneyNatureKit",
+   "modele": "rock_largeB",
+   "categorie": "rocher",
+   "usage": "anneau grands decors",
+   "fichier": "Assets/Aubelia/AssetsExternesGratuits/CC0VillageMontagnes/KenneyNatureKit/Modeles/rock_largeB.fbx",
+   "octets": 26602,
+   "bounds_obj_xyz_minY_maxY": [
+    0.767,
+    0.43,
+    1.015,
+    0.0,
+    0.43
+   ],
+   "membre_zip": "Models/FBX format/rock_largeB.fbx"
+  },
+  {
+   "source": "KenneyNatureKit",
+   "modele": "rock_largeC",
+   "categorie": "rocher",
+   "usage": "anneau grands decors",
+   "fichier": "Assets/Aubelia/AssetsExternesGratuits/CC0VillageMontagnes/KenneyNatureKit/Modeles/rock_largeC.fbx",
+   "octets": 24019,
+   "bounds_obj_xyz_minY_maxY": [
+    1.064,
+    0.321,
+    1.016,
+    0.0,
+    0.321
+   ],
+   "membre_zip": "Models/FBX format/rock_largeC.fbx"
+  },
+  {
+   "source": "KenneyNatureKit",
+   "modele": "rock_largeD",
+   "categorie": "rocher",
+   "usage": "anneau grands decors",
+   "fichier": "Assets/Aubelia/AssetsExternesGratuits/CC0VillageMontagnes/KenneyNatureKit/Modeles/rock_largeD.fbx",
+   "octets": 25815,
+   "bounds_obj_xyz_minY_maxY": [
+    1.069,
+    0.568,
+    1.03,
+    0.0,
+    0.568
+   ],
+   "membre_zip": "Models/FBX format/rock_largeD.fbx"
+  },
+  {
+   "source": "KenneyNatureKit",
+   "modele": "rock_largeE",
+   "categorie": "rocher",
+   "usage": "anneau grands decors",
+   "fichier": "Assets/Aubelia/AssetsExternesGratuits/CC0VillageMontagnes/KenneyNatureKit/Modeles/rock_largeE.fbx",
+   "octets": 22613,
+   "bounds_obj_xyz_minY_maxY": [
+    1.095,
+    0.292,
+    0.92,
+    0.0,
+    0.292
+   ],
+   "membre_zip": "Models/FBX format/rock_largeE.fbx"
+  },
+  {
+   "source": "KenneyNatureKit",
+   "modele": "rock_largeF",
+   "categorie": "rocher",
+   "usage": "anneau grands decors",
+   "fichier": "Assets/Aubelia/AssetsExternesGratuits/CC0VillageMontagnes/KenneyNatureKit/Modeles/rock_largeF.fbx",
+   "octets": 24362,
+   "bounds_obj_xyz_minY_maxY": [
+    1.095,
+    0.479,
+    0.899,
+    0.0,
+    0.479
+   ],
+   "membre_zip": "Models/FBX format/rock_largeF.fbx"
+  },
+  {
+   "source": "KenneyNatureKit",
+   "modele": "rock_tallA",
+   "categorie": "rocher",
+   "usage": "pic anneau",
+   "fichier": "Assets/Aubelia/AssetsExternesGratuits/CC0VillageMontagnes/KenneyNatureKit/Modeles/rock_tallA.fbx",
+   "octets": 35573,
+   "bounds_obj_xyz_minY_maxY": [
+    0.983,
+    0.996,
+    0.683,
+    0.0,
+    0.996
+   ],
+   "membre_zip": "Models/FBX format/rock_tallA.fbx"
+  },
+  {
+   "source": "KenneyNatureKit",
+   "modele": "rock_tallB",
+   "categorie": "rocher",
+   "usage": "pic anneau",
+   "fichier": "Assets/Aubelia/AssetsExternesGratuits/CC0VillageMontagnes/KenneyNatureKit/Modeles/rock_tallB.fbx",
+   "octets": 39843,
+   "bounds_obj_xyz_minY_maxY": [
+    0.765,
+    0.884,
+    0.77,
+    0.0,
+    0.884
+   ],
+   "membre_zip": "Models/FBX format/rock_tallB.fbx"
+  },
+  {
+   "source": "KenneyNatureKit",
+   "modele": "rock_tallD",
+   "categorie": "rocher",
+   "usage": "pic anneau",
+   "fichier": "Assets/Aubelia/AssetsExternesGratuits/CC0VillageMontagnes/KenneyNatureKit/Modeles/rock_tallD.fbx",
+   "octets": 18420,
+   "bounds_obj_xyz_minY_maxY": [
+    0.443,
+    0.772,
+    0.461,
+    0.0,
+    0.772
+   ],
+   "membre_zip": "Models/FBX format/rock_tallD.fbx"
+  },
+  {
+   "source": "KenneyNatureKit",
+   "modele": "rock_tallF",
+   "categorie": "rocher",
+   "usage": "pic anneau",
+   "fichier": "Assets/Aubelia/AssetsExternesGratuits/CC0VillageMontagnes/KenneyNatureKit/Modeles/rock_tallF.fbx",
+   "octets": 19364,
+   "bounds_obj_xyz_minY_maxY": [
+    0.444,
+    0.574,
+    0.512,
+    0.0,
+    0.574
+   ],
+   "membre_zip": "Models/FBX format/rock_tallF.fbx"
+  },
+  {
+   "source": "KenneyNatureKit",
+   "modele": "rock_tallH",
+   "categorie": "rocher",
+   "usage": "pic anneau",
+   "fichier": "Assets/Aubelia/AssetsExternesGratuits/CC0VillageMontagnes/KenneyNatureKit/Modeles/rock_tallH.fbx",
+   "octets": 24810,
+   "bounds_obj_xyz_minY_maxY": [
+    0.575,
+    0.711,
+    0.664,
+    0.0,
+    0.711
+   ],
+   "membre_zip": "Models/FBX format/rock_tallH.fbx"
+  },
+  {
+   "source": "KenneyNatureKit",
+   "modele": "rock_tallJ",
+   "categorie": "rocher",
+   "usage": "pic anneau",
+   "fichier": "Assets/Aubelia/AssetsExternesGratuits/CC0VillageMontagnes/KenneyNatureKit/Modeles/rock_tallJ.fbx",
+   "octets": 19051,
+   "bounds_obj_xyz_minY_maxY": [
+    0.488,
+    0.62,
+    0.538,
+    0.0,
+    0.62
+   ],
+   "membre_zip": "Models/FBX format/rock_tallJ.fbx"
+  },
+  {
+   "source": "KenneyNatureKit",
+   "modele": "cliff_large_rock",
+   "categorie": "falaise",
+   "usage": "anneau",
+   "fichier": "Assets/Aubelia/AssetsExternesGratuits/CC0VillageMontagnes/KenneyNatureKit/Modeles/cliff_large_rock.fbx",
+   "octets": 14699,
+   "bounds_obj_xyz_minY_maxY": [
+    1.0,
+    1.0,
+    0.419,
+    0.0,
+    1.0
+   ],
+   "membre_zip": "Models/FBX format/cliff_large_rock.fbx"
+  },
+  {
+   "source": "KenneyNatureKit",
+   "modele": "cliff_rock",
+   "categorie": "falaise",
+   "usage": "anneau",
+   "fichier": "Assets/Aubelia/AssetsExternesGratuits/CC0VillageMontagnes/KenneyNatureKit/Modeles/cliff_rock.fbx",
+   "octets": 14814,
+   "bounds_obj_xyz_minY_maxY": [
+    1.0,
+    1.0,
+    0.168,
+    0.0,
+    1.0
+   ],
+   "membre_zip": "Models/FBX format/cliff_rock.fbx"
+  },
+  {
+   "source": "KenneyNatureKit",
+   "modele": "cliff_cornerLarge_rock",
+   "categorie": "falaise",
+   "usage": "coin anneau",
+   "fichier": "Assets/Aubelia/AssetsExternesGratuits/CC0VillageMontagnes/KenneyNatureKit/Modeles/cliff_cornerLarge_rock.fbx",
+   "octets": 12379,
+   "bounds_obj_xyz_minY_maxY": [
+    0.419,
+    1.0,
+    0.418,
+    0.0,
+    1.0
+   ],
+   "membre_zip": "Models/FBX format/cliff_cornerLarge_rock.fbx"
+  },
+  {
+   "source": "KenneyNatureKit",
+   "modele": "cliff_blockSlope_rock",
+   "categorie": "falaise",
+   "usage": "pente corniche",
+   "fichier": "Assets/Aubelia/AssetsExternesGratuits/CC0VillageMontagnes/KenneyNatureKit/Modeles/cliff_blockSlope_rock.fbx",
+   "octets": 22620,
+   "bounds_obj_xyz_minY_maxY": [
+    1.2,
+    1.0,
+    1.0,
+    -0.0,
+    1.0
+   ],
+   "membre_zip": "Models/FBX format/cliff_blockSlope_rock.fbx"
+  },
+  {
+   "source": "KenneyNatureKit",
+   "modele": "cliff_cave_rock",
+   "categorie": "falaise",
+   "usage": "entree grotte",
+   "fichier": "Assets/Aubelia/AssetsExternesGratuits/CC0VillageMontagnes/KenneyNatureKit/Modeles/cliff_cave_rock.fbx",
+   "octets": 19009,
+   "bounds_obj_xyz_minY_maxY": [
+    1.0,
+    1.0,
+    0.168,
+    0.0,
+    1.0
+   ],
+   "membre_zip": "Models/FBX format/cliff_cave_rock.fbx"
+  },
+  {
+   "source": "KenneyNatureKit",
+   "modele": "cliff_waterfall_rock",
+   "categorie": "falaise",
+   "usage": "cascade",
+   "fichier": "Assets/Aubelia/AssetsExternesGratuits/CC0VillageMontagnes/KenneyNatureKit/Modeles/cliff_waterfall_rock.fbx",
+   "octets": 15541,
+   "bounds_obj_xyz_minY_maxY": [
+    1.0,
+    1.0,
+    0.168,
+    0.0,
+    1.0
+   ],
+   "membre_zip": "Models/FBX format/cliff_waterfall_rock.fbx"
+  },
+  {
+   "source": "KenneyCastleKit",
+   "modele": "tower-square",
+   "categorie": "forteresse",
+   "usage": "tour ville",
+   "fichier": "Assets/Aubelia/AssetsExternesGratuits/CC0VillageMontagnes/KenneyCastleKit/Modeles/tower-square.fbx",
+   "octets": 26944,
+   "bounds_obj_xyz_minY_maxY": [
+    1.0,
+    1.31,
+    1.0,
+    0.0,
+    1.31
+   ],
+   "membre_zip": "Models/FBX format/tower-square.fbx"
+  },
+  {
+   "source": "KenneyCastleKit",
+   "modele": "tower-square-roof",
+   "categorie": "forteresse",
+   "usage": "toit tour",
+   "fichier": "Assets/Aubelia/AssetsExternesGratuits/CC0VillageMontagnes/KenneyCastleKit/Modeles/tower-square-roof.fbx",
+   "octets": 26672,
+   "bounds_obj_xyz_minY_maxY": [
+    1.0,
+    2.01,
+    1.0,
+    0.0,
+    2.01
+   ],
+   "membre_zip": "Models/FBX format/tower-square-roof.fbx"
+  },
+  {
+   "source": "KenneyCastleKit",
+   "modele": "tower-square-mid-windows",
+   "categorie": "forteresse",
+   "usage": "etage tour fenetres",
+   "fichier": "Assets/Aubelia/AssetsExternesGratuits/CC0VillageMontagnes/KenneyCastleKit/Modeles/tower-square-mid-windows.fbx",
+   "octets": 31088,
+   "bounds_obj_xyz_minY_maxY": [
+    0.93,
+    1.01,
+    0.93,
+    0.0,
+    1.01
+   ],
+   "membre_zip": "Models/FBX format/tower-square-mid-windows.fbx"
+  },
+  {
+   "source": "KenneyCastleKit",
+   "modele": "wall",
+   "categorie": "forteresse",
+   "usage": "muraille",
+   "fichier": "Assets/Aubelia/AssetsExternesGratuits/CC0VillageMontagnes/KenneyCastleKit/Modeles/wall.fbx",
+   "octets": 27376,
+   "bounds_obj_xyz_minY_maxY": [
+    1.0,
+    1.31,
+    1.0,
+    0.0,
+    1.31
+   ],
+   "membre_zip": "Models/FBX format/wall.fbx"
+  },
+  {
+   "source": "KenneyCastleKit",
+   "modele": "wall-corner",
+   "categorie": "forteresse",
+   "usage": "coin muraille",
+   "fichier": "Assets/Aubelia/AssetsExternesGratuits/CC0VillageMontagnes/KenneyCastleKit/Modeles/wall-corner.fbx",
+   "octets": 26944,
+   "bounds_obj_xyz_minY_maxY": [
+    1.0,
+    1.31,
+    1.0,
+    0.0,
+    1.31
+   ],
+   "membre_zip": "Models/FBX format/wall-corner.fbx"
+  },
+  {
+   "source": "KenneyCastleKit",
+   "modele": "wall-narrow-gate",
+   "categorie": "forteresse",
+   "usage": "porte ville",
+   "fichier": "Assets/Aubelia/AssetsExternesGratuits/CC0VillageMontagnes/KenneyCastleKit/Modeles/wall-narrow-gate.fbx",
+   "octets": 27552,
+   "bounds_obj_xyz_minY_maxY": [
+    0.63,
+    1.31,
+    1.0,
+    0.0,
+    1.31
+   ],
+   "membre_zip": "Models/FBX format/wall-narrow-gate.fbx"
+  },
+  {
+   "source": "KenneyCastleKit",
+   "modele": "gate",
+   "categorie": "forteresse",
+   "usage": "grille porte",
+   "fichier": "Assets/Aubelia/AssetsExternesGratuits/CC0VillageMontagnes/KenneyCastleKit/Modeles/gate.fbx",
+   "octets": 27104,
+   "bounds_obj_xyz_minY_maxY": [
+    0.152,
+    0.91,
+    0.662,
+    0.0,
+    0.91
+   ],
+   "membre_zip": "Models/FBX format/gate.fbx"
+  },
+  {
+   "source": "KenneyCastleKit",
+   "modele": "metal-gate",
+   "categorie": "forteresse",
+   "usage": "grille metal",
+   "fichier": "Assets/Aubelia/AssetsExternesGratuits/CC0VillageMontagnes/KenneyCastleKit/Modeles/metal-gate.fbx",
+   "octets": 28352,
+   "bounds_obj_xyz_minY_maxY": [
+    0.071,
+    0.73,
+    0.695,
+    0.0,
+    0.73
+   ],
+   "membre_zip": "Models/FBX format/metal-gate.fbx"
+  },
+  {
+   "source": "KenneyCastleKit",
+   "modele": "rocks-large",
+   "categorie": "rocher",
+   "usage": "amas rochers",
+   "fichier": "Assets/Aubelia/AssetsExternesGratuits/CC0VillageMontagnes/KenneyCastleKit/Modeles/rocks-large.fbx",
+   "octets": 29376,
+   "bounds_obj_xyz_minY_maxY": [
+    1.201,
+    0.5,
+    1.348,
+    0.0,
+    0.5
+   ],
+   "membre_zip": "Models/FBX format/rocks-large.fbx"
+  },
+  {
+   "source": "KenneyCastleKit",
+   "modele": "rocks-small",
+   "categorie": "petit",
+   "usage": "petits rochers",
+   "fichier": "Assets/Aubelia/AssetsExternesGratuits/CC0VillageMontagnes/KenneyCastleKit/Modeles/rocks-small.fbx",
+   "octets": 28688,
+   "bounds_obj_xyz_minY_maxY": [
+    1.03,
+    0.5,
+    1.105,
+    0.0,
+    0.5
+   ],
+   "membre_zip": "Models/FBX format/rocks-small.fbx"
+  },
+  {
+   "source": "KenneyCastleKit",
+   "modele": "flag-banner-long",
+   "categorie": "marche",
+   "usage": "banniere forteresse",
+   "fichier": "Assets/Aubelia/AssetsExternesGratuits/CC0VillageMontagnes/KenneyCastleKit/Modeles/flag-banner-long.fbx",
+   "octets": 26592,
+   "bounds_obj_xyz_minY_maxY": [
+    0.04,
+    2.17,
+    0.63,
+    0.0,
+    2.17
+   ],
+   "membre_zip": "Models/FBX format/flag-banner-long.fbx"
+  },
+  {
+   "source": "QuaterniusVillageMegaKit",
+   "modele": "Corner_Exterior_Wood",
+   "categorie": "modulaire",
+   "usage": "coin exterieur bois",
+   "fichier": "Assets/Aubelia/AssetsExternesGratuits/CC0VillageMontagnes/QuaterniusVillageMegaKit/Modeles/Corner_Exterior_Wood.fbx",
+   "octets": 22028,
+   "bounds_obj_xyz_minY_maxY": [
+    0.21,
+    3.0,
+    0.24,
+    -0.0,
+    3.0
+   ],
+   "membre_zip": "Medieval Village MegaKit[Standard]/FBX/Corner_Exterior_Wood.fbx"
+  }
+ ]
+}
